@@ -1,222 +1,103 @@
-"""Agent 4 — The Report Generator: Assembles the final structured JSON report.
+"""Report assembly. Deterministic: no LLM is involved in the numbers, counts or the executive summary,
+and the result is validated against ``ContractReport`` before it can be stored or rendered."""
+from __future__ import annotations
 
-All data comes from prior agents. The LLM is used ONLY to generate the
-executive summary and recommendations — everything else is deterministic assembly.
-"""
-
-import json
-import re
-import time
 from datetime import datetime, timezone
-from langchain_groq import ChatGroq
-from langchain_core.messages import SystemMessage, HumanMessage
-from agents.state import PipelineState
-from schemas.contract import ContractReport, IdentifiedClause, RiskAssessment
-from config import GROQ_API_KEY, GROQ_MODEL
+
+from agents.risk_rubric import overall_risk
+from core.events import fetch_events, usage_from_events
+from core.llm import get_gateway
+from schemas.report import ContractReport, RunInfo, UsageSummary
 
 
-def _extract_metadata(clauses: list[dict]) -> dict:
-    """Pull document metadata from identified clauses."""
-    meta: dict = {
-        "document_name": "Unknown Contract",
-        "parties": [],
-        "agreement_date": None,
-        "effective_date": None,
-        "governing_law": None,
-    }
-
-    for cl in clauses:
-        ct = cl.get("clause_type", "")
-        text = cl.get("text_excerpt", "")
-
-        if ct == "Document Name" and text:
-            meta["document_name"] = text[:200]
-        elif ct == "Parties" and text:
-            meta["parties"].append(text[:300])
-        elif ct == "Agreement Date" and text:
-            meta["agreement_date"] = text[:100]
-        elif ct == "Effective Date" and text:
-            meta["effective_date"] = text[:100]
-        elif ct == "Governing Law" and text:
-            meta["governing_law"] = text[:200]
-
-    return meta
+def _n(n: int, one: str, many: str | None = None) -> str:
+    return f"{n} {one if n == 1 else many or one + 's'}"
 
 
-def report_agent(state: PipelineState) -> dict:
-    """Agent 4 entry-point: assemble the final ContractReport."""
-
-    clauses = state.get("identified_clauses", [])
-    risks = state.get("risk_assessments", [])
-    overall_score = state.get("overall_risk_score", 1.0)
-    page_count = state.get("page_count", 0)
-    errors: list[str] = list(state.get("errors", []))
-
-    # ── Deterministic assembly ──────────────────────────────────────────
-    metadata = _extract_metadata(clauses)
-
-    high_count = sum(1 for r in risks if r.get("risk_level") == "HIGH")
-    medium_count = sum(1 for r in risks if r.get("risk_level") == "MEDIUM")
-    low_count = sum(1 for r in risks if r.get("risk_level") == "LOW")
-
-    # Build validated clause objects
-    identified = []
-    for cl in clauses:
-        try:
-            identified.append(IdentifiedClause(
-                clause_type=cl["clause_type"],
-                text_excerpt=cl["text_excerpt"],
-                page_number=cl.get("page_number", 1),
-                section=cl.get("section", ""),
-                confidence=cl.get("confidence", 0.8),
-            ))
-        except Exception:
-            pass
-
-    # Build validated risk objects
-    assessed = []
-    for r in risks:
-        try:
-            assessed.append(RiskAssessment(
-                clause_type=r["clause_type"],
-                risk_level=r["risk_level"],
-                risk_score=r["risk_score"],
-                risk_rationale=r["risk_rationale"],
-                negotiation_tip=r["negotiation_tip"],
-                source_text=r.get("source_text", ""),
-            ))
-        except Exception:
-            pass
-
-    # ── LLM-generated summary & recommendations ────────────────────────
-    executive_summary = ""
-    recommendations: list[str] = []
-    risk_summary = ""
-
+def _executive_summary(r: dict) -> str:
+    risks = sorted(r["risks"], key=lambda x: -x["severity_score"])
+    parts = [
+        f"This {r['contract_type']} ({r['quality']['page_count']} page{'' if r['quality']['page_count'] == 1 else 's'}) was reviewed with {_n(len(r['clauses']), 'evidence-backed clause')} identified across "
+        f"{len({t for c in r['clauses'] for t in c['clause_types']})} CUAD categories.",
+        f"Overall contract risk is {r['overall_risk_band']} ({r['overall_risk_score']}/10) under rubric v1.0; "
+        f"{r['risk_distribution'].get('critical', 0)} critical, {r['risk_distribution'].get('high', 0)} high and {r['risk_distribution'].get('medium', 0)} medium-rated clauses.",
+    ]
     if risks:
-        # Reduced max_tokens to 1024 to save pre-request check TPM quota
-        llm = ChatGroq(
-            model=GROQ_MODEL,
-            api_key=GROQ_API_KEY,
-            temperature=0.2,
-            max_tokens=1024,
-        )
+        top = "; ".join(f"{x['clause_type']} on page {x['evidence']['page']} ({x['severity']}, {x['severity_score']})" for x in risks[:3])
+        parts.append(f"Highest-rated provisions: {top}.")
+    miss = [m for m in r["missing_clauses"] if m["status"] == "missing"]
+    if miss:
+        parts.append(f"{_n(len(miss), 'clause')} expected for this contract type {'was' if len(miss) == 1 else 'were'} not found: " + ", ".join(m["clause_type"] for m in miss[:6]) + ("…" if len(miss) > 6 else "") + ".")
+    if r["conflicts"]:
+        parts.append(f"{_n(len(r['conflicts']), 'contradiction')} between clauses {'was' if len(r['conflicts']) == 1 else 'were'} detected.")
+    v = r["verification"]
+    parts.append("Independent verification " + ("passed." if v["passed"] else "reported unresolved errors.") +
+                 (f" {_n(v['unresolved'], 'item')} {'was' if v['unresolved'] == 1 else 'were'} flagged for human review." if v["unresolved"] else ""))
+    return " ".join(parts)
 
-        # Build a concise risk digest for the LLM
-        risk_digest = []
-        for r in risks:
-            if r.get("risk_score", 0) >= 5:
-                risk_digest.append(
-                    f"- {r['clause_type']} (score {r['risk_score']}/10): {r.get('risk_rationale', '')[:150]}"
-                )
 
-        system = """You are a senior legal advisor writing a concise executive summary for a contract review report.
-Based on the risk findings provided, write:
-1. "executive_summary": A highly concise, 1-2 sentence professional summary of the contract's risk profile. Focus only on the most critical exposures.
-2. "risk_summary": A single-sentence verdict (e.g., "Moderate risk with 3 high-risk clauses requiring negotiation.").
-3. "recommendations": A JSON list of 2-3 key, highly actionable next steps.
+def assemble_report(state: dict) -> dict:
+    doc = state["document"]
+    gw = get_gateway()
+    info = gw.info()
+    wf = state["workflow_id"]
+    clauses = [c for c in state.get("clauses", []) if c.get("review_status") != "rejected"]
+    risks = [r for r in state.get("risks", []) if r.get("review_status") != "rejected"]
+    missing = state.get("missing", [])
+    scored = [r["severity_score"] for r in risks if not r.get("duplicate_of")]
+    score, band, adder = overall_risk(scored, [m["clause_type"] for m in missing if m["status"] == "missing"])
+    dist = {k: 0 for k in ("critical", "high", "medium", "low")}
+    for r in risks:
+        dist[r["severity"]] = dist.get(r["severity"], 0) + 1
 
-Return ONLY valid JSON:
-{
-    "executive_summary": "...",
-    "risk_summary": "...",
-    "recommendations": ["...", "..."]
-}"""
-
-        user = f"""Contract: {metadata['document_name']}
-Overall Risk Score: {overall_score}/10
-High-Risk Clauses: {high_count}, Medium: {medium_count}, Low: {low_count}
-Total Clauses Found: {len(clauses)}
-
-Key Risk Findings:
-{chr(10).join(risk_digest) if risk_digest else 'No significant risks identified.'}
-
-Generate the executive summary, risk summary, and recommendations."""
-
-        max_retries = 3
-        backoff = 15.0
-        success = False
-
-        for attempt in range(max_retries):
-            try:
-                # Sleep briefly to throttle calls
-                time.sleep(2.0)
-
-                response = llm.invoke([
-                    SystemMessage(content=system),
-                    HumanMessage(content=user),
-                ])
-
-                text = response.content.strip()
-                if text.startswith("```"):
-                    text = re.sub(r"^```(?:json)?\s*", "", text)
-                    text = re.sub(r"\s*```$", "", text)
-                text = text.strip()
-
-                # Robust extraction: find the JSON object in the text
-                object_match = re.search(r"\{\s*\".*\}\s*", text, re.DOTALL)
-                if object_match:
-                    text = object_match.group(0)
-
-                parsed = json.loads(text)
-                executive_summary = parsed.get("executive_summary", "")
-                risk_summary = parsed.get("risk_summary", "")
-                recommendations = parsed.get("recommendations", [])
-                success = True
+    usage_raw = usage_from_events(wf)
+    cost = gw.cost_usd(usage_raw["prompt_tokens"], usage_raw["completion_tokens"])
+    events = fetch_events(wf, 0, 100000)
+    started = events[0]["ts"] if events else datetime.now(timezone.utc).isoformat()
+    now = datetime.now(timezone.utc)
+    try:
+        dur = (now - datetime.fromisoformat(started)).total_seconds()
+    except ValueError:
+        dur = None
+    warnings = list(dict.fromkeys(state.get("warnings", [])))
+    if info["mock"]:
+        warnings.insert(0, "Generated with the offline heuristic provider (no language model). Treat results as a rule-based preview.")
+    if gw.notice:
+        warnings.insert(0, gw.notice)
+    review = state.get("review") or {}
+    meta = dict(doc["metadata"])
+    parties = meta.get("parties") or []
+    if not parties:
+        for c in clauses:
+            if "Parties" in c["clause_types"]:
+                parties = [c["evidence"]["quote"][:200]]
                 break
+    meta["parties"] = parties
+    for key, ctype in (("agreement_date", "Agreement Date"), ("governing_law", "Governing Law")):
+        if not meta.get(key):
+            hit = next((c for c in clauses if ctype in c["clause_types"]), None)
+            if hit:
+                meta[key] = hit["evidence"]["quote"][:160]
 
-            except Exception as exc:
-                exc_str = str(exc).lower()
-                if any(k in exc_str for k in ["rate_limit", "rate limit", "tpm", "rpm", "413", "429", "too large"]):
-                    print(f"  [Report Generator] Rate limit hit. Retrying in {backoff}s... (Attempt {attempt+1}/{max_retries})")
-                    time.sleep(backoff)
-                    backoff *= 2.0
-                else:
-                    print(f"\n[ERROR - Report Generator Agent] LLM invocation or parsing failed: {exc}")
-                    errors.append(f"Summary generation error: {exc}")
-                    executive_summary = f"Contract analysis complete. Overall risk score: {overall_score}/10 with {high_count} high-risk clauses identified."
-                    risk_summary = f"Risk score {overall_score}/10 — {'HIGH' if overall_score >= 7 else 'MODERATE' if overall_score >= 4 else 'LOW'} risk."
-                    recommendations = ["Review all high-risk clauses with legal counsel before signing."]
-                    break
-
-        if not success and attempt == max_retries - 1:
-            errors.append(f"Summary generation failed after {max_retries} retries due to rate limits.")
-            executive_summary = f"Contract analysis complete. Overall risk score: {overall_score}/10 with {high_count} high-risk clauses identified."
-            risk_summary = f"Risk score {overall_score}/10 — {'HIGH' if overall_score >= 7 else 'MODERATE' if overall_score >= 4 else 'LOW'} risk."
-            recommendations = ["Review all high-risk clauses with legal counsel before signing."]
-
-    else:
-        executive_summary = "No clauses were identified in this document for risk assessment."
-        risk_summary = "Unable to assess risk — no clauses found."
-        recommendations = ["Ensure the uploaded document is a valid legal contract."]
-
-    # ── Assemble final report ───────────────────────────────────────────
-    report = ContractReport(
-        document_name=metadata["document_name"],
-        parties=metadata["parties"],
-        agreement_date=metadata["agreement_date"],
-        effective_date=metadata["effective_date"],
-        governing_law=metadata["governing_law"],
-        overall_risk_score=overall_score,
-        risk_summary=risk_summary,
-        total_clauses_found=len(identified),
-        high_risk_count=high_count,
-        medium_risk_count=medium_count,
-        low_risk_count=low_count,
-        identified_clauses=identified,
-        risk_assessments=assessed,
-        executive_summary=executive_summary,
-        recommendations=recommendations,
-        analysis_timestamp=datetime.now(timezone.utc).isoformat(),
-        page_count=page_count,
-    )
-
-    report_dict = report.model_dump()
-
-    print(f"  [Report Generator] Final report assembled — {len(identified)} clauses, score {overall_score}/10")
-
-    return {
-        "final_report": report_dict,
-        "status": "complete",
-        "errors": errors,
+    body = {
+        "document_name": state.get("filename") or "contract.pdf",
+        "metadata": meta, "quality": doc["quality"], "contract_type": state.get("contract_type", "Unknown"),
+        "executive_summary": "", "overall_risk_score": score, "overall_risk_band": band, "risk_distribution": dist,
+        "completeness_score": state.get("completeness_score", 0.0), "consistency_score": state.get("consistency_score", 100.0),
+        "clauses": clauses, "risks": risks, "missing_clauses": missing, "conflicts": state.get("conflicts", []),
+        "research": state.get("research", []), "negotiation": [n for n in state.get("negotiation", []) if n.get("review_status") != "rejected"],
+        "verification": state.get("verification") or {"passed": False, "issues": []},
+        "run": RunInfo(workflow_id=wf, provider=info["provider"], model=info["model"], mock=info["mock"], started_at=started,
+                       finished_at=now.isoformat(), duration_s=dur, status="completed_with_warnings" if warnings or not (state.get("verification") or {}).get("passed", False) else "completed",
+                       usage=UsageSummary(llm_calls=usage_raw["llm_calls"], prompt_tokens=usage_raw["prompt_tokens"],
+                                          completion_tokens=usage_raw["completion_tokens"], token_source=usage_raw["token_source"],
+                                          estimated_cost_usd=cost), warnings=warnings).model_dump(),
+        "human_review_summary": review.get("summary", {}), "extractor": state.get("extractor") or {}, "protections": state.get("protections", []),
+        "recommendations": [r["recommended_action"] for r in sorted(risks, key=lambda x: -x["severity_score"])[:5]],
     }
+    body["executive_summary"] = _executive_summary(body)
+    body["risk_adder_for_missing_protections"] = adder
+    report = ContractReport.model_validate({k: v for k, v in body.items() if k != "risk_adder_for_missing_protections"})
+    out = report.model_dump()
+    out["overall_risk_missing_adder"] = adder
+    return {"report": out}

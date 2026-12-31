@@ -1,29 +1,16 @@
-"""Central configuration for the Multi-Agent Legal Contract Review System."""
+"""Loads .env once and exposes the settings object. Kept as a thin module so older
+imports (``from config import ...``) keep working.
 
-import os
+The previous hand-written ``call_llm`` HTTP client has been replaced by the provider
+gateway in ``core/llm.py`` (LangChain chat models, retries, token accounting)."""
 from dotenv import load_dotenv
-from pathlib import Path
 
-load_dotenv(override=True)
+load_dotenv(override=False)  # real environment variables win over .env
 
-BASE_DIR = Path(__file__).resolve().parent
-UPLOAD_DIR = BASE_DIR / "uploads"
-REPORTS_DIR = BASE_DIR / "reports"
-CUAD_DIR = BASE_DIR / "cuad_data"
-DB_PATH = BASE_DIR / "contract_review.db"
+from core.settings import get_settings  # noqa: E402
 
-# Create directories
-UPLOAD_DIR.mkdir(exist_ok=True)
-REPORTS_DIR.mkdir(exist_ok=True)
-CUAD_DIR.mkdir(exist_ok=True)
-
-# Groq LLM Configuration
-GROQ_API_KEY = os.getenv("GROQ_API_KEY")
-GROQ_MODEL = os.getenv("GROQ_MODEL", "llama-3.1-8b-instant")
-
-# Database
+settings = get_settings()
+UPLOAD_DIR = settings.upload_dir
+REPORTS_DIR = settings.reports_dir
+DB_PATH = settings.db_path
 DATABASE_URL = f"sqlite:///{DB_PATH}"
-
-# CUAD Dataset
-CUAD_JSON_URL = "https://raw.githubusercontent.com/TheAtticusProject/cuad/main/CUADv1.json"
-CUAD_JSON_PATH = CUAD_DIR / "CUAD_v1" / "CUAD_v1" / "CUAD_v1.json"

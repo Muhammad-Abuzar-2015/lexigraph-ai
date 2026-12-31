@@ -1,0 +1,12 @@
+services:
+  lexigraph:
+    build: .
+    # Reachable from this computer only. Set LEGALLENS_API_KEYS in .env before opening it to a network.
+    ports: ["127.0.0.1:8000:8000"]
+    env_file:
+      - path: .env
+        required: false
+    volumes: ["lexigraph:/state"]
+    restart: unless-stopped
+volumes:
+  lexigraph:

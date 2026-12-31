@@ -1,0 +1,3725 @@
+{
+ "model": "cuad-roberta",
+ "split": "validation",
+ "created_at": "2026-12-31T06:48:09+00:00",
+ "contracts": 81,
+ "annotations": 2081,
+ "seconds": 183.0,
+ "seconds_per_contract": 2.26,
+ "hardware": "x86_64 CPU, no GPU",
+ "thresholds_from": "validation",
+ "training": {
+  "model": "cuad-roberta",
+  "base": "roberta-base as shipped in spaCy en_core_web_trf 3.7.3 (MIT), already tuned by its authors for tagging, parsing and NER",
+  "windows": [
+   7085,
+   7017
+  ],
+  "steps": 1764,
+  "hyperparameters": {
+   "epochs": 2,
+   "batch": 8,
+   "lr": 5e-05,
+   "head_lr": 0.005,
+   "empty_windows_kept": 0.5,
+   "seed": 13,
+   "max_tokens": 512
+  },
+  "minutes": 87.2,
+  "history": [
+   {
+    "step": 25,
+    "epoch": 0.027,
+    "loss": 1.1172,
+    "minutes": 1.3
+   },
+   {
+    "step": 50,
+    "epoch": 0.055,
+    "loss": 0.9068,
+    "minutes": 2.5
+   },
+   {
+    "step": 75,
+    "epoch": 0.084,
+    "loss": 1.101,
+    "minutes": 3.6
+   },
+   {
+    "step": 100,
+    "epoch": 0.112,
+    "loss": 1.0321,
+    "minutes": 4.8
+   },
+   {
+    "step": 125,
+    "epoch": 0.14,
+    "loss": 0.9585,
+    "minutes": 5.9
+   },
+   {
+    "step": 150,
+    "epoch": 0.168,
+    "loss": 0.8908,
+    "minutes": 7.2
+   },
+   {
+    "step": 175,
+    "epoch": 0.196,
+    "loss": 0.7332,
+    "minutes": 8.4
+   },
+   {
+    "step": 200,
+    "epoch": 0.225,
+    "loss": 0.7385,
+    "minutes": 9.7
+   },
+   {
+    "step": 225,
+    "epoch": 0.253,
+    "loss": 0.8418,
+    "minutes": 11.3
+   },
+   {
+    "step": 250,
+    "epoch": 0.281,
+    "loss": 0.6312,
+    "minutes": 12.6
+   },
+   {
+    "step": 275,
+    "epoch": 0.309,
+    "loss": 0.5152,
+    "minutes": 13.8
+   },
+   {
+    "step": 300,
+    "epoch": 0.338,
+    "loss": 0.615,
+    "minutes": 15.4
+   },
+   {
+    "step": 325,
+    "epoch": 0.366,
+    "loss": 0.6888,
+    "minutes": 16.7
+   },
+   {
+    "step": 350,
+    "epoch": 0.394,
+    "loss": 0.5984,
+    "minutes": 18.1
+   },
+   {
+    "step": 375,
+    "epoch": 0.422,
+    "loss": 0.4989,
+    "minutes": 19.6
+   },
+   {
+    "step": 400,
+    "epoch": 0.451,
+    "loss": 0.6059,
+    "minutes": 20.9
+   },
+   {
+    "step": 425,
+    "epoch": 0.479,
+    "loss": 0.5739,
+    "minutes": 22.1
+   },
+   {
+    "step": 450,
+    "epoch": 0.507,
+    "loss": 0.5663,
+    "minutes": 23.3
+   },
+   {
+    "step": 475,
+    "epoch": 0.535,
+    "loss": 0.6142,
+    "minutes": 24.5
+   },
+   {
+    "step": 500,
+    "epoch": 0.563,
+    "loss": 0.5125,
+    "minutes": 25.7
+   },
+   {
+    "step": 525,
+    "epoch": 0.592,
+    "loss": 0.668,
+    "minutes": 26.8
+   },
+   {
+    "step": 550,
+    "epoch": 0.62,
+    "loss": 0.5078,
+    "minutes": 28.6
+   },
+   {
+    "step": 575,
+    "epoch": 0.648,
+    "loss": 0.5892,
+    "minutes": 32.0
+   },
+   {
+    "step": 600,
+    "epoch": 0.676,
+    "loss": 0.5119,
+    "minutes": 33.2
+   },
+   {
+    "step": 625,
+    "epoch": 0.705,
+    "loss": 0.5388,
+    "minutes": 34.3
+   },
+   {
+    "step": 650,
+    "epoch": 0.733,
+    "loss": 0.4501,
+    "minutes": 35.5
+   },
+   {
+    "step": 675,
+    "epoch": 0.761,
+    "loss": 0.4888,
+    "minutes": 36.6
+   },
+   {
+    "step": 700,
+    "epoch": 0.789,
+    "loss": 0.5352,
+    "minutes": 37.8
+   },
+   {
+    "step": 725,
+    "epoch": 0.818,
+    "loss": 0.434,
+    "minutes": 38.9
+   },
+   {
+    "step": 750,
+    "epoch": 0.846,
+    "loss": 0.5998,
+    "minutes": 40.1
+   },
+   {
+    "step": 775,
+    "epoch": 0.874,
+    "loss": 0.4579,
+    "minutes": 41.2
+   },
+   {
+    "step": 800,
+    "epoch": 0.902,
+    "loss": 0.4446,
+    "minutes": 42.3
+   },
+   {
+    "step": 825,
+    "epoch": 0.93,
+    "loss": 0.4933,
+    "minutes": 43.5
+   },
+   {
+    "step": 850,
+    "epoch": 0.959,
+    "loss": 0.4146,
+    "minutes": 44.7
+   },
+   {
+    "step": 875,
+    "epoch": 0.987,
+    "loss": 0.451,
+    "minutes": 45.8
+   },
+   {
+    "step": 900,
+    "epoch": 1.015,
+    "loss": 0.3896,
+    "minutes": 46.9
+   },
+   {
+    "step": 925,
+    "epoch": 1.043,
+    "loss": 0.4053,
+    "minutes": 48.1
+   },
+   {
+    "step": 950,
+    "epoch": 1.072,
+    "loss": 0.4712,
+    "minutes": 49.2
+   },
+   {
+    "step": 975,
+    "epoch": 1.1,
+    "loss": 0.3549,
+    "minutes": 50.4
+   },
+   {
+    "step": 1000,
+    "epoch": 1.129,
+    "loss": 0.3302,
+    "minutes": 51.5
+   },
+   {
+    "step": 1025,
+    "epoch": 1.157,
+    "loss": 0.3178,
+    "minutes": 52.7
+   },
+   {
+    "step": 1050,
+    "epoch": 1.186,
+    "loss": 0.3422,
+    "minutes": 53.8
+   },
+   {
+    "step": 1075,
+    "epoch": 1.214,
+    "loss": 0.3788,
+    "minutes": 54.9
+   },
+   {
+    "step": 1100,
+    "epoch": 1.243,
+    "loss": 0.44,
+    "minutes": 56.1
+   },
+   {
+    "step": 1125,
+    "epoch": 1.271,
+    "loss": 0.3299,
+    "minutes": 57.2
+   },
+   {
+    "step": 1150,
+    "epoch": 1.3,
+    "loss": 0.3602,
+    "minutes": 58.4
+   },
+   {
+    "step": 1175,
+    "epoch": 1.328,
+    "loss": 0.3086,
+    "minutes": 59.5
+   },
+   {
+    "step": 1200,
+    "epoch": 1.357,
+    "loss": 0.3561,
+    "minutes": 60.7
+   },
+   {
+    "step": 1225,
+    "epoch": 1.385,
+    "loss": 0.2939,
+    "minutes": 61.9
+   },
+   {
+    "step": 1250,
+    "epoch": 1.414,
+    "loss": 0.2824,
+    "minutes": 63.1
+   },
+   {
+    "step": 1275,
+    "epoch": 1.442,
+    "loss": 0.3394,
+    "minutes": 64.2
+   },
+   {
+    "step": 1300,
+    "epoch": 1.471,
+    "loss": 0.3923,
+    "minutes": 65.4
+   },
+   {
+    "step": 1325,
+    "epoch": 1.499,
+    "loss": 0.3621,
+    "minutes": 66.6
+   },
+   {
+    "step": 1350,
+    "epoch": 1.528,
+    "loss": 0.2748,
+    "minutes": 67.7
+   },
+   {
+    "step": 1375,
+    "epoch": 1.556,
+    "loss": 0.2854,
+    "minutes": 68.9
+   },
+   {
+    "step": 1400,
+    "epoch": 1.585,
+    "loss": 0.2924,
+    "minutes": 70.1
+   },
+   {
+    "step": 1425,
+    "epoch": 1.613,
+    "loss": 0.3607,
+    "minutes": 71.3
+   },
+   {
+    "step": 1450,
+    "epoch": 1.642,
+    "loss": 0.2987,
+    "minutes": 72.4
+   },
+   {
+    "step": 1475,
+    "epoch": 1.67,
+    "loss": 0.2452,
+    "minutes": 73.6
+   },
+   {
+    "step": 1500,
+    "epoch": 1.699,
+    "loss": 0.2639,
+    "minutes": 74.8
+   },
+   {
+    "step": 1525,
+    "epoch": 1.727,
+    "loss": 0.3849,
+    "minutes": 75.9
+   },
+   {
+    "step": 1550,
+    "epoch": 1.756,
+    "loss": 0.3244,
+    "minutes": 77.1
+   },
+   {
+    "step": 1575,
+    "epoch": 1.784,
+    "loss": 0.3178,
+    "minutes": 78.2
+   },
+   {
+    "step": 1600,
+    "epoch": 1.813,
+    "loss": 0.3168,
+    "minutes": 79.4
+   },
+   {
+    "step": 1625,
+    "epoch": 1.841,
+    "loss": 0.2667,
+    "minutes": 80.6
+   },
+   {
+    "step": 1650,
+    "epoch": 1.87,
+    "loss": 0.2707,
+    "minutes": 81.8
+   },
+   {
+    "step": 1675,
+    "epoch": 1.898,
+    "loss": 0.2981,
+    "minutes": 83.0
+   },
+   {
+    "step": 1700,
+    "epoch": 1.927,
+    "loss": 0.2704,
+    "minutes": 84.2
+   },
+   {
+    "step": 1725,
+    "epoch": 1.955,
+    "loss": 0.2695,
+    "minutes": 85.4
+   },
+   {
+    "step": 1750,
+    "epoch": 1.984,
+    "loss": 0.3183,
+    "minutes": 86.5
+   }
+  ],
+  "contracts": 323
+ },
+ "matching": "Word-set Jaccard overlap of at least 0.5, as in the CUAD authors' evaluate.py",
+ "aupr": 0.6314,
+ "precision_at_80_recall": 0.4385,
+ "precision_at_90_recall": 0.0,
+ "spans": {
+  "micro": {
+   "precision": 0.6721,
+   "recall": 0.717,
+   "f1": 0.6938,
+   "tp": 1492,
+   "fp": 728,
+   "fn": 589
+  },
+  "macro": {
+   "precision": 0.6213,
+   "recall": 0.5949,
+   "f1": 0.5845
+  }
+ },
+ "exact_spans": {
+  "micro": {
+   "precision": 0.3501,
+   "recall": 0.3806,
+   "f1": 0.3647
+  },
+  "macro": {
+   "precision": 0.3682,
+   "recall": 0.3486,
+   "f1": 0.3441
+  }
+ },
+ "presence": {
+  "micro": {
+   "precision": 0.9092,
+   "recall": 0.8327,
+   "f1": 0.8693,
+   "tp": 891,
+   "fp": 89,
+   "fn": 179,
+   "tn": 2162
+  },
+  "macro": {
+   "precision": 0.7913,
+   "recall": 0.7205,
+   "f1": 0.7401
+  }
+ },
+ "calibration": {
+  "bins": [
+   {
+    "from": 0.0,
+    "to": 0.1,
+    "predictions": 1893,
+    "mean_confidence": 0.0704,
+    "correct": 0.0438
+   },
+   {
+    "from": 0.1,
+    "to": 0.2,
+    "predictions": 1153,
+    "mean_confidence": 0.1402,
+    "correct": 0.1448
+   },
+   {
+    "from": 0.2,
+    "to": 0.3,
+    "predictions": 503,
+    "mean_confidence": 0.2448,
+    "correct": 0.2326
+   },
+   {
+    "from": 0.3,
+    "to": 0.4,
+    "predictions": 377,
+    "mean_confidence": 0.3474,
+    "correct": 0.3342
+   },
+   {
+    "from": 0.4,
+    "to": 0.5,
+    "predictions": 335,
+    "mean_confidence": 0.4488,
+    "correct": 0.3612
+   },
+   {
+    "from": 0.5,
+    "to": 0.6,
+    "predictions": 261,
+    "mean_confidence": 0.5466,
+    "correct": 0.4751
+   },
+   {
+    "from": 0.6,
+    "to": 0.7,
+    "predictions": 270,
+    "mean_confidence": 0.6505,
+    "correct": 0.5741
+   },
+   {
+    "from": 0.7,
+    "to": 0.8,
+    "predictions": 281,
+    "mean_confidence": 0.7497,
+    "correct": 0.637
+   },
+   {
+    "from": 0.8,
+    "to": 0.9,
+    "predictions": 357,
+    "mean_confidence": 0.8538,
+    "correct": 0.6695
+   },
+   {
+    "from": 0.9,
+    "to": 1.0,
+    "predictions": 791,
+    "mean_confidence": 0.9577,
+    "correct": 0.8066
+   }
+  ],
+  "expected_calibration_error": 0.0566
+ },
+ "curve": [
+  {
+   "threshold": 0.99,
+   "precision": 0.8091,
+   "recall": 0.0428
+  },
+  {
+   "threshold": 0.98,
+   "precision": 0.8553,
+   "recall": 0.0937
+  },
+  {
+   "threshold": 0.97,
+   "precision": 0.858,
+   "recall": 0.1365
+  },
+  {
+   "threshold": 0.96,
+   "precision": 0.835,
+   "recall": 0.1653
+  },
+  {
+   "threshold": 0.95,
+   "precision": 0.828,
+   "recall": 0.1989
+  },
+  {
+   "threshold": 0.94,
+   "precision": 0.829,
+   "recall": 0.2283
+  },
+  {
+   "threshold": 0.93,
+   "precision": 0.8212,
+   "recall": 0.2537
+  },
+  {
+   "threshold": 0.92,
+   "precision": 0.8158,
+   "recall": 0.2787
+  },
+  {
+   "threshold": 0.91,
+   "precision": 0.8181,
+   "recall": 0.296
+  },
+  {
+   "threshold": 0.9,
+   "precision": 0.813,
+   "recall": 0.3196
+  },
+  {
+   "threshold": 0.89,
+   "precision": 0.8124,
+   "recall": 0.333
+  },
+  {
+   "threshold": 0.88,
+   "precision": 0.8022,
+   "recall": 0.3469
+  },
+  {
+   "threshold": 0.87,
+   "precision": 0.7962,
+   "recall": 0.3604
+  },
+  {
+   "threshold": 0.86,
+   "precision": 0.7886,
+   "recall": 0.3729
+  },
+  {
+   "threshold": 0.85,
+   "precision": 0.7852,
+   "recall": 0.3864
+  },
+  {
+   "threshold": 0.84,
+   "precision": 0.7842,
+   "recall": 0.3998
+  },
+  {
+   "threshold": 0.83,
+   "precision": 0.7819,
+   "recall": 0.4118
+  },
+  {
+   "threshold": 0.82,
+   "precision": 0.7768,
+   "recall": 0.4181
+  },
+  {
+   "threshold": 0.81,
+   "precision": 0.7763,
+   "recall": 0.4286
+  },
+  {
+   "threshold": 0.8,
+   "precision": 0.7707,
+   "recall": 0.4378
+  },
+  {
+   "threshold": 0.79,
+   "precision": 0.7688,
+   "recall": 0.4474
+  },
+  {
+   "threshold": 0.78,
+   "precision": 0.7674,
+   "recall": 0.4551
+  },
+  {
+   "threshold": 0.77,
+   "precision": 0.7654,
+   "recall": 0.4656
+  },
+  {
+   "threshold": 0.76,
+   "precision": 0.7641,
+   "recall": 0.4748
+  },
+  {
+   "threshold": 0.75,
+   "precision": 0.763,
+   "recall": 0.4858
+  },
+  {
+   "threshold": 0.74,
+   "precision": 0.7589,
+   "recall": 0.493
+  },
+  {
+   "threshold": 0.73,
+   "precision": 0.7578,
+   "recall": 0.5036
+  },
+  {
+   "threshold": 0.72,
+   "precision": 0.7544,
+   "recall": 0.5108
+  },
+  {
+   "threshold": 0.71,
+   "precision": 0.7484,
+   "recall": 0.5161
+  },
+  {
+   "threshold": 0.7,
+   "precision": 0.7452,
+   "recall": 0.5243
+  },
+  {
+   "threshold": 0.69,
+   "precision": 0.7436,
+   "recall": 0.5324
+  },
+  {
+   "threshold": 0.68,
+   "precision": 0.7423,
+   "recall": 0.5411
+  },
+  {
+   "threshold": 0.67,
+   "precision": 0.7375,
+   "recall": 0.5469
+  },
+  {
+   "threshold": 0.66,
+   "precision": 0.7347,
+   "recall": 0.555
+  },
+  {
+   "threshold": 0.65,
+   "precision": 0.7329,
+   "recall": 0.5617
+  },
+  {
+   "threshold": 0.64,
+   "precision": 0.7304,
+   "recall": 0.569
+  },
+  {
+   "threshold": 0.63,
+   "precision": 0.7296,
+   "recall": 0.5757
+  },
+  {
+   "threshold": 0.62,
+   "precision": 0.7255,
+   "recall": 0.5805
+  },
+  {
+   "threshold": 0.61,
+   "precision": 0.7182,
+   "recall": 0.5853
+  },
+  {
+   "threshold": 0.6,
+   "precision": 0.7166,
+   "recall": 0.593
+  },
+  {
+   "threshold": 0.59,
+   "precision": 0.7145,
+   "recall": 0.5963
+  },
+  {
+   "threshold": 0.58,
+   "precision": 0.7086,
+   "recall": 0.6007
+  },
+  {
+   "threshold": 0.57,
+   "precision": 0.7065,
+   "recall": 0.605
+  },
+  {
+   "threshold": 0.56,
+   "precision": 0.7041,
+   "recall": 0.6093
+  },
+  {
+   "threshold": 0.55,
+   "precision": 0.7035,
+   "recall": 0.618
+  },
+  {
+   "threshold": 0.54,
+   "precision": 0.6979,
+   "recall": 0.6228
+  },
+  {
+   "threshold": 0.53,
+   "precision": 0.6937,
+   "recall": 0.629
+  },
+  {
+   "threshold": 0.52,
+   "precision": 0.69,
+   "recall": 0.6353
+  },
+  {
+   "threshold": 0.51,
+   "precision": 0.6864,
+   "recall": 0.6396
+  },
+  {
+   "threshold": 0.5,
+   "precision": 0.6823,
+   "recall": 0.6449
+  },
+  {
+   "threshold": 0.49,
+   "precision": 0.6775,
+   "recall": 0.6502
+  },
+  {
+   "threshold": 0.48,
+   "precision": 0.6723,
+   "recall": 0.6545
+  },
+  {
+   "threshold": 0.47,
+   "precision": 0.6662,
+   "recall": 0.6579
+  },
+  {
+   "threshold": 0.46,
+   "precision": 0.6627,
+   "recall": 0.6617
+  },
+  {
+   "threshold": 0.45,
+   "precision": 0.6576,
+   "recall": 0.6655
+  },
+  {
+   "threshold": 0.44,
+   "precision": 0.6536,
+   "recall": 0.6737
+  },
+  {
+   "threshold": 0.43,
+   "precision": 0.6478,
+   "recall": 0.678
+  },
+  {
+   "threshold": 0.42,
+   "precision": 0.6428,
+   "recall": 0.6857
+  },
+  {
+   "threshold": 0.41,
+   "precision": 0.636,
+   "recall": 0.6886
+  },
+  {
+   "threshold": 0.4,
+   "precision": 0.6319,
+   "recall": 0.692
+  },
+  {
+   "threshold": 0.39,
+   "precision": 0.6271,
+   "recall": 0.6949
+  },
+  {
+   "threshold": 0.38,
+   "precision": 0.6245,
+   "recall": 0.6992
+  },
+  {
+   "threshold": 0.37,
+   "precision": 0.6194,
+   "recall": 0.703
+  },
+  {
+   "threshold": 0.36,
+   "precision": 0.6154,
+   "recall": 0.7074
+  },
+  {
+   "threshold": 0.35,
+   "precision": 0.6084,
+   "recall": 0.7122
+  },
+  {
+   "threshold": 0.34,
+   "precision": 0.6049,
+   "recall": 0.7179
+  },
+  {
+   "threshold": 0.33,
+   "precision": 0.5986,
+   "recall": 0.7222
+  },
+  {
+   "threshold": 0.32,
+   "precision": 0.5934,
+   "recall": 0.7266
+  },
+  {
+   "threshold": 0.31,
+   "precision": 0.5872,
+   "recall": 0.7314
+  },
+  {
+   "threshold": 0.3,
+   "precision": 0.5841,
+   "recall": 0.7357
+  },
+  {
+   "threshold": 0.29,
+   "precision": 0.5787,
+   "recall": 0.7386
+  },
+  {
+   "threshold": 0.28,
+   "precision": 0.5743,
+   "recall": 0.741
+  },
+  {
+   "threshold": 0.27,
+   "precision": 0.5688,
+   "recall": 0.7472
+  },
+  {
+   "threshold": 0.26,
+   "precision": 0.561,
+   "recall": 0.7487
+  },
+  {
+   "threshold": 0.25,
+   "precision": 0.556,
+   "recall": 0.7535
+  },
+  {
+   "threshold": 0.24,
+   "precision": 0.5497,
+   "recall": 0.7568
+  },
+  {
+   "threshold": 0.23,
+   "precision": 0.5453,
+   "recall": 0.7607
+  },
+  {
+   "threshold": 0.22,
+   "precision": 0.5379,
+   "recall": 0.7636
+  },
+  {
+   "threshold": 0.21,
+   "precision": 0.5294,
+   "recall": 0.7669
+  },
+  {
+   "threshold": 0.2,
+   "precision": 0.5211,
+   "recall": 0.7717
+  },
+  {
+   "threshold": 0.19,
+   "precision": 0.514,
+   "recall": 0.7785
+  },
+  {
+   "threshold": 0.18,
+   "precision": 0.5042,
+   "recall": 0.7809
+  },
+  {
+   "threshold": 0.17,
+   "precision": 0.493,
+   "recall": 0.7828
+  },
+  {
+   "threshold": 0.16,
+   "precision": 0.4858,
+   "recall": 0.7876
+  },
+  {
+   "threshold": 0.15,
+   "precision": 0.4757,
+   "recall": 0.7895
+  },
+  {
+   "threshold": 0.14,
+   "precision": 0.4639,
+   "recall": 0.7934
+  },
+  {
+   "threshold": 0.13,
+   "precision": 0.4515,
+   "recall": 0.7991
+  },
+  {
+   "threshold": 0.12,
+   "precision": 0.4385,
+   "recall": 0.8039
+  },
+  {
+   "threshold": 0.11,
+   "precision": 0.4242,
+   "recall": 0.8131
+  },
+  {
+   "threshold": 0.1,
+   "precision": 0.4093,
+   "recall": 0.8198
+  },
+  {
+   "threshold": 0.09,
+   "precision": 0.3916,
+   "recall": 0.8251
+  },
+  {
+   "threshold": 0.08,
+   "precision": 0.3712,
+   "recall": 0.8299
+  },
+  {
+   "threshold": 0.07,
+   "precision": 0.3462,
+   "recall": 0.8361
+  },
+  {
+   "threshold": 0.06,
+   "precision": 0.3171,
+   "recall": 0.8381
+  },
+  {
+   "threshold": 0.05,
+   "precision": 0.2908,
+   "recall": 0.8419
+  },
+  {
+   "threshold": 0.04,
+   "precision": 0.2727,
+   "recall": 0.8486
+  },
+  {
+   "threshold": 0.03,
+   "precision": 0.2518,
+   "recall": 0.8563
+  },
+  {
+   "threshold": 0.02,
+   "precision": 0.2222,
+   "recall": 0.8645
+  },
+  {
+   "threshold": 0.01,
+   "precision": 0.2222,
+   "recall": 0.8645
+  },
+  {
+   "threshold": 0.001,
+   "precision": 0.2222,
+   "recall": 0.8645
+  },
+  {
+   "threshold": 0.0,
+   "precision": 0.2222,
+   "recall": 0.8645
+  }
+ ],
+ "per_category": [
+  {
+   "category": "Document Name",
+   "threshold": 0.339,
+   "annotations": 82,
+   "predictions": 97,
+   "tp": 62,
+   "fp": 20,
+   "fn": 20,
+   "precision": 0.7561,
+   "recall": 0.7561,
+   "f1": 0.7561,
+   "aupr": 0.6837,
+   "exact": {
+    "precision": 0.2887,
+    "recall": 0.3415,
+    "f1": 0.3128
+   },
+   "presence": {
+    "tp": 68,
+    "fp": 0,
+    "fn": 13,
+    "tn": 0,
+    "precision": 1.0,
+    "recall": 0.8395,
+    "f1": 0.9128
+   }
+  },
+  {
+   "category": "Parties",
+   "threshold": 0.279,
+   "annotations": 366,
+   "predictions": 379,
+   "tp": 317,
+   "fp": 65,
+   "fn": 49,
+   "precision": 0.8298,
+   "recall": 0.8661,
+   "f1": 0.8476,
+   "aupr": 0.8594,
+   "exact": {
+    "precision": 0.1926,
+    "recall": 0.1995,
+    "f1": 0.196
+   },
+   "presence": {
+    "tp": 76,
+    "fp": 0,
+    "fn": 5,
+    "tn": 0,
+    "precision": 1.0,
+    "recall": 0.9383,
+    "f1": 0.9682
+   }
+  },
+  {
+   "category": "Agreement Date",
+   "threshold": 0.441,
+   "annotations": 75,
+   "predictions": 84,
+   "tp": 62,
+   "fp": 16,
+   "fn": 13,
+   "precision": 0.7949,
+   "recall": 0.8267,
+   "f1": 0.8105,
+   "aupr": 0.8221,
+   "exact": {
+    "precision": 0.5833,
+    "recall": 0.6533,
+    "f1": 0.6164
+   },
+   "presence": {
+    "tp": 66,
+    "fp": 2,
+    "fn": 9,
+    "tn": 4,
+    "precision": 0.9706,
+    "recall": 0.88,
+    "f1": 0.9231
+   }
+  },
+  {
+   "category": "Effective Date",
+   "threshold": 0.49,
+   "annotations": 76,
+   "predictions": 60,
+   "tp": 44,
+   "fp": 16,
+   "fn": 32,
+   "precision": 0.7333,
+   "recall": 0.5789,
+   "f1": 0.6471,
+   "aupr": 0.5861,
+   "exact": {
+    "precision": 0.4167,
+    "recall": 0.3289,
+    "f1": 0.3676
+   },
+   "presence": {
+    "tp": 51,
+    "fp": 1,
+    "fn": 17,
+    "tn": 12,
+    "precision": 0.9808,
+    "recall": 0.75,
+    "f1": 0.85
+   }
+  },
+  {
+   "category": "Expiration Date",
+   "threshold": 0.428,
+   "annotations": 81,
+   "predictions": 82,
+   "tp": 65,
+   "fp": 16,
+   "fn": 16,
+   "precision": 0.8025,
+   "recall": 0.8025,
+   "f1": 0.8025,
+   "aupr": 0.7696,
+   "exact": {
+    "precision": 0.5122,
+    "recall": 0.5185,
+    "f1": 0.5153
+   },
+   "presence": {
+    "tp": 68,
+    "fp": 2,
+    "fn": 5,
+    "tn": 6,
+    "precision": 0.9714,
+    "recall": 0.9315,
+    "f1": 0.951
+   }
+  },
+  {
+   "category": "Renewal Term",
+   "threshold": 0.62,
+   "annotations": 36,
+   "predictions": 34,
+   "tp": 29,
+   "fp": 5,
+   "fn": 7,
+   "precision": 0.8529,
+   "recall": 0.8056,
+   "f1": 0.8286,
+   "aupr": 0.8064,
+   "exact": {
+    "precision": 0.7647,
+    "recall": 0.7222,
+    "f1": 0.7429
+   },
+   "presence": {
+    "tp": 27,
+    "fp": 1,
+    "fn": 4,
+    "tn": 49,
+    "precision": 0.9643,
+    "recall": 0.871,
+    "f1": 0.9153
+   }
+  },
+  {
+   "category": "Notice Period To Terminate Renewal",
+   "threshold": 0.558,
+   "annotations": 22,
+   "predictions": 22,
+   "tp": 14,
+   "fp": 7,
+   "fn": 8,
+   "precision": 0.6667,
+   "recall": 0.6364,
+   "f1": 0.6512,
+   "aupr": 0.6904,
+   "exact": {
+    "precision": 0.5455,
+    "recall": 0.5455,
+    "f1": 0.5455
+   },
+   "presence": {
+    "tp": 13,
+    "fp": 4,
+    "fn": 6,
+    "tn": 58,
+    "precision": 0.7647,
+    "recall": 0.6842,
+    "f1": 0.7222
+   }
+  },
+  {
+   "category": "Governing Law",
+   "threshold": 0.669,
+   "annotations": 71,
+   "predictions": 73,
+   "tp": 68,
+   "fp": 5,
+   "fn": 3,
+   "precision": 0.9315,
+   "recall": 0.9577,
+   "f1": 0.9444,
+   "aupr": 0.9656,
+   "exact": {
+    "precision": 0.6712,
+    "recall": 0.6901,
+    "f1": 0.6806
+   },
+   "presence": {
+    "tp": 67,
+    "fp": 1,
+    "fn": 2,
+    "tn": 11,
+    "precision": 0.9853,
+    "recall": 0.971,
+    "f1": 0.9781
+   }
+  },
+  {
+   "category": "Most Favored Nation",
+   "threshold": 0.774,
+   "annotations": 6,
+   "predictions": 2,
+   "tp": 2,
+   "fp": 0,
+   "fn": 4,
+   "precision": 1.0,
+   "recall": 0.3333,
+   "f1": 0.5,
+   "aupr": 0.3333,
+   "exact": {
+    "precision": 0.5,
+    "recall": 0.1667,
+    "f1": 0.25
+   },
+   "presence": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 3,
+    "tn": 77,
+    "precision": 1.0,
+    "recall": 0.25,
+    "f1": 0.4
+   }
+  },
+  {
+   "category": "Non-Compete",
+   "threshold": 0.847,
+   "annotations": 29,
+   "predictions": 20,
+   "tp": 11,
+   "fp": 9,
+   "fn": 18,
+   "precision": 0.55,
+   "recall": 0.3793,
+   "f1": 0.449,
+   "aupr": 0.3642,
+   "exact": {
+    "precision": 0.4,
+    "recall": 0.2759,
+    "f1": 0.3265
+   },
+   "presence": {
+    "tp": 10,
+    "fp": 3,
+    "fn": 5,
+    "tn": 63,
+    "precision": 0.7692,
+    "recall": 0.6667,
+    "f1": 0.7143
+   }
+  },
+  {
+   "category": "Exclusivity",
+   "threshold": 0.516,
+   "annotations": 63,
+   "predictions": 30,
+   "tp": 26,
+   "fp": 4,
+   "fn": 37,
+   "precision": 0.8667,
+   "recall": 0.4127,
+   "f1": 0.5591,
+   "aupr": 0.5382,
+   "exact": {
+    "precision": 0.5333,
+    "recall": 0.254,
+    "f1": 0.3441
+   },
+   "presence": {
+    "tp": 14,
+    "fp": 3,
+    "fn": 14,
+    "tn": 50,
+    "precision": 0.8235,
+    "recall": 0.5,
+    "f1": 0.6222
+   }
+  },
+  {
+   "category": "No-Solicit Of Customers",
+   "threshold": 0.259,
+   "annotations": 5,
+   "predictions": 5,
+   "tp": 3,
+   "fp": 2,
+   "fn": 2,
+   "precision": 0.6,
+   "recall": 0.6,
+   "f1": 0.6,
+   "aupr": 0.4013,
+   "exact": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "presence": {
+    "tp": 2,
+    "fp": 2,
+    "fn": 1,
+    "tn": 76,
+    "precision": 0.5,
+    "recall": 0.6667,
+    "f1": 0.5714
+   }
+  },
+  {
+   "category": "Competitive Restriction Exception",
+   "threshold": 0.279,
+   "annotations": 10,
+   "predictions": 20,
+   "tp": 5,
+   "fp": 15,
+   "fn": 5,
+   "precision": 0.25,
+   "recall": 0.5,
+   "f1": 0.3333,
+   "aupr": 0.1662,
+   "exact": {
+    "precision": 0.15,
+    "recall": 0.3,
+    "f1": 0.2
+   },
+   "presence": {
+    "tp": 4,
+    "fp": 6,
+    "fn": 3,
+    "tn": 68,
+    "precision": 0.4,
+    "recall": 0.5714,
+    "f1": 0.4706
+   }
+  },
+  {
+   "category": "No-Solicit Of Employees",
+   "threshold": 0.626,
+   "annotations": 14,
+   "predictions": 15,
+   "tp": 12,
+   "fp": 3,
+   "fn": 2,
+   "precision": 0.8,
+   "recall": 0.8571,
+   "f1": 0.8276,
+   "aupr": 0.8393,
+   "exact": {
+    "precision": 0.5333,
+    "recall": 0.5714,
+    "f1": 0.5517
+   },
+   "presence": {
+    "tp": 8,
+    "fp": 0,
+    "fn": 0,
+    "tn": 73,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "category": "Non-Disparagement",
+   "threshold": 0.341,
+   "annotations": 5,
+   "predictions": 6,
+   "tp": 1,
+   "fp": 4,
+   "fn": 4,
+   "precision": 0.2,
+   "recall": 0.2,
+   "f1": 0.2,
+   "aupr": 0.04,
+   "exact": {
+    "precision": 0.1667,
+    "recall": 0.2,
+    "f1": 0.1818
+   },
+   "presence": {
+    "tp": 2,
+    "fp": 2,
+    "fn": 2,
+    "tn": 75,
+    "precision": 0.5,
+    "recall": 0.5,
+    "f1": 0.5
+   }
+  },
+  {
+   "category": "Termination For Convenience",
+   "threshold": 0.577,
+   "annotations": 41,
+   "predictions": 32,
+   "tp": 23,
+   "fp": 9,
+   "fn": 18,
+   "precision": 0.7188,
+   "recall": 0.561,
+   "f1": 0.6301,
+   "aupr": 0.629,
+   "exact": {
+    "precision": 0.5312,
+    "recall": 0.4146,
+    "f1": 0.4658
+   },
+   "presence": {
+    "tp": 23,
+    "fp": 3,
+    "fn": 7,
+    "tn": 48,
+    "precision": 0.8846,
+    "recall": 0.7667,
+    "f1": 0.8214
+   }
+  },
+  {
+   "category": "Rofr/Rofo/Rofn",
+   "threshold": 0.303,
+   "annotations": 18,
+   "predictions": 29,
+   "tp": 13,
+   "fp": 17,
+   "fn": 5,
+   "precision": 0.4333,
+   "recall": 0.7222,
+   "f1": 0.5417,
+   "aupr": 0.4441,
+   "exact": {
+    "precision": 0.3103,
+    "recall": 0.5,
+    "f1": 0.383
+   },
+   "presence": {
+    "tp": 7,
+    "fp": 5,
+    "fn": 2,
+    "tn": 67,
+    "precision": 0.5833,
+    "recall": 0.7778,
+    "f1": 0.6667
+   }
+  },
+  {
+   "category": "Change Of Control",
+   "threshold": 0.671,
+   "annotations": 39,
+   "predictions": 21,
+   "tp": 14,
+   "fp": 7,
+   "fn": 25,
+   "precision": 0.6667,
+   "recall": 0.359,
+   "f1": 0.4667,
+   "aupr": 0.4166,
+   "exact": {
+    "precision": 0.381,
+    "recall": 0.2051,
+    "f1": 0.2667
+   },
+   "presence": {
+    "tp": 10,
+    "fp": 2,
+    "fn": 8,
+    "tn": 61,
+    "precision": 0.8333,
+    "recall": 0.5556,
+    "f1": 0.6667
+   }
+  },
+  {
+   "category": "Anti-Assignment",
+   "threshold": 0.621,
+   "annotations": 98,
+   "predictions": 104,
+   "tp": 85,
+   "fp": 19,
+   "fn": 13,
+   "precision": 0.8173,
+   "recall": 0.8673,
+   "f1": 0.8416,
+   "aupr": 0.8811,
+   "exact": {
+    "precision": 0.5769,
+    "recall": 0.6122,
+    "f1": 0.5941
+   },
+   "presence": {
+    "tp": 58,
+    "fp": 1,
+    "fn": 2,
+    "tn": 20,
+    "precision": 0.9831,
+    "recall": 0.9667,
+    "f1": 0.9748
+   }
+  },
+  {
+   "category": "Revenue/Profit Sharing",
+   "threshold": 0.51,
+   "annotations": 48,
+   "predictions": 50,
+   "tp": 30,
+   "fp": 19,
+   "fn": 18,
+   "precision": 0.6122,
+   "recall": 0.625,
+   "f1": 0.6186,
+   "aupr": 0.6161,
+   "exact": {
+    "precision": 0.28,
+    "recall": 0.2917,
+    "f1": 0.2857
+   },
+   "presence": {
+    "tp": 15,
+    "fp": 1,
+    "fn": 4,
+    "tn": 61,
+    "precision": 0.9375,
+    "recall": 0.7895,
+    "f1": 0.8571
+   }
+  },
+  {
+   "category": "Price Restrictions",
+   "threshold": 0.117,
+   "annotations": 8,
+   "predictions": 4,
+   "tp": 3,
+   "fp": 1,
+   "fn": 5,
+   "precision": 0.75,
+   "recall": 0.375,
+   "f1": 0.5,
+   "aupr": 0.3438,
+   "exact": {
+    "precision": 0.75,
+    "recall": 0.375,
+    "f1": 0.5
+   },
+   "presence": {
+    "tp": 2,
+    "fp": 1,
+    "fn": 3,
+    "tn": 75,
+    "precision": 0.6667,
+    "recall": 0.4,
+    "f1": 0.5
+   }
+  },
+  {
+   "category": "Minimum Commitment",
+   "threshold": 0.194,
+   "annotations": 58,
+   "predictions": 108,
+   "tp": 37,
+   "fp": 70,
+   "fn": 21,
+   "precision": 0.3458,
+   "recall": 0.6379,
+   "f1": 0.4485,
+   "aupr": 0.3558,
+   "exact": {
+    "precision": 0.1759,
+    "recall": 0.3276,
+    "f1": 0.2289
+   },
+   "presence": {
+    "tp": 22,
+    "fp": 7,
+    "fn": 5,
+    "tn": 47,
+    "precision": 0.7586,
+    "recall": 0.8148,
+    "f1": 0.7857
+   }
+  },
+  {
+   "category": "Volume Restriction",
+   "threshold": 0.269,
+   "annotations": 35,
+   "predictions": 33,
+   "tp": 18,
+   "fp": 14,
+   "fn": 17,
+   "precision": 0.5625,
+   "recall": 0.5143,
+   "f1": 0.5373,
+   "aupr": 0.4174,
+   "exact": {
+    "precision": 0.3333,
+    "recall": 0.3143,
+    "f1": 0.3235
+   },
+   "presence": {
+    "tp": 11,
+    "fp": 6,
+    "fn": 6,
+    "tn": 58,
+    "precision": 0.6471,
+    "recall": 0.6471,
+    "f1": 0.6471
+   }
+  },
+  {
+   "category": "Ip Ownership Assignment",
+   "threshold": 0.446,
+   "annotations": 39,
+   "predictions": 32,
+   "tp": 24,
+   "fp": 9,
+   "fn": 15,
+   "precision": 0.7273,
+   "recall": 0.6154,
+   "f1": 0.6667,
+   "aupr": 0.5673,
+   "exact": {
+    "precision": 0.5312,
+    "recall": 0.4359,
+    "f1": 0.4789
+   },
+   "presence": {
+    "tp": 14,
+    "fp": 1,
+    "fn": 3,
+    "tn": 63,
+    "precision": 0.9333,
+    "recall": 0.8235,
+    "f1": 0.875
+   }
+  },
+  {
+   "category": "Joint Ip Ownership",
+   "threshold": 0.115,
+   "annotations": 9,
+   "predictions": 17,
+   "tp": 7,
+   "fp": 8,
+   "fn": 2,
+   "precision": 0.4667,
+   "recall": 0.7778,
+   "f1": 0.5833,
+   "aupr": 0.5537,
+   "exact": {
+    "precision": 0.1176,
+    "recall": 0.2222,
+    "f1": 0.1538
+   },
+   "presence": {
+    "tp": 4,
+    "fp": 2,
+    "fn": 0,
+    "tn": 75,
+    "precision": 0.6667,
+    "recall": 1.0,
+    "f1": 0.8
+   }
+  },
+  {
+   "category": "License Grant",
+   "threshold": 0.539,
+   "annotations": 107,
+   "predictions": 121,
+   "tp": 83,
+   "fp": 33,
+   "fn": 24,
+   "precision": 0.7155,
+   "recall": 0.7757,
+   "f1": 0.7444,
+   "aupr": 0.6655,
+   "exact": {
+    "precision": 0.3802,
+    "recall": 0.4299,
+    "f1": 0.4035
+   },
+   "presence": {
+    "tp": 43,
+    "fp": 2,
+    "fn": 1,
+    "tn": 35,
+    "precision": 0.9556,
+    "recall": 0.9773,
+    "f1": 0.9663
+   }
+  },
+  {
+   "category": "Non-Transferable License",
+   "threshold": 0.504,
+   "annotations": 53,
+   "predictions": 42,
+   "tp": 35,
+   "fp": 7,
+   "fn": 18,
+   "precision": 0.8333,
+   "recall": 0.6604,
+   "f1": 0.7368,
+   "aupr": 0.7155,
+   "exact": {
+    "precision": 0.3095,
+    "recall": 0.2453,
+    "f1": 0.2737
+   },
+   "presence": {
+    "tp": 24,
+    "fp": 0,
+    "fn": 2,
+    "tn": 55,
+    "precision": 1.0,
+    "recall": 0.9231,
+    "f1": 0.96
+   }
+  },
+  {
+   "category": "Affiliate License-Licensor",
+   "threshold": 0.312,
+   "annotations": 2,
+   "predictions": 1,
+   "tp": 0,
+   "fp": 1,
+   "fn": 2,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "aupr": 0.0,
+   "exact": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "presence": {
+    "tp": 0,
+    "fp": 1,
+    "fn": 1,
+    "tn": 79,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   }
+  },
+  {
+   "category": "Affiliate License-Licensee",
+   "threshold": 0.151,
+   "annotations": 14,
+   "predictions": 48,
+   "tp": 12,
+   "fp": 34,
+   "fn": 2,
+   "precision": 0.2609,
+   "recall": 0.8571,
+   "f1": 0.4,
+   "aupr": 0.2367,
+   "exact": {
+    "precision": 0.1042,
+    "recall": 0.3571,
+    "f1": 0.1613
+   },
+   "presence": {
+    "tp": 7,
+    "fp": 2,
+    "fn": 1,
+    "tn": 71,
+    "precision": 0.7778,
+    "recall": 0.875,
+    "f1": 0.8235
+   }
+  },
+  {
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "threshold": 0.313,
+   "annotations": 1,
+   "predictions": 1,
+   "tp": 0,
+   "fp": 1,
+   "fn": 1,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "aupr": 0.0,
+   "exact": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "presence": {
+    "tp": 0,
+    "fp": 1,
+    "fn": 1,
+    "tn": 79,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   }
+  },
+  {
+   "category": "Irrevocable Or Perpetual License",
+   "threshold": 0.906,
+   "annotations": 32,
+   "predictions": 32,
+   "tp": 22,
+   "fp": 9,
+   "fn": 10,
+   "precision": 0.7097,
+   "recall": 0.6875,
+   "f1": 0.6984,
+   "aupr": 0.6314,
+   "exact": {
+    "precision": 0.2188,
+    "recall": 0.2188,
+    "f1": 0.2188
+   },
+   "presence": {
+    "tp": 9,
+    "fp": 0,
+    "fn": 6,
+    "tn": 66,
+    "precision": 1.0,
+    "recall": 0.6,
+    "f1": 0.75
+   }
+  },
+  {
+   "category": "Source Code Escrow",
+   "threshold": 0.326,
+   "annotations": 21,
+   "predictions": 14,
+   "tp": 11,
+   "fp": 4,
+   "fn": 10,
+   "precision": 0.7333,
+   "recall": 0.5238,
+   "f1": 0.6111,
+   "aupr": 0.6232,
+   "exact": {
+    "precision": 0.1429,
+    "recall": 0.0952,
+    "f1": 0.1143
+   },
+   "presence": {
+    "tp": 2,
+    "fp": 0,
+    "fn": 0,
+    "tn": 79,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "category": "Post-Termination Services",
+   "threshold": 0.629,
+   "annotations": 56,
+   "predictions": 38,
+   "tp": 23,
+   "fp": 16,
+   "fn": 33,
+   "precision": 0.5897,
+   "recall": 0.4107,
+   "f1": 0.4842,
+   "aupr": 0.4711,
+   "exact": {
+    "precision": 0.3158,
+    "recall": 0.2143,
+    "f1": 0.2553
+   },
+   "presence": {
+    "tp": 15,
+    "fp": 3,
+    "fn": 13,
+    "tn": 50,
+    "precision": 0.8333,
+    "recall": 0.5357,
+    "f1": 0.6522
+   }
+  },
+  {
+   "category": "Audit Rights",
+   "threshold": 0.361,
+   "annotations": 97,
+   "predictions": 175,
+   "tp": 74,
+   "fp": 101,
+   "fn": 23,
+   "precision": 0.4229,
+   "recall": 0.7629,
+   "f1": 0.5441,
+   "aupr": 0.5105,
+   "exact": {
+    "precision": 0.2971,
+    "recall": 0.5361,
+    "f1": 0.3824
+   },
+   "presence": {
+    "tp": 30,
+    "fp": 5,
+    "fn": 1,
+    "tn": 45,
+    "precision": 0.8571,
+    "recall": 0.9677,
+    "f1": 0.9091
+   }
+  },
+  {
+   "category": "Uncapped Liability",
+   "threshold": 0.604,
+   "annotations": 29,
+   "predictions": 20,
+   "tp": 16,
+   "fp": 4,
+   "fn": 13,
+   "precision": 0.8,
+   "recall": 0.5517,
+   "f1": 0.6531,
+   "aupr": 0.6783,
+   "exact": {
+    "precision": 0.5,
+    "recall": 0.3448,
+    "f1": 0.4082
+   },
+   "presence": {
+    "tp": 12,
+    "fp": 2,
+    "fn": 6,
+    "tn": 61,
+    "precision": 0.8571,
+    "recall": 0.6667,
+    "f1": 0.75
+   }
+  },
+  {
+   "category": "Cap On Liability",
+   "threshold": 0.438,
+   "annotations": 129,
+   "predictions": 155,
+   "tp": 97,
+   "fp": 55,
+   "fn": 32,
+   "precision": 0.6382,
+   "recall": 0.7519,
+   "f1": 0.6904,
+   "aupr": 0.6667,
+   "exact": {
+    "precision": 0.3871,
+    "recall": 0.4651,
+    "f1": 0.4225
+   },
+   "presence": {
+    "tp": 50,
+    "fp": 0,
+    "fn": 4,
+    "tn": 27,
+    "precision": 1.0,
+    "recall": 0.9259,
+    "f1": 0.9615
+   }
+  },
+  {
+   "category": "Liquidated Damages",
+   "threshold": 0.107,
+   "annotations": 35,
+   "predictions": 53,
+   "tp": 27,
+   "fp": 25,
+   "fn": 8,
+   "precision": 0.5192,
+   "recall": 0.7714,
+   "f1": 0.6207,
+   "aupr": 0.6006,
+   "exact": {
+    "precision": 0.283,
+    "recall": 0.4286,
+    "f1": 0.3409
+   },
+   "presence": {
+    "tp": 9,
+    "fp": 12,
+    "fn": 2,
+    "tn": 58,
+    "precision": 0.4286,
+    "recall": 0.8182,
+    "f1": 0.5625
+   }
+  },
+  {
+   "category": "Warranty Duration",
+   "threshold": 0.422,
+   "annotations": 40,
+   "predictions": 26,
+   "tp": 16,
+   "fp": 9,
+   "fn": 24,
+   "precision": 0.64,
+   "recall": 0.4,
+   "f1": 0.4923,
+   "aupr": 0.4452,
+   "exact": {
+    "precision": 0.3846,
+    "recall": 0.25,
+    "f1": 0.303
+   },
+   "presence": {
+    "tp": 11,
+    "fp": 2,
+    "fn": 4,
+    "tn": 64,
+    "precision": 0.8462,
+    "recall": 0.7333,
+    "f1": 0.7857
+   }
+  },
+  {
+   "category": "Insurance",
+   "threshold": 0.5,
+   "annotations": 107,
+   "predictions": 160,
+   "tp": 88,
+   "fp": 65,
+   "fn": 19,
+   "precision": 0.5752,
+   "recall": 0.8224,
+   "f1": 0.6769,
+   "aupr": 0.5492,
+   "exact": {
+    "precision": 0.2938,
+    "recall": 0.4393,
+    "f1": 0.3521
+   },
+   "presence": {
+    "tp": 26,
+    "fp": 1,
+    "fn": 2,
+    "tn": 52,
+    "precision": 0.963,
+    "recall": 0.9286,
+    "f1": 0.9455
+   }
+  },
+  {
+   "category": "Covenant Not To Sue",
+   "threshold": 0.757,
+   "annotations": 20,
+   "predictions": 15,
+   "tp": 12,
+   "fp": 3,
+   "fn": 8,
+   "precision": 0.8,
+   "recall": 0.6,
+   "f1": 0.6857,
+   "aupr": 0.6253,
+   "exact": {
+    "precision": 0.7333,
+    "recall": 0.55,
+    "f1": 0.6286
+   },
+   "presence": {
+    "tp": 9,
+    "fp": 1,
+    "fn": 4,
+    "tn": 67,
+    "precision": 0.9,
+    "recall": 0.6923,
+    "f1": 0.7826
+   }
+  },
+  {
+   "category": "Third Party Beneficiary",
+   "threshold": 0.88,
+   "annotations": 4,
+   "predictions": 2,
+   "tp": 1,
+   "fp": 1,
+   "fn": 3,
+   "precision": 0.5,
+   "recall": 0.25,
+   "f1": 0.3333,
+   "aupr": 0.125,
+   "exact": {
+    "precision": 0.5,
+    "recall": 0.25,
+    "f1": 0.3333
+   },
+   "presence": {
+    "tp": 1,
+    "fp": 1,
+    "fn": 2,
+    "tn": 77,
+    "precision": 0.5,
+    "recall": 0.3333,
+    "f1": 0.4
+   }
+  }
+ ],
+ "errors": [
+  {
+   "category": "Document Name",
+   "missed": [
+    {
+     "contract": "Freecook_20180605_S-1_EX-10.3_11233807_EX-10.3_Hosting Agreement",
+     "text": "Website Design, Development and Hosting Agreement",
+     "best_score": 0.118
+    },
+    {
+     "contract": "SENMIAOTECHNOLOGYLTD_02_19_2019-EX-10.5-Collaboration Agreement",
+     "text": "Collaboration Agreement",
+     "best_score": 0.138
+    },
+    {
+     "contract": "LOYALTYPOINTINC_11_16_2004-EX-10.2-RESELLER AGREEMENT",
+     "text": "Distribution Agreement",
+     "best_score": 0.063
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "LIMEENERGYCO_09_09_1999-EX-10-DISTRIBUTOR AGREEMENT",
+     "text": "DISTRIBUTOR  AG",
+     "score": 0.635,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "HealthcareIntegratedTechnologiesInc_20190812_8-K_EX-10.1_11776966_EX-10.1_Reseller Agreement",
+     "text": "HOME Reseller",
+     "score": 0.485,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "VARIABLESEPARATEACCOUNT_04_30_2014-EX-13.C-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT",
+     "text": "INSURANCE",
+     "score": 0.41,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Parties",
+   "missed": [
+    {
+     "contract": "KIROMICBIOPHARMA,INC_05_11_2020-EX-10.23-CONSULTING AGREEMENT",
+     "text": "Gianluca Rotino",
+     "best_score": 0.0
+    },
+    {
+     "contract": "KIROMICBIOPHARMA,INC_05_11_2020-EX-10.23-CONSULTING AGREEMENT",
+     "text": "Kiromic, Inc",
+     "best_score": 0.112
+    },
+    {
+     "contract": "KIROMICBIOPHARMA,INC_05_11_2020-EX-10.23-CONSULTING AGREEMENT",
+     "text": "Company",
+     "best_score": 0.105
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "MetLife, Inc. - Remarketing Agreement",
+     "text": "AM Holdings LLC",
+     "score": 0.397,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "MetLife, Inc. - Remarketing Agreement",
+     "text": "ALICO Holdings LLC",
+     "score": 0.522,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "MetLife, Inc. - Remarketing Agreement",
+     "text": "American International Group, Inc",
+     "score": 0.769,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Agreement Date",
+   "missed": [
+    {
+     "contract": "SENMIAOTECHNOLOGYLTD_02_19_2019-EX-10.5-Collaboration Agreement",
+     "text": "December 17, 2018",
+     "best_score": 0.077
+    },
+    {
+     "contract": "LegacyEducationAllianceInc_20200330_10-K_EX-10.18_12090678_EX-10.18_Development Agreement",
+     "text": "12-23-2019",
+     "best_score": 0.856
+    },
+    {
+     "contract": "NUVEEN - REMARKETING AGREEMENT",
+     "text": "[●]",
+     "best_score": 0.0
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "LegacyEducationAllianceInc_20200330_10-K_EX-10.18_12090678_EX-10.18_Development Agreement",
+     "text": "12-23-2019 , 2019",
+     "score": 0.856,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "WORLDWIDESTRATEGIESINC_11_02_2005-EX-10-RESELLER AGREEMENT",
+     "text": "SEPTEMBER 14, 2005",
+     "score": 0.94,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "NETGEAR,INC_04_21_2003-EX-10.16-AMENDMENT TO THE DISTRIBUTOR AGREEMENT BETWEEN INGRAM MICRO AND NETGEAR",
+     "text": "this 15th day of July 1998",
+     "score": 0.9,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Effective Date",
+   "missed": [
+    {
+     "contract": "LIMEENERGYCO_09_09_1999-EX-10-DISTRIBUTOR AGREEMENT",
+     "text": "The term of this  Agreement  shall be ten (10)                            years (the \"Term\")  which shall  commence on the date                            upon which the Company  delivers to  Distributor  the                            last Sample, as defined ",
+     "best_score": 0.055
+    },
+    {
+     "contract": "LIMEENERGYCO_09_09_1999-EX-10-DISTRIBUTOR AGREEMENT",
+     "text": "Unless  earlier   terminated   otherwise  provided                   therein,  this  Agreement,  subject to the  commencement  date                   established  in Section 1.3,  shall be effective  immediately.",
+     "best_score": 0.131
+    },
+    {
+     "contract": "SENMIAOTECHNOLOGYLTD_02_19_2019-EX-10.5-Collaboration Agreement",
+     "text": "December 17, 2018",
+     "best_score": 0.0
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "LegacyEducationAllianceInc_20200330_10-K_EX-10.18_12090678_EX-10.18_Development Agreement",
+     "text": "12-23-2019 , 2019",
+     "score": 0.519,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "WORLDWIDESTRATEGIESINC_11_02_2005-EX-10-RESELLER AGREEMENT",
+     "text": "SEPTEMBER 14, 2005",
+     "score": 0.658,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "SEPARATEACCOUNTIIOFAGL_05_02_2011-EX-99.(J)(4)-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT",
+     "text": ",",
+     "score": 0.555,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Expiration Date",
+   "missed": [
+    {
+     "contract": "MetLife, Inc. - Remarketing Agreement",
+     "text": "In addition, the",
+     "best_score": 0.0
+    },
+    {
+     "contract": "MetLife, Inc. - Remarketing Agreement",
+     "text": "obligations of the Remarketing Agents may be terminated by them by notice given to the Company prior to 12:00 noon, New York City time on the Remarketing Settlement Date if, prior to that time, any of the applicable conditions precedent to the obligations of t",
+     "best_score": 0.0
+    },
+    {
+     "contract": "Freecook_20180605_S-1_EX-10.3_11233807_EX-10.3_Hosting Agreement",
+     "text": "Terms of the project: 12 weeks from February 8, 2018 to May 3, 2018",
+     "best_score": 0.082
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "LIMEENERGYCO_09_09_1999-EX-10-DISTRIBUTOR AGREEMENT",
+     "text": "Unless  earlier   terminated   otherwise  provided                   therein,  this  Agreement,  subject to the  commencement  date                   established  in Section 1.3,  shall be effective  immediately.",
+     "score": 0.962,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "LOYALTYPOINTINC_11_16_2004-EX-10.2-RESELLER AGREEMENT",
+     "text": "Period Two                   shall commence with the end of Period One through the                   Termination Date.",
+     "score": 0.484,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "LOYALTYPOINTINC_11_16_2004-EX-10.2-RESELLER AGREEMENT",
+     "text": "A Contract Year shall be the period of August 1                   through July 31 of the succeeding year.",
+     "score": 0.428,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Renewal Term",
+   "missed": [
+    {
+     "contract": "OPERALTD_04_30_2020-EX-4.14-SERVICE AGREEMENT",
+     "text": "knowingly use the Services in violation of this Agreement.",
+     "best_score": 0.0
+    },
+    {
+     "contract": "OPERALTD_04_30_2020-EX-4.14-SERVICE AGREEMENT",
+     "text": "knowingly use the Services in violation of this Agreement. 3\n\n\n\n\n\n4.7 Data protection. Each Party agrees to comply with all applicable data protection and privacy laws arising from its obligations, if any, under the Agreement and to reasonably co-operate with ",
+     "best_score": 0.0
+    },
+    {
+     "contract": "OPERALTD_04_30_2020-EX-4.14-SERVICE AGREEMENT",
+     "text": "4.7 Data protection. Each Party agrees to comply with all applicable data protection and privacy laws arising from its obligations, if any, under the Agreement and to reasonably co-operate with the other Party in order to allow the other Party to comply with a",
+     "best_score": 0.0
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "LIMEENERGYCO_09_09_1999-EX-10-DISTRIBUTOR AGREEMENT",
+     "text": "The LC shall have a two (2) month term,  and shall be renewed  for five (5)  consecutive  bimonthly  periods.",
+     "score": 0.834,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "LegacyEducationAllianceInc_20200330_10-K_EX-10.18_12090678_EX-10.18_Development Agreement",
+     "text": "1.12 The term \"Term\" shall mean an initial term of five years, automatically renewable thereafter for successive 5-year terms unless either party provides prior written notice of termination not less than 90 days prior to the end of such five-year term; provid",
+     "score": 0.962,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "OFGBANCORP_03_28_2007-EX-10.23-OUTSOURCING AGREEMENT",
+     "text": "Unless this Agreement has been earlier terminated, Metavante shall provide a written renewal notice to Customer at least twelve (12) months prior to the expiration of the Initial Term (the \"Renewal Notice\").",
+     "score": 0.982,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Notice Period To Terminate Renewal",
+   "missed": [
+    {
+     "contract": "HealthcareIntegratedTechnologiesInc_20190812_8-K_EX-10.1_11776966_EX-10.1_Reseller Agreement",
+     "text": "Following the Initial Term, either Party may terminate this Agreement without cause upon written notice to the other Party of at least 3 months.",
+     "best_score": 0.131
+    },
+    {
+     "contract": "NICELTD_06_26_2003-EX-4.5-OUTSOURCING AGREEMENT",
+     "text": "Notwithstanding the aforesaid in Section 16.1. and any possible           implication to the contrary herein or as a result of the course of           conduct of the parties, Contractor shall be entitled, at its sole           discretion, to terminate this Agr",
+     "best_score": 0.038
+    },
+    {
+     "contract": "VARIABLESEPARATEACCOUNT_04_30_2014-EX-13.C-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT",
+     "text": "AIG shall have the absolute right to terminate this Agreement upon thirty (30) days' prior written notice to the Company, which notice shall state the effective date of termination (the \"Termination Date\"); provided, however, that AIG agrees not to terminate t",
+     "best_score": 0.0
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "LegacyEducationAllianceInc_20200330_10-K_EX-10.18_12090678_EX-10.18_Development Agreement",
+     "text": "1.12 The term \"Term\" shall mean an initial term of five years, automatically renewable thereafter for successive 5-year terms unless either party provides prior written notice of termination not less than 90 days prior to the end of such five-year term; provid",
+     "score": 0.925,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "VERTICALNETINC_04_01_2002-EX-10.19-MAINTENANCE AND SUPPORT AGREEMENT",
+     "text": "Thereafter, this Agreement shall renew only upon the mutual written agreement of the parties for up to three additional renewal terms of one year each (each, a \"Renewal Term\").",
+     "score": 0.873,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "NETGEAR,INC_04_21_2003-EX-10.16-DISTRIBUTOR AGREEMENT",
+     "text": "This Agreement will be in effect for one year from the Effective Date and will automatically renew for successive one (1) year periods unless terminated as provided below.",
+     "score": 0.618,
+     "category_annotated_elsewhere": false
+    }
+   ]
+  },
+  {
+   "category": "Governing Law",
+   "missed": [
+    {
+     "contract": "MJBIOTECH,INC_12_06_2018-EX-99.01-JOINT VENTURE AGREEMENT",
+     "text": "By this Agreement the Participants enter into a general Joint Venture (the \"Joint Venture\") in accordance with the laws of The State of Florida.",
+     "best_score": 0.101
+    },
+    {
+     "contract": "PrudentialBancorpInc_20170606_8-K_EX-10.4_10474434_EX-10.4_Endorsement Agreement",
+     "text": "This Agreement sets forth the entire Agreement of the parties hereto, and any and all prior agreements, to the extent inconsistent herewith, are hereby superseded. This Agreement will be governed by the laws of the State of Pennsylvania.",
+     "best_score": 0.919
+    },
+    {
+     "contract": "KIROMICBIOPHARMA,INC_04_08_2020-EX-10.28-JOINT VENTURE AGREEMENT",
+     "text": "All disputes arising out of or in connection with this Agreement shall be finally settled under the Rules of Arbitration of the International Chamber of Commerce by one or more arbitrators appointed in accordance with the said Rules. Any such arbitration shall",
+     "best_score": 0.044
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "MetLife, Inc. - Remarketing Agreement",
+     "text": "This letter is governed by, and shall be construed in accordance with, the laws of the State of New York.",
+     "score": 0.951,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "NETGEAR,INC_04_21_2003-EX-10.16-AMENDMENT TO THE DISTRIBUTOR AGREEMENT BETWEEN INGRAM MICRO AND NETGEAR",
+     "text": "This Agreement, including its attachment and order acknowledgments under the Agreement, constitutes the entire agreement between Distributor and NETGEAR with respect to the purchase, resale and distribution of the Products and is governed by the laws of the St",
+     "score": 0.745,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "CHAPARRALRESOURCESINC_03_30_2000-EX-10.66-TRANSPORTATION CONTRACT",
+     "text": "12.4 In all other matters not stipulated in this Contract, relations of the      Parties shall be governed by the legislation of the Republic of Kazakhstan      in force.",
+     "score": 0.885,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Most Favored Nation",
+   "missed": [
+    {
+     "contract": "SENMIAOTECHNOLOGYLTD_02_19_2019-EX-10.5-Collaboration Agreement",
+     "text": "Party B shall provide the Driver User with long-term and stable rental sources and the most favorable financial leasing scheme, complete the vehicle leasing transactions with the Driver User through the Platform, and provide the Driver User with high-quality f",
+     "best_score": 0.0
+    },
+    {
+     "contract": "ENTERTAINMENTGAMINGASIAINC_02_15_2005-EX-10.5-DISTRIBUTOR AGREEMENT",
+     "text": "In the event that Vendor is forced to allocate the distribution of the Products due to limited supply, Distributor shall be treated no less favorably than any other distributor and shall receive its pro rata allocation of the Products.",
+     "best_score": 0.0
+    },
+    {
+     "contract": "ASHWORTHINC_01_29_1999-EX-10.(D)-PROMOTION AGREEMENT AND NANTZ COMMUNICATIONS, INC.",
+     "text": "The Company acknowledges that Nantz Communications' and      Nantz's obligations to CBS or any other television station or network with      which Nantz Communications or Nantz has a contract or arrangement shall      take precedence over any other commitments",
+     "best_score": 0.0
+    }
+   ],
+   "false_alarms": []
+  },
+  {
+   "category": "Non-Compete",
+   "missed": [
+    {
+     "contract": "KIROMICBIOPHARMA,INC_05_11_2020-EX-10.23-CONSULTING AGREEMENT",
+     "text": "Consultant hereby certifies that Consultant has no outstanding agreement or obligation that is in conflict with any of the provisions of this Agreement, or that would preclude Consultant from complying with the provisions hereof, and further certifies that Con",
+     "best_score": 0.0
+    },
+    {
+     "contract": "KIROMICBIOPHARMA,INC_05_11_2020-EX-10.23-CONSULTING AGREEMENT",
+     "text": "Without limiting the foregoing, Consultant agrees to use his or her best efforts (A) to segregate Consultant's",
+     "best_score": 0.077
+    },
+    {
+     "contract": "KIROMICBIOPHARMA,INC_05_11_2020-EX-10.23-CONSULTING AGREEMENT",
+     "text": "Services performed under this Agreement from Consultant's work done for any other companies for whom Consultant is providing services so as to minimize any questions of disclosure of, or rights under, any inventions, (B) to notify the Company if at any time th",
+     "best_score": 0.0
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "WORLDWIDESTRATEGIESINC_11_02_2005-EX-10-RESELLER AGREEMENT",
+     "text": "Reseller shall not obtain the           TouchStar Software or Support Services (or any software or services           which compete with the TouchStar Software) for sale from any Entity           other than TouchStar or its authorized agents.",
+     "score": 0.857,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "WORLDWIDESTRATEGIESINC_11_02_2005-EX-10-RESELLER AGREEMENT",
+     "text": "Reseller shall not import, promote,",
+     "score": 0.906,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "ENTERTAINMENTGAMINGASIAINC_02_15_2005-EX-10.5-DISTRIBUTOR AGREEMENT",
+     "text": "4.5. Notwithstanding Section 4.4 of this Agreement, use its best commercial efforts to enter into a separate agreement with Distributor for the manufacture of a gaming chip-sorting machine or the manufacture of components of a gaming chip-sorting machine for u",
+     "score": 0.922,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Exclusivity",
+   "missed": [
+    {
+     "contract": "LIMEENERGYCO_09_09_1999-EX-10-DISTRIBUTOR AGREEMENT",
+     "text": "The  Distributor  shall  not order or                   purchase Products from any source other than the Company.",
+     "best_score": 0.04
+    },
+    {
+     "contract": "ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT",
+     "text": "If and to the extent that, as a matter of Law in any jurisdiction, ownership, title, or any rights or interest in or to any of the Assigned IP cannot be assigned as provided in Section 2.1(b)(i), (A) the Seller irrevocably agrees to (and shall cause the other ",
+     "best_score": 0.057
+    },
+    {
+     "contract": "LOYALTYPOINTINC_11_16_2004-EX-10.2-RESELLER AGREEMENT",
+     "text": "AEIS, on its own behalf, reserves the right to                   market its Cards and other products and services directly as\n\n1\n\nwell as through additional firms on terms and conditions that                   it selects in its sole discretion, provided that n",
+     "best_score": 0.129
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "HealthcareIntegratedTechnologiesInc_20190812_8-K_EX-10.1_11776966_EX-10.1_Reseller Agreement",
+     "text": "\"Territory\" means the countries and/or territories listed in Schedule 1. Appointment During the Term (defined below) and subject to the terms and conditions of this Agreement (including, but not limited to Section 12.4 hereof), Supplier hereby (i) appoints Res",
+     "score": 0.663,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "XLITECHNOLOGIES,INC_12_11_2015-EX-10.1-Sponsorship Agreement",
+     "text": "2. XLI will provide WCC \"Light Sheets\" at no cost for the exclusive use in the limited operations and production to support the PROMOTION activities.",
+     "score": 0.771,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement1",
+     "text": "38.1 Supplier agrees that it shall not be considered Bank of America's exclusive provider of any goods or services provided hereunder.",
+     "score": 0.516,
+     "category_annotated_elsewhere": false
+    }
+   ]
+  },
+  {
+   "category": "No-Solicit Of Customers",
+   "missed": [
+    {
+     "contract": "LegacyEducationAllianceInc_20200330_10-K_EX-10.18_12090678_EX-10.18_Development Agreement",
+     "text": "Further, during the Term, except as otherwise provided herein, neither T&B nor any of its Affiliates may",
+     "best_score": 0.443
+    },
+    {
+     "contract": "NETGEAR,INC_04_21_2003-EX-10.16-DISTRIBUTOR AGREEMENT",
+     "text": "Distributor may not sell or license Products directly to end use customers without the express written consent of NETGEAR.",
+     "best_score": 0.023
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "VITAMINSHOPPECOMINC_09_13_1999-EX-10.26-SPONSORSHIP AGREEMENT",
+     "text": "i)       Client will not use User Data to specifically target                           any Excite and/or WebCrawler users, as distinct from                           all users of the Client Site, for solicitations                           (except as specific",
+     "score": 0.263,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "WaterNowInc_20191120_10-Q_EX-10.12_11900227_EX-10.12_Distributor Agreement",
+     "text": "Hydraspin will not in any way or in any capacity, either directly or indirectly (including without limitation acting by, with or through one or more Persons in which the Hydraspin has an interest and/or with whom Hydraspin has a relationship): except pursuant ",
+     "score": 0.73,
+     "category_annotated_elsewhere": false
+    }
+   ]
+  },
+  {
+   "category": "Competitive Restriction Exception",
+   "missed": [
+    {
+     "contract": "LOYALTYPOINTINC_11_16_2004-EX-10.2-RESELLER AGREEMENT",
+     "text": "Notwithstanding the foregoing, Schoolpop                   shall fund from AEIS a minimum of $52,000,000 of Cards (the                   \"Guaranteed Minimum\") in each Contract Year in order to                   maintain the exclusive right to sell Cards in the",
+     "best_score": 0.205
+    },
+    {
+     "contract": "LOYALTYPOINTINC_11_16_2004-EX-10.2-RESELLER AGREEMENT",
+     "text": "Schoolpop understands and agrees that this Agreement does not                   grant Schoolpop any exclusive right to market the Cards or any                   other AEIS products and services outside of the NPO                   Marketplace.",
+     "best_score": 0.119
+    },
+    {
+     "contract": "EdietsComInc_20001030_10QSB_EX-10.4_2606646_EX-10.4_Co-Branding Agreement",
+     "text": "Notwithstanding the foregoing, Women.com shall be entitled to (aa) provide mini and micro web sites and Women.com promotions and sponsorships to Jenny Craig; (bb) sell, display, or distribute advertisements, including banner advertisements, newsletter placemen",
+     "best_score": 0.04
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "LIMEENERGYCO_09_09_1999-EX-10-DISTRIBUTOR AGREEMENT",
+     "text": "Distributor also  acknowledges  that if its customers                            have  sites,  locations  or  operations  outside  the                            Market,   in  the   market   of   another   exclusive                            distributor of th",
+     "score": 0.521,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "NICELTD_06_26_2003-EX-4.5-OUTSOURCING AGREEMENT",
+     "text": "Notwithstanding anything to the contrary           in the Agreement or elsewhere, including NICE' confidentiality           obligations towards Contractor, but without derogating from NICE'           obligations hereunder, this Agreement shall in no way be con",
+     "score": 0.712,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "NICELTD_06_26_2003-EX-4.5-OUTSOURCING AGREEMENT",
+     "text": "term of this Agreement or thereafter.",
+     "score": 0.617,
+     "category_annotated_elsewhere": false
+    }
+   ]
+  },
+  {
+   "category": "No-Solicit Of Employees",
+   "missed": [
+    {
+     "contract": "VERTICALNETINC_04_01_2002-EX-10.19-MAINTENANCE AND SUPPORT AGREEMENT",
+     "text": "indirect solicitations and other employment activities (e.g., job postings, advertising of positions) that are not specifically targeted at any particular individual.",
+     "best_score": 0.393
+    },
+    {
+     "contract": "VERTICALNETINC_04_01_2002-EX-10.19-MAINTENANCE AND SUPPORT AGREEMENT",
+     "text": "In the event of a Vert-Non-Renewal Election, in addition to any rights or remedies that may be available to Converge under the Subscription License Agreement, the provisions of Section 8 above shall cease to apply with respect to Converge's solicitation or enc",
+     "best_score": 0.0
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "LIMEENERGYCO_09_09_1999-EX-10-DISTRIBUTOR AGREEMENT",
+     "text": "Term of the  Agreement  and for a period of  eighteen",
+     "score": 0.785,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "WORLDWIDESTRATEGIESINC_11_02_2005-EX-10-RESELLER AGREEMENT",
+     "text": "11",
+     "score": 0.864,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "PHREESIA,INC_05_28_2019-EX-10.18-STRATEGIC ALLIANCE AGREEMENT",
+     "text": "[***].",
+     "score": 0.955,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Non-Disparagement",
+   "missed": [
+    {
+     "contract": "GAINSCOINC_01_21_2010-EX-10.41-SPONSORSHIP AGREEMENT",
+     "text": "The Sponsor shall have the right to terminate this Agreement on written  notice to Racing if any driver, the general manager or any other member of Racing",
+     "best_score": 0.847
+    },
+    {
+     "contract": "GAINSCOINC_01_21_2010-EX-10.41-SPONSORSHIP AGREEMENT",
+     "text": "(iii)  disparages the products or services of the Sponsor",
+     "best_score": 0.847
+    },
+    {
+     "contract": "XYBERNAUTCORP_07_12_2002-EX-4-SPONSORSHIP AGREEMENT",
+     "text": "AJR shall not take any action or suffer any action to occur, whether taken by the Team or others,  which could result in an adverse impact on XC, its Licensed Materials and the goodwill associated  therewith as a result of this Agreement.",
+     "best_score": 0.0
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "CreditcardscomInc_20070810_S-1_EX-10.33_362297_EX-10.33_Affiliate Agreement",
+     "text": "Affiliate agrees not to use the Licensed Materials in any manner that is disparaging or that otherwise portrays Chase in a negative light.",
+     "score": 0.441,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "IMMUNOMEDICSINC_08_07_2019-EX-10.1-PROMOTION AGREEMENT",
+     "text": "During the Term, Company and its Affiliates (including, for the avoidance of doubt, any Third Party which becomes an Affiliate of Company after the Effective Date) (a) will not, whether alone or in collaboration with any Third Party or for itself or any Third ",
+     "score": 0.77,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "GAINSCOINC_01_21_2010-EX-10.41-SPONSORSHIP AGREEMENT",
+     "text": "Racing and all Racing members, including but not limited to all drivers, agree to use best efforts to conduct themselves in such a  manner so as not to reflect unfavorably upon the Sponsor or its products.",
+     "score": 0.475,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Termination For Convenience",
+   "missed": [
+    {
+     "contract": "Freecook_20180605_S-1_EX-10.3_11233807_EX-10.3_Hosting Agreement",
+     "text": "Company at its sole discretion may at any time alter or cease providing the Customer Service which it has agreed to provide to Client relating to Client Website pursuant to this Agreement without any liability to Company.",
+     "best_score": 0.0
+    },
+    {
+     "contract": "SENMIAOTECHNOLOGYLTD_02_19_2019-EX-10.5-Collaboration Agreement",
+     "text": "In the case of a written notice 15 days in advance from either party to the other Party And a payment of the liquidated damages of RMB10,000 (RMB TEN THOUSAND), this Agreement shall terminate as of the date of termination stated in the notice of termination.",
+     "best_score": 0.0
+    },
+    {
+     "contract": "SENMIAOTECHNOLOGYLTD_02_19_2019-EX-10.5-Collaboration Agreement",
+     "text": "Party A is entitled to unilaterally terminate this Agreement within three natural months from the signing date of this Agreement.",
+     "best_score": 0.107
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "LIMEENERGYCO_09_09_1999-EX-10-DISTRIBUTOR AGREEMENT",
+     "text": "Either  party  may  terminate  this                   Agreement upon 30 days",
+     "score": 0.791,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "SEPARATEACCOUNTIIOFAGL_05_02_2011-EX-99.(J)(4)-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT",
+     "text": "AIG shall have the absolute right        to terminate this Agreement upon thirty (30) days' prior written notice        to the Company, which notice shall state the effective date of        termination (the \"Termination Date\");",
+     "score": 0.774,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "MorganStanleyDirectLendingFund_20191119_10-12GA_EX-10.5_11898508_EX-10.5_Trademark License Agreement",
+     "text": "Further, Licensor may terminate this Agreement, effective upon written notice, at any time after 30 days from the date that Licensee notifies Licensor that the Investment Advisory Agreement has terminated or is not being renewed.",
+     "score": 0.706,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Rofr/Rofo/Rofn",
+   "missed": [
+    {
+     "contract": "EdietsComInc_20001030_10QSB_EX-10.4_2606646_EX-10.4_Co-Branding Agreement",
+     "text": "eDiets.com will have the first right to substitute any of the following content features for any of the eight (8) content features selected above once inventory on such features becomes available.",
+     "best_score": 0.0
+    },
+    {
+     "contract": "HYPERIONSOFTWARECORP_09_28_1994-EX-10.47-EXCLUSIVE DISTRIBUTOR AGREEMENT",
+     "text": "if this Agreement is terminated for any reason, Developer shall have the option, but not the obligation to",
+     "best_score": 0.0
+    },
+    {
+     "contract": "HYPERIONSOFTWARECORP_09_28_1994-EX-10.47-EXCLUSIVE DISTRIBUTOR AGREEMENT",
+     "text": "assume at no cost to Developer, any or all of Distributor's third party agreements (including End-User Agreements) relating to the Products and to receive any and all fees therefrom.",
+     "best_score": 0.0
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "NICELTD_06_26_2003-EX-4.5-OUTSOURCING AGREEMENT",
+     "text": "Nevertheless, in                the event that the purchase agreement is signed by Flextronics,                Inc. as a global purchase agreement for the Flextronics group,                and not as a local agreement of Contractor or as an agreement          ",
+     "score": 0.369,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "NICELTD_06_26_2003-EX-4.5-OUTSOURCING AGREEMENT",
+     "text": "invoice NICE for the purchase price.",
+     "score": 0.383,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "WORLDWIDESTRATEGIESINC_11_02_2005-EX-10-RESELLER AGREEMENT",
+     "text": "In the event Reseller decides to develop Ancillary           Software, Reseller shall give TouchStar thirty (30) days notice of its           intent to develop the Ancillary Software.",
+     "score": 0.529,
+     "category_annotated_elsewhere": false
+    }
+   ]
+  },
+  {
+   "category": "Change Of Control",
+   "missed": [
+    {
+     "contract": "ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT",
+     "text": "current Affiliate of such party) or otherwise does not remain a separate, independent legal entity (except if such party is merged into another Person, where such Person was formed or created for the purpose of the Change of Control Event or where such Person ",
+     "best_score": 0.232
+    },
+    {
+     "contract": "VERTICALNETINC_04_01_2002-EX-10.19-MAINTENANCE AND SUPPORT AGREEMENT",
+     "text": "No transfer of this Agreement by operation of law or change in Control of a party, including, without limitation, by merger, consolidation or sale or other transfer of equity interests, shall be considered an assignment for purposes of this Section 11.9.",
+     "best_score": 0.051
+    },
+    {
+     "contract": "AtnInternationalInc_20191108_10-Q_EX-10.1_11878541_EX-10.1_Maintenance Agreement",
+     "text": "discretion, to (x) immediately terminate the Maintenance Addendum without further liability or obligation (other than payment of Maintenance Fees for Maintenance Services performed prior to the date of such termination), but not this Agreement or the obligatio",
+     "best_score": 0.045
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "NICELTD_06_26_2003-EX-4.5-OUTSOURCING AGREEMENT",
+     "text": "NICE shall be entitled to terminate this           Agreement upon the merger or acquisition of all or substantially all           the business or assets of Contractor (except if within the           Flextronix's group and provided Contractor remains an Israeli",
+     "score": 0.967,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement1",
+     "text": "Bank of America may not unreasonably withhold its consent of assignment in the event the supplier merges or consolidates with another entity.",
+     "score": 0.74,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "ENTERTAINMENTGAMINGASIAINC_02_15_2005-EX-10.5-DISTRIBUTOR AGREEMENT",
+     "text": "1.1.5. Subject to Section 1.6, with respect to any shuffler line, by Vendor, upon written notice to Distributor of the transfer of ownership of the relevant shuffler line (i.e,, the PokerOne™ Shuffler, the Random Plus™ Shuffler, the Continuous Plus™ Shuffler a",
+     "score": 0.904,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Anti-Assignment",
+   "missed": [
+    {
+     "contract": "LIMEENERGYCO_09_09_1999-EX-10-DISTRIBUTOR AGREEMENT",
+     "text": "In  the  event  either  party  (a)  becomes                   adjudicated insolvent,  (b) discontinues its business, (c) has                   voluntary of  involuntary  bankruptcy  proceedings  instituted                   against  it, or (d) makes an  assign",
+     "best_score": 0.0
+    },
+    {
+     "contract": "ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT",
+     "text": "If a Seller Party assigns or transfers any Licensed IP, the Seller shall (or shall cause the applicable Seller Party to) expressly condition such assignment or transfer on the express acknowledgement and agreement of the assignee or transferee that all such Li",
+     "best_score": 0.103
+    },
+    {
+     "contract": "ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT",
+     "text": "If Purchaser or a Purchaser Assignee assigns or transfers any Intellectual Property licensed to the Seller Parties pursuant to Section 2.1(c) or Section 2.1(d), the Purchaser shall (or shall cause the applicable Purchaser Assignee to) expressly condition such ",
+     "best_score": 0.115
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "OPERALTD_04_30_2020-EX-4.14-SERVICE AGREEMENT",
+     "text": "Any attempted assignment, delegation, or transfer in violation of the foregoing will be null and void.",
+     "score": 0.922,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT",
+     "text": "(ii) a lender for collateral security;",
+     "score": 0.967,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT",
+     "text": "(iii) a Person that succeeds to all or substantially all of its business or assets to which this IP Agreement relates in connection with a merger or sale of all or substantially all of its assets to which this IP Agreement relates; or (iv) corporate reorganiza",
+     "score": 0.927,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Revenue/Profit Sharing",
+   "missed": [
+    {
+     "contract": "NICELTD_06_26_2003-EX-4.5-OUTSOURCING AGREEMENT",
+     "text": "Furthermore, without derogating from NICE'                undertakings hereunder, Contractor will use its international                supply chain in order to assist NICE in selling its dead                inventory, which is not included in APPENDIX F, and t",
+     "best_score": 0.428
+    },
+    {
+     "contract": "RgcResourcesInc_20151216_8-K_EX-10.3_9372751_EX-10.3_Franchise Agreement",
+     "text": "For each calendar year of the Franchise, each locality's percentage share shall be determined by the following formula:\n\ntotal dollar value of Grantee's gas sales within Locality's percentage share = the Territorial Limits of the locality total dollar value of",
+     "best_score": 0.142
+    },
+    {
+     "contract": "MIDDLEBROOKPHARMACEUTICALS,INC_03_18_2010-EX-10.1-PROMOTION AGREEMENT",
+     "text": "Such Promotion Fees shall be calculated by:\n\n(a) the following formula for the period from the Effective Date through September 30, 2010:\n\nFor example: if during the month of March 2010 (a) (A) above was 2,000 TRx and (B) above was $36.50 then MBRK  would be r",
+     "best_score": 0.055
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "LegacyEducationAllianceInc_20200330_10-K_EX-10.18_12090678_EX-10.18_Development Agreement",
+     "text": "9. Royalties and Reporting 9.1. In consideration of the rights to be granted by T&B to LEA, LEA agrees to pay T&B: 9.1.1 Base Royalty.",
+     "score": 0.691,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "HYPERIONSOFTWARECORP_09_28_1994-EX-10.47-EXCLUSIVE DISTRIBUTOR AGREEMENT",
+     "text": "Gross Software Revenue Generated     % to Distributor                  --------------------------------     ----------------                  Per Annum July 1- June 30",
+     "score": 0.907,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "HYPERIONSOFTWARECORP_09_28_1994-EX-10.47-EXCLUSIVE DISTRIBUTOR AGREEMENT",
+     "text": "US$O -- $999,999                          40%                  US$1,O00,000 +                            50%",
+     "score": 0.886,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Price Restrictions",
+   "missed": [
+    {
+     "contract": "LIMEENERGYCO_09_09_1999-EX-10-DISTRIBUTOR AGREEMENT",
+     "text": "The prices set forth in                            Section   2.4(a)  shall  be  subject  to   adjustment                            annually  on the  first  day  of  each  Product  Year                            beginning in the calendar  year 2000 and on the",
+     "best_score": 0.0
+    },
+    {
+     "contract": "LIMEENERGYCO_09_09_1999-EX-10-DISTRIBUTOR AGREEMENT",
+     "text": "The Company  also  reserves  the right to                            increase  or  decrease  the price  per unit  based on                            Company   wide   changes   in  unit   prices  to  all                            distributors of the Company, ",
+     "best_score": 0.0
+    },
+    {
+     "contract": "EdietsComInc_20001030_10QSB_EX-10.4_2606646_EX-10.4_Co-Branding Agreement",
+     "text": "Following the Initial Term, Women.com shall have the right, upon no fewer than sixty (60) days prior written notice to eDiets, to increase the amount of the Payment Schedule; provided, that (i) Women.com may not increase the Payment Schedule more than once in ",
+     "best_score": 0.079
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "TELKOMSALTD_01_30_2003-EX-10-LICENCE AND MAINTENANCE AGREEMENT",
+     "text": "However, should the Maintenance Fee not be increased by   the full extent of the CPI for any one year then, future increases to the   Maintenance Fee shall not exceed the difference between the actual   increases to the maintenance fee and the cumulative effec",
+     "score": 0.311,
+     "category_annotated_elsewhere": false
+    }
+   ]
+  },
+  {
+   "category": "Minimum Commitment",
+   "missed": [
+    {
+     "contract": "LIMEENERGYCO_09_09_1999-EX-10-DISTRIBUTOR AGREEMENT",
+     "text": "(A)    375 units in the first Product Year (1999)\n\n                  (B)    750 units in the next succeeding Product Year; (2000)\n\n                  (C)    937 units in the next succeeding Product Year; (2001)\n\n                  (D)    1,171 units in the next ",
+     "best_score": 0.058
+    },
+    {
+     "contract": "LIMEENERGYCO_09_09_1999-EX-10-DISTRIBUTOR AGREEMENT",
+     "text": "Company's representatives will                            make themselves available three days per month in the                            first   Product   Year  to  consult  with  and  train                            Distributor.",
+     "best_score": 0.0
+    },
+    {
+     "contract": "HealthcareIntegratedTechnologiesInc_20190812_8-K_EX-10.1_11776966_EX-10.1_Reseller Agreement",
+     "text": "\"MOQ\" means the minimum order quantity of Product units during the Initial Term, as set forth in Schedule 1.",
+     "best_score": 0.036
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "LIMEENERGYCO_09_09_1999-EX-10-DISTRIBUTOR AGREEMENT",
+     "text": "Thus, by way of example and not limitation,  if there was an expectation of 50 in year one and 200 for  year two and 60 units  are sold in year one and 195  units  are sold in year two,  the  expectation  for year two will have been met,  but there will be no ",
+     "score": 0.447,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "LIMEENERGYCO_09_09_1999-EX-10-DISTRIBUTOR AGREEMENT",
+     "text": "Company will,  during the Term of this Agreement (and          any renewal term), provide Distributor,  at Distributor's cost pursuant          to the  terms of this  Agreement,  with  five  (5)  sample  units  (the          \"Sample\" or  \"Samples\")  for use by",
+     "score": 0.293,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "LIMEENERGYCO_09_09_1999-EX-10-DISTRIBUTOR AGREEMENT",
+     "text": "The Samples  purchased by          Distributor hereunder shall count toward the minimum expectations under          this Agreement.",
+     "score": 0.355,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Volume Restriction",
+   "missed": [
+    {
+     "contract": "KIROMICBIOPHARMA,INC_05_11_2020-EX-10.23-CONSULTING AGREEMENT",
+     "text": "The Company will compensate Consultant at the rate of $400 per hour (19 hours cap monthly; anything over these hrs must be preapproved by management), payable in accordance with the Company's standard payroll schedule, and subject to withholding as legally req",
+     "best_score": 0.0
+    },
+    {
+     "contract": "LOYALTYPOINTINC_11_16_2004-EX-10.2-RESELLER AGREEMENT",
+     "text": "In the event                   that Schoolpop exceeds either of these limits, AEIS shall                   cease fulfilling Orders from Schoolpop until such time that                   Schoolpop's inventory returns to an acceptable level based on              ",
+     "best_score": 0.105
+    },
+    {
+     "contract": "PenntexMidstreamPartnersLp_20150416_S-1A_EX-10.4_9042833_EX-10.4_Transportation Agreement",
+     "text": "For each Day during the Term, (i) Transporter agrees to provide Firm Service on the Transportation System for Customer Gas delivered to the Transportation System in a quantity not to exceed Customer's Firm Service Gas for such Day, and Interruptible Service fo",
+     "best_score": 0.156
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "SENMIAOTECHNOLOGYLTD_02_19_2019-EX-10.5-Collaboration Agreement",
+     "text": "Contract No.: DDCX S DG KC 201812130044 4.2 During the period of cooperation, Party B shall pay the deposit in accordance with the following rules: For each payment of RMB 100,000, Party B can list up to 100 vehicles on Party A's platform (for example, if Part",
+     "score": 0.353,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "SENMIAOTECHNOLOGYLTD_02_19_2019-EX-10.5-Collaboration Agreement",
+     "text": "A deposit of RMB300,000 permits Party B to list up to 300 (included) vehicles on Party A's platform.",
+     "score": 0.817,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "LOYALTYPOINTINC_11_16_2004-EX-10.2-RESELLER AGREEMENT",
+     "text": "Schoolpop shall be                   limited to $26,500,000 in total Encompass(R) Select sales                   through December 31, 2004.",
+     "score": 0.275,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Ip Ownership Assignment",
+   "missed": [
+    {
+     "contract": "KIROMICBIOPHARMA,INC_05_11_2020-EX-10.23-CONSULTING AGREEMENT",
+     "text": "Consultant agrees that if Company is unable because of Consultant's unavailability, mental or physical incapacity, or for any other reason, to secure Consultant's signature to apply for or to pursue any application or registration for any intellectual property",
+     "best_score": 0.0
+    },
+    {
+     "contract": "KIROMICBIOPHARMA,INC_05_11_2020-EX-10.23-CONSULTING AGREEMENT",
+     "text": "to execute and file any such applications and to do all other lawfully permitted acts to further the prosecution and issuance of such intellectual property rights thereon with the same legal force and effect as if executed by Consultant.",
+     "best_score": 0.0
+    },
+    {
+     "contract": "WORLDWIDESTRATEGIESINC_11_02_2005-EX-10-RESELLER AGREEMENT",
+     "text": "To the extent that Reseller or any Other Reseller is deemed to                 be the owner of all or any portion of the TouchStar Software,                 any Intellectual Property Rights of TouchStar or any Ancillary                 Software, or any improve",
+     "best_score": 0.2
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "XLITECHNOLOGIES,INC_12_11_2015-EX-10.1-Sponsorship Agreement",
+     "text": "Consequently, XLI hereby assigns to WCC all goodwill and all other rights developed in connection with XLI's use of WCC's trademarks which shall inure to the benefit of WCC.",
+     "score": 0.933,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "XLITECHNOLOGIES,INC_12_11_2015-EX-10.1-Sponsorship Agreement",
+     "text": "Consequently, WCC hereby assigns to XLI all goodwill and all other rights developed in connection with WCC's use of XLI's trademarks which shall inure to the benefit of XLI.",
+     "score": 0.965,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "MIDDLEBROOKPHARMACEUTICALS,INC_03_18_2010-EX-10.1-PROMOTION AGREEMENT",
+     "text": "authored by DD or any of DD Representative's, either solely or jointly with others, in connection with and/or pursuant to  this Agreement or the relationship established between DD and MBRK or with information, materials (including  Promotional Materials) or f",
+     "score": 0.721,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Joint Ip Ownership",
+   "missed": [
+    {
+     "contract": "Array BioPharma Inc. - LICENSE, DEVELOPMENT AND COMMERCIALIZATION AGREEMENT",
+     "text": "With respect to the responsibility and allocation of costs for the enforcement of the Joint Patents (i) against Third Party products that infringe the Joint Patents outside the Ono Territory, or (ii)",
+     "best_score": 0.0
+    },
+    {
+     "contract": "Array BioPharma Inc. - LICENSE, DEVELOPMENT AND COMMERCIALIZATION AGREEMENT",
+     "text": "against Third Party products in the Ono Territory that infringe the Joint Patents but that are not \"Infringing Products\", the Parties shall discuss and agree at the time when the Parties consult with respect to the strategy of such enforcement action in respon",
+     "best_score": 0.0
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT",
+     "text": "(ee) \"Formerly Owned by the Business\" means, with respect to any type of Intellectual Property, any item of such Intellectual Property that (i) is owned by any Seller Party as of the Initial Closing Date and (ii) was at any time prior to the Initial Closing Da",
+     "score": 0.137,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT",
+     "text": "With respect to each item of Assigned IP and Acquired Company IP, respectively, such item is owned by a Seller Party or an Acquired Company, respectively, and such Seller Party or Acquired Company, respectively, has marketable title to such item.",
+     "score": 0.262,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "Magenta Therapeutics, Inc. - Master Development and Manufacturing Agreement",
+     "text": "Any invention (whether patentable or not), discoveries, improvements, works-of-authorship or other intellectual property made, conceived or reduced to practice by Bachem in connection with its performance under this Agreement or any Project Plan, which express",
+     "score": 0.536,
+     "category_annotated_elsewhere": false
+    }
+   ]
+  },
+  {
+   "category": "License Grant",
+   "missed": [
+    {
+     "contract": "LIMEENERGYCO_09_09_1999-EX-10-DISTRIBUTOR AGREEMENT",
+     "text": "Company  hereby   appoints                            Distributor as Company's exclusive distributor within                            the Market and grants to  Distributor  the  exclusive                            right  to sell and  distribute  Products  wi",
+     "best_score": 0.34
+    },
+    {
+     "contract": "Freecook_20180605_S-1_EX-10.3_11233807_EX-10.3_Hosting Agreement",
+     "text": "Client further agrees that Company may use and display the graphics and other web design elements of Client's website as examples of Company website design and development work.",
+     "best_score": 0.101
+    },
+    {
+     "contract": "ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT",
+     "text": "Effective as of the Initial Closing Date, the Seller hereby grants (and will cause each other Seller Party to grant following each applicable Closing Date) to the Purchaser Licensees:\n\n(A) for a period of one hundred eighty (180) days after the applicable Clos",
+     "best_score": 0.998
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT",
+     "text": "Effective as of the Initial Closing Date, the Purchaser will cause each Acquired Company and each Purchaser Assignee to grant, following each applicable Closing Date, to the Seller Parties, an irrevocable (except as expressly set forth herein), perpetual, non-",
+     "score": 0.993,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT",
+     "text": "The license rights granted under this Section 2.1(d) include:",
+     "score": 0.821,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT",
+     "text": "(1) with respect to such Transferred IP that constitutes Copyrights or copyrightable materials (other than Software), the rights to reproduce, prepare Derivative Works of, perform, display, and distribute such Copyrights and copyrightable materials in connecti",
+     "score": 0.862,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Non-Transferable License",
+   "missed": [
+    {
+     "contract": "ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT",
+     "text": "Effective as of the Initial Closing Date, the Purchaser will cause each Acquired Company and each Purchaser Assignee to grant, following each applicable Closing Date, to the Seller Parties, an irrevocable (except as expressly set forth herein), perpetual, non-",
+     "best_score": 0.138
+    },
+    {
+     "contract": "ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT",
+     "text": "Effective as of the Initial Closing Date, the Purchaser will cause each Acquired Company and each Purchaser Assignee to grant, following each applicable Closing Date, to the Seller Parties, an irrevocable (except as expressly set forth herein), non-sublicensea",
+     "best_score": 0.25
+    },
+    {
+     "contract": "ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT",
+     "text": "Effective as of the Initial Closing Date, the Seller hereby grants (and will cause each other Seller Party to grant following each applicable Closing Date), to the Purchaser Licensees an irrevocable (except as expressly set forth herein), perpetual, non-sublic",
+     "best_score": 0.235
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT",
+     "text": "(i) (A) to use such Licensed IP in the operation of the Business and to practice any methods, processes, and procedures in connection therewith and (B) to make, have made, use, sell, offer for sale, import, and otherwise dispose of products, services, and syst",
+     "score": 0.745,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT",
+     "text": "Effective as of the Initial Closing Date, the Seller hereby grants (and will cause each other Seller Party to grant following each applicable Closing Date) to the Purchaser Licensees:",
+     "score": 0.95,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT",
+     "text": "(A) for a period of one hundred eighty (180) days after the applicable Closing Date (the \"Mobility Transition Period\"), a fully paid-up, royalty-free, worldwide, non-transferable, non-exclusive sublicense to use any and all Mobility Trademarks, in accordance w",
+     "score": 0.963,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Affiliate License-Licensor",
+   "missed": [
+    {
+     "contract": "Array BioPharma Inc. - LICENSE, DEVELOPMENT AND COMMERCIALIZATION AGREEMENT",
+     "text": "If after the Effective Date, Array retains a Third Party Partner for the Product in one or more countries in the Array Territory, Array shall use Diligent Efforts to gain such Third Party Partner's consent to allow Array to (i) share with Ono under Section 4.7",
+     "best_score": 0.0
+    },
+    {
+     "contract": "Array BioPharma Inc. - LICENSE, DEVELOPMENT AND COMMERCIALIZATION AGREEMENT",
+     "text": "Subject to the terms and conditions of this Agreement, following registration of the Product Trademark(s) by Array in the Ono Territory pursuant to Section 12.3 below, Array shall assign, and shall cause its Affiliates to assign, to Ono all rights to the Produ",
+     "best_score": 0.0
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT",
+     "text": "(i) (A) to use the Acquired Company Patents and Assigned Patents in the operation of the Seller Business and to practice any methods, processes, and procedures in connection therewith and (B) to make, have made, use, sell, offer for sale, import, and otherwise",
+     "score": 0.312,
+     "category_annotated_elsewhere": false
+    }
+   ]
+  },
+  {
+   "category": "Affiliate License-Licensee",
+   "missed": [
+    {
+     "contract": "KNOWLABS,INC_08_15_2005-EX-10-INTELLECTUAL PROPERTY AGREEMENT",
+     "text": "This Agreement shall be binding upon Turpin and the      heirs and legal  representatives  of Turpin,  and shall be binding upon and      ensure to the  benefit  of the  Company  and its  successors  and  assigns,      including  any  corporation  with  which ",
+     "best_score": 0.0
+    },
+    {
+     "contract": "KNOWLABS,INC_08_15_2005-EX-10-INTELLECTUAL PROPERTY AGREEMENT",
+     "text": "Turpin  acknowledges  and agrees that Turpin's      employment  with the Company may be succeeded by employment  with a Company      Affiliate,  in which case the terms of this  Agreement  shall  continue  in      effect with respect to such employment until a",
+     "best_score": 0.0
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT",
+     "text": "If and to the extent that, as a matter of Law in any jurisdiction, ownership, title, or any rights or interest in or to any of the Assigned IP cannot be assigned as provided in Section 2.1(b)(i), (A) the Seller irrevocably agrees to (and shall cause the other ",
+     "score": 0.363,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT",
+     "text": "Effective as of the Initial Closing Date, the Purchaser will cause each Acquired Company and each Purchaser Assignee to grant, following each applicable Closing Date, to the Seller Parties, an irrevocable (except as expressly set forth herein), perpetual, non-",
+     "score": 0.884,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT",
+     "text": "(i) (A) to use the Acquired Company Patents and Assigned Patents in the operation of the Seller Business and to practice any methods, processes, and procedures in connection therewith and (B) to make, have made, use, sell, offer for sale, import, and otherwise",
+     "score": 0.91,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "missed": [
+    {
+     "contract": "VERTICALNETINC_04_01_2002-EX-10.19-MAINTENANCE AND SUPPORT AGREEMENT",
+     "text": "Except as the parties may otherwise agree in writing, Converge, to the extent it has the legal right to do so, hereby grants to Vert an irrevocable, perpetual, world-wide, non-exclusive right and license to use, load, store, transmit, execute, copy, market, di",
+     "best_score": 0.0
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement2",
+     "text": "Customer's license to use the Software shall be limited to, and Customer shall not use the Software in excess of, a single hardware chassis or card or that number of agent(s), concurrent users, sessions, IP addresses, port(s), seat(s), server(s) or site(s), as",
+     "score": 0.313,
+     "category_annotated_elsewhere": false
+    }
+   ]
+  },
+  {
+   "category": "Irrevocable Or Perpetual License",
+   "missed": [
+    {
+     "contract": "ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT",
+     "text": "Effective as of the Initial Closing Date, the Seller hereby grants (and will cause each other Seller Party to grant following each applicable Closing Date) to the Purchaser Licensees:\n\n(A) for a period of one hundred eighty (180) days after the applicable Clos",
+     "best_score": 0.958
+    },
+    {
+     "contract": "NICELTD_06_26_2003-EX-4.5-OUTSOURCING AGREEMENT",
+     "text": "Notwithstanding the aforesaid, it is agreed that any           manufacturing methods applied by Contractor, which are Contractor's           Proprietary Information, may be used by NICE itself (including its           Affiliates) (but may not be transferred/di",
+     "best_score": 0.127
+    },
+    {
+     "contract": "AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.19_11788293_EX-10.19_Content License Agreement",
+     "text": "Notwithstanding the foregoing, for each end user that previously downloaded a Zynga game that includes WPT's Licensed Property, and stored such Zynga game within such end user's device, WPT grants a license and right to continue to use, activate, operate, perf",
+     "best_score": 0.022
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT",
+     "text": "Effective as of the Initial Closing Date, the Purchaser will cause each Acquired Company and each Purchaser Assignee to grant, following each applicable Closing Date, to the Seller Parties, an irrevocable (except as expressly set forth herein), perpetual, non-",
+     "score": 0.999,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT",
+     "text": "(ii) to make, have made, use, sell, offer for sale, import, and otherwise dispose of Smart Sensing Network Equipment; and",
+     "score": 0.981,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT",
+     "text": "(iii) to make, have made, use, sell, offer for sale, import, and otherwise dispose of Public Safety LTE Smartphone Devices.",
+     "score": 0.986,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Source Code Escrow",
+   "missed": [
+    {
+     "contract": "CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement1",
+     "text": "Until a Release Condition (as defined in Section 8.6) occurs and the conditions of Section 8.7 have been satisfied, Bank of America shall not permit access to or use of the Source Code, except as expressly provided herein.",
+     "best_score": 0.086
+    },
+    {
+     "contract": "CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement1",
+     "text": "Bank of America shall establish a secure receptacle in which it shall place the Source Code and shall put the receptacle under supervision of one or more of its officers, whose identity shall be available to Supplier at all times.",
+     "best_score": 0.117
+    },
+    {
+     "contract": "CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement1",
+     "text": "Supplier grants Bank of America the right to duplicate the Source Code only as necessary to preserve and safely store the Source Code and as expressly permitted in this Section.",
+     "best_score": 0.0
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement1",
+     "text": "The Source Code for the Bank of America Customizations may be use by Bank of America without any of the restrictions set forth in this Section.",
+     "score": 0.452,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement1",
+     "text": "8.6 Any or the following events shall be Release Conditions for purposes of this Section: (a) Supplier defaults on any of its maintenance obligations herein;",
+     "score": 0.748,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement1",
+     "text": "(b) Supplier ceases to provide maintenance for the Software;",
+     "score": 0.86,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Post-Termination Services",
+   "missed": [
+    {
+     "contract": "LIMEENERGYCO_09_09_1999-EX-10-DISTRIBUTOR AGREEMENT",
+     "text": "If Company  terminates  the  Agreement  without  cause and for                   reasons other than  Distributor's  failure to meet its minimum                   expectations;   it  shall   repurchase  from  Distributor  any                   unopened  Product",
+     "best_score": 0.328
+    },
+    {
+     "contract": "KIROMICBIOPHARMA,INC_05_11_2020-EX-10.23-CONSULTING AGREEMENT",
+     "text": "Upon the termination of this Agreement, or upon Company's earlier requests, Consultant will deliver to Company all property relating to, and all tangible embodiments of, Inventions in Consultant's possession or control.",
+     "best_score": 0.422
+    },
+    {
+     "contract": "SENMIAOTECHNOLOGYLTD_02_19_2019-EX-10.5-Collaboration Agreement",
+     "text": "After the termination of this Agreement, Party B shall strictly perform the Financial Leasing Agreement signed with the Driver User until the lease expires.",
+     "best_score": 0.155
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "NICELTD_06_26_2003-EX-4.5-OUTSOURCING AGREEMENT",
+     "text": "16.6.1. Upon notice of termination of this Agreement for any reason                whatsoever, the parties shall execute rapidly and efficiently the                procedure for termination of the Manufacturing Outsourcing                Services by Contractor",
+     "score": 0.816,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "NICELTD_06_26_2003-EX-4.5-OUTSOURCING AGREEMENT",
+     "text": "During the                notice period, Contractor will continue performance of the                Manufacturing Outsourcing Services regarding all PO's received                according to the Forecast and will, simultaneously, assist NICE                and",
+     "score": 0.884,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "NICELTD_06_26_2003-EX-4.5-OUTSOURCING AGREEMENT",
+     "text": "Upon termination of this Agreement, except in           the event of termination by NICE due to breach by Contractor, NICE           shall pay Contractor as follows: (i) 100% of the contract price for           all finished Products in Contractor's possession ",
+     "score": 0.927,
+     "category_annotated_elsewhere": false
+    }
+   ]
+  },
+  {
+   "category": "Audit Rights",
+   "missed": [
+    {
+     "contract": "NICELTD_06_26_2003-EX-4.5-OUTSOURCING AGREEMENT",
+     "text": "As part of the Manufacturing           Outsourcing Services, Contractor shall (1) retain records and           supporting documentation detailed in Section 10.2 above if and to the           extent such record retention is required by tax or similar           ",
+     "best_score": 0.191
+    },
+    {
+     "contract": "ELECTRAMECCANICA VEHICLES CORP. - Manufacturing Agreement",
+     "text": "Manufacturer's manufacturing records shall be available to EMV during spot checks and site inspections pursuant to Section 2.4, and upon request to allow EMV to provide such information to certification authorities as may be required.",
+     "best_score": 0.235
+    },
+    {
+     "contract": "ELECTRAMECCANICA VEHICLES CORP. - Manufacturing Agreement",
+     "text": "Upon prior written notice to Manufacturer, EMV or its authorized representative(s) may conduct spot functional tests of the Products at Manufacturer's facility at which Products are being manufactured during Manufacturer's normal business hours. The parties wi",
+     "best_score": 0.672
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "OPERALTD_04_30_2020-EX-4.14-SERVICE AGREEMENT",
+     "text": "If the cause of the difference remains undetermined after the aforesaid efforts of the Parties, an independent third party, (e.g., external auditors) may be employed to give an inspection.",
+     "score": 0.501,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT",
+     "text": "Purchaser will (and will cause each Purchaser Licensee to) reasonably cooperate with Seller in facilitating Seller's control of such quality, permit reasonable inspection of the Purchaser Licensees' operations (upon reasonable notice and during normal business",
+     "score": 0.565,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "SENMIAOTECHNOLOGYLTD_02_19_2019-EX-10.5-Collaboration Agreement",
+     "text": "3.1.3 Party A is entitled to inspect any information and materials submitted by Party B and the information generated by the use of the Platform from time to time.",
+     "score": 0.479,
+     "category_annotated_elsewhere": false
+    }
+   ]
+  },
+  {
+   "category": "Uncapped Liability",
+   "missed": [
+    {
+     "contract": "OPERALTD_04_30_2020-EX-4.14-SERVICE AGREEMENT",
+     "text": "Subject to the foregoing as wen as Mobimagic's obligations under this Agreement, Mobimagic shall not in any manner be held or be responsible or liable for any unforeseen contingency, claims, liabilities, demands. losses, damages or expenses arising due to abse",
+     "best_score": 0.0
+    },
+    {
+     "contract": "OPERALTD_04_30_2020-EX-4.14-SERVICE AGREEMENT",
+     "text": "Neither Party shall be liable to the other Party in contract, tort or otherwise, whatever the cause, for any loss of profit, business or goodwill or any indirect, incidental or consequential costs, damages or expenses of any kind, except for such loss attribut",
+     "best_score": 0.059
+    },
+    {
+     "contract": "PenntexMidstreamPartnersLp_20150416_S-1A_EX-10.4_9042833_EX-10.4_Transportation Agreement",
+     "text": "NO PARTY SHALL BE LIABLE FOR CONSEQUENTIAL, INCIDENTAL, PUNITIVE, EXEMPLARY OR INDIRECT DAMAGES, LOST PROFITS OR OTHER BUSINESS INTERRUPTION DAMAGES, BY STATUTE, IN TORT OR CONTRACT, OR OTHERWISE; PROVIDED, HOWEVER, THAT THIS LIMITATION SHALL NOT LIMIT A PARTY",
+     "best_score": 0.202
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "LOYALTYPOINTINC_11_16_2004-EX-10.2-RESELLER AGREEMENT",
+     "text": "e.       Notwithstanding anything contained herein to the contrary, the                   cumulative liability of the parties to one another for any                   claims, liabilities, losses, damages or expenses, direct or                   indirect, arisi",
+     "score": 0.633,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "VERTICALNETINC_04_01_2002-EX-10.19-MAINTENANCE AND SUPPORT AGREEMENT",
+     "text": "TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE MAXIMUM LIABILITY OF EACH PARTY TO THE OTHER OR TO ANY THIRD PARTY FOR DAMAGES, IF ANY, RELATING TO THIS AGREEMENT OR ANY MAINTENANCE UPDATE, ENHANCEMENT OR SERVICES PROVIDED OR TO BE PROVIDED HEREUNDER, WHETHER FOR ",
+     "score": 0.714,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "VERTICALNETINC_04_01_2002-EX-10.19-MAINTENANCE AND SUPPORT AGREEMENT",
+     "text": "13",
+     "score": 0.647,
+     "category_annotated_elsewhere": false
+    }
+   ]
+  },
+  {
+   "category": "Cap On Liability",
+   "missed": [
+    {
+     "contract": "MetLife, Inc. - Remarketing Agreement",
+     "text": "Notwithstanding the provisions of this subsection (d), no Remarketing Agent shall be required to contribute any amount in excess of the amount by which the total price at which the applicable Securities remarketed by it and distributed to the public were offer",
+     "best_score": 0.432
+    },
+    {
+     "contract": "OPERALTD_04_30_2020-EX-4.14-SERVICE AGREEMENT",
+     "text": "Subject to the foregoing as wen as Mobimagic's obligations under this Agreement, Mobimagic shall not in any manner be held or be responsible or liable for any unforeseen contingency, claims, liabilities, demands. losses, damages or expenses arising due to abse",
+     "best_score": 0.083
+    },
+    {
+     "contract": "SENMIAOTECHNOLOGYLTD_02_19_2019-EX-10.5-Collaboration Agreement",
+     "text": "Party B has fully understood the functions and characteristics of services of the Platform prior to the use of the Platform and agrees that Party A shall not be liable to Party B for any defect in software, insufficiency of function or any necessary improvemen",
+     "best_score": 0.0
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "OPERALTD_04_30_2020-EX-4.14-SERVICE AGREEMENT",
+     "text": "10.2 IN NO EVENT WILL EITHER PARTY BE LIABLE FOR ANY CONSEQUENTIAL, INDIRECT, EXEMPLARY, SPECIAL, OR INCIDENTAL DAMAGES ARISING FROM OR RELATING TO THIS AGREEMENT.",
+     "score": 0.923,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "SENMIAOTECHNOLOGYLTD_02_19_2019-EX-10.5-Collaboration Agreement",
+     "text": "If this Agreement terminates pursuant to this Article, in addition to the payment of the amount incurred and confirmed under this Agreement to the other Party, the Parties shall not be liable for the termination of this Agreement, including, but not limited to",
+     "score": 0.567,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "HealthcareIntegratedTechnologiesInc_20190812_8-K_EX-10.1_11776966_EX-10.1_Reseller Agreement",
+     "text": "(B) ANY LOSS OF PROFITS, LOSS OF BUSINESS, LOSS OF REVENUE, OR LOSS OF ANTICIPATED SAVINGS;",
+     "score": 0.967,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Liquidated Damages",
+   "missed": [
+    {
+     "contract": "SENMIAOTECHNOLOGYLTD_02_19_2019-EX-10.5-Collaboration Agreement",
+     "text": "If Party B shall pay liquidated damages for breach of this Agreement or violation of the platform rules, Party A is entitled to request Party B to pay the liquidated damages.",
+     "best_score": 0.058
+    },
+    {
+     "contract": "MIDDLEBROOKPHARMACEUTICALS,INC_03_18_2010-EX-10.1-PROMOTION AGREEMENT",
+     "text": "\"Early Termination Fee\" means that amount equal to the most recent month's Promotion Fee prior to  termination, multiplied by the number of unexpired months remaining in the current year of the Agreement.",
+     "best_score": 0.0
+    },
+    {
+     "contract": "INTERSECTENT,INC_05_11_2020-EX-10.1-SUPPLY AGREEMENT",
+     "text": "In the case that either company is acquired by, or merges with, another company which has reason to not wish to continue the relationship, that company may make a contract buyout payment [*] for the [*], with a [*] buyout payment amount of [*].",
+     "best_score": 0.0
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "MetLife, Inc. - Remarketing Agreement",
+     "text": "Notwithstanding the provisions of this subsection (d), no Remarketing Agent shall be required to contribute any amount in excess of the amount by which the total price at which the applicable Securities remarketed by it and distributed to the public were offer",
+     "score": 0.377,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "SENMIAOTECHNOLOGYLTD_02_19_2019-EX-10.5-Collaboration Agreement",
+     "text": "If major maintenance (maintenance fee is RMB3,000 or above) of the leased vehicle occurs during the lease period, Party B may charge the depreciation expense of the Driver User's rental of the vehicle in addition to the liquidated damages mentioned above, and ",
+     "score": 0.715,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "SENMIAOTECHNOLOGYLTD_02_19_2019-EX-10.5-Collaboration Agreement",
+     "text": "Article V [Liability for Default] (1) If Party B commits any violation of the aforesaid agreements, Party A is entitled to unilaterally and completely terminate the Agreement and cooperation with Party B, and no associated entities of Party A will establish co",
+     "score": 0.331,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Warranty Duration",
+   "missed": [
+    {
+     "contract": "LIMEENERGYCO_09_09_1999-EX-10-DISTRIBUTOR AGREEMENT",
+     "text": "If Company does not give Annual                            Notice  pursuant to Section  3.1 hereof,  Distributor                            may, within 90 days of  modification,  improvement or                            alteration,  return the Products to the",
+     "best_score": 0.0
+    },
+    {
+     "contract": "LIMEENERGYCO_09_09_1999-EX-10-DISTRIBUTOR AGREEMENT",
+     "text": "The                            Company shall not have any obligation with respect to                            Products  after  365  days   following   delivery  to                            Distributor, except as provided herein.",
+     "best_score": 0.0
+    },
+    {
+     "contract": "LIMEENERGYCO_09_09_1999-EX-10-DISTRIBUTOR AGREEMENT",
+     "text": "In the event of any  damages or                            other  defect in a  Product  which is  discovered  by                            Distributor   within   365   days   of   satisfactory                            installation  of  a  Product  at  Distr",
+     "best_score": 0.211
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "NICELTD_06_26_2003-EX-4.5-OUTSOURCING AGREEMENT",
+     "text": "Contractor will deliver the repaired or replacement unit to NICE,                within seven (7) Days of Contractor's receipt of such Product or                parts thereof.",
+     "score": 0.804,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "NICELTD_06_26_2003-EX-4.5-OUTSOURCING AGREEMENT",
+     "text": "NICE may require a shorter repair and replacement                time for up to ten percent (10%) of the returned Products for                warranty service, and Contractor shall use its best reasonable                commercial efforts to accommodate same.",
+     "score": 0.537,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "ELECTRAMECCANICA VEHICLES CORP. - Manufacturing Agreement",
+     "text": "2.2.4   Manufacturer warrants to EMV that the Products assembled or manufactured by Manufacturer will (i) conform in all respects to their Specifications;",
+     "score": 0.439,
+     "category_annotated_elsewhere": false
+    }
+   ]
+  },
+  {
+   "category": "Insurance",
+   "missed": [
+    {
+     "contract": "MetLife, Inc. - Remarketing Agreement",
+     "text": "Each Significant Subsidiary that is required to be organized or licensed as an insurance company in its jurisdiction of incorporation (each, an \"Insurance Subsidiary\" and collectively, the \"Insurance Subsidiaries\") is licensed",
+     "best_score": 0.0
+    },
+    {
+     "contract": "MetLife, Inc. - Remarketing Agreement",
+     "text": "as an insurance company in its respective jurisdiction of incorporation and is duly licensed or authorized as an insurer in each other jurisdiction where it is required to be so licensed or authorized to conduct its business, in each case with such exceptions ",
+     "best_score": 0.0
+    },
+    {
+     "contract": "MetLife, Inc. - Remarketing Agreement",
+     "text": "Each Insurance Subsidiary is in compliance with and conducts its businesses in conformity with all applicable insurance laws and regulations of its respective jurisdiction of incorporation and the insurance laws and regulations of other jurisdictions which are",
+     "best_score": 0.04
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "SENMIAOTECHNOLOGYLTD_02_19_2019-EX-10.5-Collaboration Agreement",
+     "text": "3.2.4 Party B shall be obliged to verify the actual use of the leased vehicles, assist and ensure that the Driver User purchases corresponding insurance according to the actual use of the leased vehicles; if the leased vehicle is used for online Ride- hailing ",
+     "score": 0.595,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "LOYALTYPOINTINC_11_16_2004-EX-10.2-RESELLER AGREEMENT",
+     "text": "a.       Schoolpop shall, during the term of this Agreement, at its own                   cost and expense, procure with sound and reputable insurers,                   the following insurance coverage's: (i) Workers' Compensation                   Insurance i",
+     "score": 0.932,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "LOYALTYPOINTINC_11_16_2004-EX-10.2-RESELLER AGREEMENT",
+     "text": "(ii) Employer's Liability Insurance not less                   than (a) $100,000 per occurrence, and not less than $100,000                   aggregate limit of liability per policy year for disease,                   including death at any time resulting ther",
+     "score": 0.949,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Covenant Not To Sue",
+   "missed": [
+    {
+     "contract": "WORLDWIDESTRATEGIESINC_11_02_2005-EX-10-RESELLER AGREEMENT",
+     "text": "In particular, and without limitation, Reseller shall not",
+     "best_score": 0.936
+    },
+    {
+     "contract": "WORLDWIDESTRATEGIESINC_11_02_2005-EX-10-RESELLER AGREEMENT",
+     "text": "(c) dispute or deny the validity of any of the Intellectual           Property Rights (including any attempt to register or record the same           in any jurisdiction), (d) do any act or omit to do any act whereby           TouchStar's right, title, and int",
+     "best_score": 0.5
+    },
+    {
+     "contract": "NUVEEN - REMARKETING AGREEMENT",
+     "text": "Notwithstanding any prior termination of this Agreement, [●], solely in its capacity as Remarketing Agent, hereby covenants and agrees that it shall not, prior to the date which is one year and one day after the redemption and the payment in full of the VRRM-M",
+     "best_score": 0.306
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "WORLDWIDESTRATEGIESINC_11_02_2005-EX-10-RESELLER AGREEMENT",
+     "text": "In particular, and without limitation, Reseller shall not (a)           remove Trademarks from any Marketing Materials, (b) include any           Trademarks or other Intellectual Property Rights in any promotional           literature prepared by Reseller with",
+     "score": 0.936,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "PHREESIA,INC_05_28_2019-EX-10.18-STRATEGIC ALLIANCE AGREEMENT",
+     "text": "The Company will not register, seek to register, or contest the validity of any of the Allscripts Marks in any jurisdiction.",
+     "score": 0.95,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "KNOWLABS,INC_08_15_2005-EX-10-INTELLECTUAL PROPERTY AGREEMENT",
+     "text": "Turpin  waives any and all  existing  and future      moral rights with respect to the Work Product and all Intellectual Property      Rights therein.",
+     "score": 0.757,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Third Party Beneficiary",
+   "missed": [
+    {
+     "contract": "CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement1",
+     "text": "Except as expressly set forth in this Agreement and with the exception of the Affiliates of Bank of America, the Parties do not intend the benefits of this Agreement to inure to any third party, and nothing contained herein shall be construed as creating any r",
+     "best_score": 0.0
+    },
+    {
+     "contract": "PrudentialBancorpInc_20170606_8-K_EX-10.4_10474434_EX-10.4_Endorsement Agreement",
+     "text": "Upon the death of the Employee while this Agreement is in force, the Employee's beneficiary as named in the Beneficiary Designation Form on page 6 (or as it may be amended according to the terms set forth on page 6) for this Agreement will be entitled to recei",
+     "best_score": 0.0
+    },
+    {
+     "contract": "PrudentialBancorpInc_20170606_8-K_EX-10.4_10474434_EX-10.4_Endorsement Agreement",
+     "text": "Upon the death of the Employee, proceeds shall be paid in one sum to the Owner, its successors or assigns, to the extent of its interest in the Policy as described in the Agreement.",
+     "best_score": 0.0
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "SUNTRONCORP_05_17_2006-EX-10.22-MAINTENANCE AGREEMENT",
+     "text": "The Investor, the Agent and the Lenders have agreed that there are no intended third party beneficiaries of this Agreement, and specifically, that the Borrowers and their respective affiliates, successors and assigns are not third party beneficiaries.",
+     "score": 0.887,
+     "category_annotated_elsewhere": false
+    }
+   ]
+  }
+ ]
+}

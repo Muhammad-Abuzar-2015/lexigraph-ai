@@ -1,0 +1,32 @@
+{
+  "kind": "pipeline-smoke-benchmark",
+  "provider": "mock",
+  "model": "heuristic-mock",
+  "is_mock": true,
+  "documents": 1,
+  "results": [
+    {
+      "file": "services_agreement.pdf",
+      "status": "completed_with_warnings",
+      "classification": {
+        "precision": 0.95,
+        "recall": 0.864,
+        "f1": 0.905,
+        "tp": 19,
+        "predicted": 20,
+        "gold": 22
+      },
+      "missed": [
+        "License Grant",
+        "Price Restrictions",
+        "Revenue/Profit Sharing"
+      ],
+      "extra": [
+        "Document Name"
+      ],
+      "clauses_in_report": 18,
+      "overall_risk": 7.63
+    }
+  ],
+  "caveat": "Tiny synthetic set; gold labels written by the repo author alongside the fixtures. Not a measure of real-world accuracy."
+}

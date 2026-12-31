@@ -1,0 +1,1312 @@
+{
+ "contracts": 510,
+ "annotations": 13823,
+ "categories": 41,
+ "words": 4009206,
+ "contract_characters": {
+  "min": 645,
+  "median": 33143,
+  "p90": 122054,
+  "max": 338211,
+  "mean": 52563.0
+ },
+ "annotations_per_contract": {
+  "min": 2,
+  "median": 22,
+  "p90": 51,
+  "max": 97,
+  "mean": 27.1
+ },
+ "spans_with_several_categories": 1210,
+ "splits": {
+  "train": {
+   "contracts": 323,
+   "annotations": 9035
+  },
+  "validation": {
+   "contracts": 81,
+   "annotations": 2081
+  },
+  "test": {
+   "contracts": 102,
+   "annotations": 2643
+  },
+  "excluded": {
+   "contracts": 4,
+   "annotations": 64
+  }
+ },
+ "per_category": [
+  {
+   "name": "Document Name",
+   "annotations": 521,
+   "contracts": 510,
+   "by_split": {
+    "train": {
+     "annotations": 333,
+     "contracts": 323
+    },
+    "validation": {
+     "annotations": 82,
+     "contracts": 81
+    },
+    "test": {
+     "annotations": 102,
+     "contracts": 102
+    },
+    "excluded": {
+     "annotations": 4,
+     "contracts": 4
+    }
+   },
+   "share_of_contracts": 1.0,
+   "characters": {
+    "min": 10,
+    "median": 25,
+    "p90": 47,
+    "max": 285,
+    "mean": 29.8
+   }
+  },
+  {
+   "name": "Parties",
+   "annotations": 2554,
+   "contracts": 509,
+   "by_split": {
+    "train": {
+     "annotations": 1616,
+     "contracts": 322
+    },
+    "validation": {
+     "annotations": 366,
+     "contracts": 81
+    },
+    "test": {
+     "annotations": 543,
+     "contracts": 102
+    },
+    "excluded": {
+     "annotations": 29,
+     "contracts": 4
+    }
+   },
+   "share_of_contracts": 0.998,
+   "characters": {
+    "min": 2,
+    "median": 17,
+    "p90": 44,
+    "max": 533,
+    "mean": 23.6
+   }
+  },
+  {
+   "name": "Agreement Date",
+   "annotations": 476,
+   "contracts": 470,
+   "by_split": {
+    "train": {
+     "annotations": 305,
+     "contracts": 299
+    },
+    "validation": {
+     "annotations": 75,
+     "contracts": 75
+    },
+    "test": {
+     "annotations": 93,
+     "contracts": 93
+    },
+    "excluded": {
+     "annotations": 3,
+     "contracts": 3
+    }
+   },
+   "share_of_contracts": 0.9216,
+   "characters": {
+    "min": 3,
+    "median": 16,
+    "p90": 26,
+    "max": 104,
+    "mean": 18.2
+   }
+  },
+  {
+   "name": "Effective Date",
+   "annotations": 447,
+   "contracts": 390,
+   "by_split": {
+    "train": {
+     "annotations": 286,
+     "contracts": 251
+    },
+    "validation": {
+     "annotations": 76,
+     "contracts": 68
+    },
+    "test": {
+     "annotations": 84,
+     "contracts": 70
+    },
+    "excluded": {
+     "annotations": 1,
+     "contracts": 1
+    }
+   },
+   "share_of_contracts": 0.7647,
+   "characters": {
+    "min": 1,
+    "median": 20,
+    "p90": 181,
+    "max": 717,
+    "mean": 62.2
+   }
+  },
+  {
+   "name": "Expiration Date",
+   "annotations": 467,
+   "contracts": 413,
+   "by_split": {
+    "train": {
+     "annotations": 301,
+     "contracts": 260
+    },
+    "validation": {
+     "annotations": 81,
+     "contracts": 73
+    },
+    "test": {
+     "annotations": 83,
+     "contracts": 78
+    },
+    "excluded": {
+     "annotations": 2,
+     "contracts": 2
+    }
+   },
+   "share_of_contracts": 0.8098,
+   "characters": {
+    "min": 12,
+    "median": 195,
+    "p90": 407,
+    "max": 1478,
+    "mean": 230.7
+   }
+  },
+  {
+   "name": "Renewal Term",
+   "annotations": 210,
+   "contracts": 176,
+   "by_split": {
+    "train": {
+     "annotations": 143,
+     "contracts": 119
+    },
+    "validation": {
+     "annotations": 36,
+     "contracts": 31
+    },
+    "test": {
+     "annotations": 31,
+     "contracts": 26
+    },
+    "excluded": {
+     "annotations": 0,
+     "contracts": 0
+    }
+   },
+   "share_of_contracts": 0.3451,
+   "characters": {
+    "min": 13,
+    "median": 270,
+    "p90": 459,
+    "max": 2783,
+    "mean": 317.4
+   }
+  },
+  {
+   "name": "Notice Period To Terminate Renewal",
+   "annotations": 122,
+   "contracts": 111,
+   "by_split": {
+    "train": {
+     "annotations": 82,
+     "contracts": 76
+    },
+    "validation": {
+     "annotations": 22,
+     "contracts": 19
+    },
+    "test": {
+     "annotations": 18,
+     "contracts": 16
+    },
+    "excluded": {
+     "annotations": 0,
+     "contracts": 0
+    }
+   },
+   "share_of_contracts": 0.2176,
+   "characters": {
+    "min": 13,
+    "median": 298,
+    "p90": 436,
+    "max": 961,
+    "mean": 306.8
+   }
+  },
+  {
+   "name": "Governing Law",
+   "annotations": 464,
+   "contracts": 437,
+   "by_split": {
+    "train": {
+     "annotations": 301,
+     "contracts": 283
+    },
+    "validation": {
+     "annotations": 71,
+     "contracts": 69
+    },
+    "test": {
+     "annotations": 90,
+     "contracts": 83
+    },
+    "excluded": {
+     "annotations": 2,
+     "contracts": 2
+    }
+   },
+   "share_of_contracts": 0.8569,
+   "characters": {
+    "min": 6,
+    "median": 178,
+    "p90": 331,
+    "max": 856,
+    "mean": 206.2
+   }
+  },
+  {
+   "name": "Most Favored Nation",
+   "annotations": 38,
+   "contracts": 28,
+   "by_split": {
+    "train": {
+     "annotations": 29,
+     "contracts": 21
+    },
+    "validation": {
+     "annotations": 6,
+     "contracts": 4
+    },
+    "test": {
+     "annotations": 3,
+     "contracts": 3
+    },
+    "excluded": {
+     "annotations": 0,
+     "contracts": 0
+    }
+   },
+   "share_of_contracts": 0.0549,
+   "characters": {
+    "min": 26,
+    "median": 379,
+    "p90": 812,
+    "max": 1136,
+    "mean": 453.7
+   }
+  },
+  {
+   "name": "Non-Compete",
+   "annotations": 259,
+   "contracts": 119,
+   "by_split": {
+    "train": {
+     "annotations": 171,
+     "contracts": 81
+    },
+    "validation": {
+     "annotations": 29,
+     "contracts": 15
+    },
+    "test": {
+     "annotations": 59,
+     "contracts": 23
+    },
+    "excluded": {
+     "annotations": 0,
+     "contracts": 0
+    }
+   },
+   "share_of_contracts": 0.2333,
+   "characters": {
+    "min": 9,
+    "median": 309,
+    "p90": 714,
+    "max": 2780,
+    "mean": 392.0
+   }
+  },
+  {
+   "name": "Exclusivity",
+   "annotations": 410,
+   "contracts": 180,
+   "by_split": {
+    "train": {
+     "annotations": 269,
+     "contracts": 119
+    },
+    "validation": {
+     "annotations": 63,
+     "contracts": 28
+    },
+    "test": {
+     "annotations": 78,
+     "contracts": 33
+    },
+    "excluded": {
+     "annotations": 0,
+     "contracts": 0
+    }
+   },
+   "share_of_contracts": 0.3529,
+   "characters": {
+    "min": 9,
+    "median": 300,
+    "p90": 665,
+    "max": 1999,
+    "mean": 361.5
+   }
+  },
+  {
+   "name": "No-Solicit Of Customers",
+   "annotations": 58,
+   "contracts": 34,
+   "by_split": {
+    "train": {
+     "annotations": 38,
+     "contracts": 24
+    },
+    "validation": {
+     "annotations": 5,
+     "contracts": 3
+    },
+    "test": {
+     "annotations": 15,
+     "contracts": 7
+    },
+    "excluded": {
+     "annotations": 0,
+     "contracts": 0
+    }
+   },
+   "share_of_contracts": 0.0667,
+   "characters": {
+    "min": 95,
+    "median": 258,
+    "p90": 549,
+    "max": 1206,
+    "mean": 315.4
+   }
+  },
+  {
+   "name": "Competitive Restriction Exception",
+   "annotations": 125,
+   "contracts": 76,
+   "by_split": {
+    "train": {
+     "annotations": 88,
+     "contracts": 53
+    },
+    "validation": {
+     "annotations": 10,
+     "contracts": 7
+    },
+    "test": {
+     "annotations": 27,
+     "contracts": 16
+    },
+    "excluded": {
+     "annotations": 0,
+     "contracts": 0
+    }
+   },
+   "share_of_contracts": 0.149,
+   "characters": {
+    "min": 12,
+    "median": 366,
+    "p90": 889,
+    "max": 2820,
+    "mean": 451.8
+   }
+  },
+  {
+   "name": "No-Solicit Of Employees",
+   "annotations": 91,
+   "contracts": 59,
+   "by_split": {
+    "train": {
+     "annotations": 59,
+     "contracts": 41
+    },
+    "validation": {
+     "annotations": 14,
+     "contracts": 8
+    },
+    "test": {
+     "annotations": 18,
+     "contracts": 10
+    },
+    "excluded": {
+     "annotations": 0,
+     "contracts": 0
+    }
+   },
+   "share_of_contracts": 0.1157,
+   "characters": {
+    "min": 34,
+    "median": 350,
+    "p90": 690,
+    "max": 1357,
+    "mean": 391.8
+   }
+  },
+  {
+   "name": "Non-Disparagement",
+   "annotations": 65,
+   "contracts": 38,
+   "by_split": {
+    "train": {
+     "annotations": 47,
+     "contracts": 26
+    },
+    "validation": {
+     "annotations": 5,
+     "contracts": 4
+    },
+    "test": {
+     "annotations": 12,
+     "contracts": 7
+    },
+    "excluded": {
+     "annotations": 1,
+     "contracts": 1
+    }
+   },
+   "share_of_contracts": 0.0745,
+   "characters": {
+    "min": 13,
+    "median": 226,
+    "p90": 1301,
+    "max": 2030,
+    "mean": 402.0
+   }
+  },
+  {
+   "name": "Termination For Convenience",
+   "annotations": 246,
+   "contracts": 183,
+   "by_split": {
+    "train": {
+     "annotations": 164,
+     "contracts": 124
+    },
+    "validation": {
+     "annotations": 41,
+     "contracts": 30
+    },
+    "test": {
+     "annotations": 41,
+     "contracts": 29
+    },
+    "excluded": {
+     "annotations": 0,
+     "contracts": 0
+    }
+   },
+   "share_of_contracts": 0.3588,
+   "characters": {
+    "min": 34,
+    "median": 163,
+    "p90": 407,
+    "max": 2063,
+    "mean": 221.9
+   }
+  },
+  {
+   "name": "Rofr/Rofo/Rofn",
+   "annotations": 367,
+   "contracts": 85,
+   "by_split": {
+    "train": {
+     "annotations": 278,
+     "contracts": 58
+    },
+    "validation": {
+     "annotations": 18,
+     "contracts": 9
+    },
+    "test": {
+     "annotations": 68,
+     "contracts": 17
+    },
+    "excluded": {
+     "annotations": 3,
+     "contracts": 1
+    }
+   },
+   "share_of_contracts": 0.1667,
+   "characters": {
+    "min": 30,
+    "median": 328,
+    "p90": 711,
+    "max": 2152,
+    "mean": 393.8
+   }
+  },
+  {
+   "name": "Change Of Control",
+   "annotations": 253,
+   "contracts": 121,
+   "by_split": {
+    "train": {
+     "annotations": 152,
+     "contracts": 77
+    },
+    "validation": {
+     "annotations": 39,
+     "contracts": 18
+    },
+    "test": {
+     "annotations": 62,
+     "contracts": 26
+    },
+    "excluded": {
+     "annotations": 0,
+     "contracts": 0
+    }
+   },
+   "share_of_contracts": 0.2373,
+   "characters": {
+    "min": 17,
+    "median": 304,
+    "p90": 755,
+    "max": 2139,
+    "mean": 382.4
+   }
+  },
+  {
+   "name": "Anti-Assignment",
+   "annotations": 654,
+   "contracts": 374,
+   "by_split": {
+    "train": {
+     "annotations": 415,
+     "contracts": 240
+    },
+    "validation": {
+     "annotations": 98,
+     "contracts": 60
+    },
+    "test": {
+     "annotations": 137,
+     "contracts": 72
+    },
+    "excluded": {
+     "annotations": 4,
+     "contracts": 2
+    }
+   },
+   "share_of_contracts": 0.7333,
+   "characters": {
+    "min": 1,
+    "median": 218,
+    "p90": 584,
+    "max": 2242,
+    "mean": 293.1
+   }
+  },
+  {
+   "name": "Revenue/Profit Sharing",
+   "annotations": 418,
+   "contracts": 166,
+   "by_split": {
+    "train": {
+     "annotations": 281,
+     "contracts": 111
+    },
+    "validation": {
+     "annotations": 48,
+     "contracts": 19
+    },
+    "test": {
+     "annotations": 87,
+     "contracts": 35
+    },
+    "excluded": {
+     "annotations": 2,
+     "contracts": 1
+    }
+   },
+   "share_of_contracts": 0.3255,
+   "characters": {
+    "min": 7,
+    "median": 267,
+    "p90": 631,
+    "max": 2563,
+    "mean": 350.9
+   }
+  },
+  {
+   "name": "Price Restrictions",
+   "annotations": 27,
+   "contracts": 15,
+   "by_split": {
+    "train": {
+     "annotations": 19,
+     "contracts": 10
+    },
+    "validation": {
+     "annotations": 8,
+     "contracts": 5
+    },
+    "test": {
+     "annotations": 0,
+     "contracts": 0
+    },
+    "excluded": {
+     "annotations": 0,
+     "contracts": 0
+    }
+   },
+   "share_of_contracts": 0.0294,
+   "characters": {
+    "min": 33,
+    "median": 282,
+    "p90": 829,
+    "max": 1095,
+    "mean": 369.7
+   }
+  },
+  {
+   "name": "Minimum Commitment",
+   "annotations": 424,
+   "contracts": 165,
+   "by_split": {
+    "train": {
+     "annotations": 278,
+     "contracts": 106
+    },
+    "validation": {
+     "annotations": 58,
+     "contracts": 27
+    },
+    "test": {
+     "annotations": 88,
+     "contracts": 32
+    },
+    "excluded": {
+     "annotations": 0,
+     "contracts": 0
+    }
+   },
+   "share_of_contracts": 0.3235,
+   "characters": {
+    "min": 15,
+    "median": 275,
+    "p90": 637,
+    "max": 3546,
+    "mean": 353.0
+   }
+  },
+  {
+   "name": "Volume Restriction",
+   "annotations": 171,
+   "contracts": 82,
+   "by_split": {
+    "train": {
+     "annotations": 101,
+     "contracts": 48
+    },
+    "validation": {
+     "annotations": 35,
+     "contracts": 17
+    },
+    "test": {
+     "annotations": 35,
+     "contracts": 17
+    },
+    "excluded": {
+     "annotations": 0,
+     "contracts": 0
+    }
+   },
+   "share_of_contracts": 0.1608,
+   "characters": {
+    "min": 17,
+    "median": 233,
+    "p90": 527,
+    "max": 967,
+    "mean": 273.6
+   }
+  },
+  {
+   "name": "Ip Ownership Assignment",
+   "annotations": 318,
+   "contracts": 124,
+   "by_split": {
+    "train": {
+     "annotations": 216,
+     "contracts": 83
+    },
+    "validation": {
+     "annotations": 39,
+     "contracts": 17
+    },
+    "test": {
+     "annotations": 61,
+     "contracts": 23
+    },
+    "excluded": {
+     "annotations": 2,
+     "contracts": 1
+    }
+   },
+   "share_of_contracts": 0.2431,
+   "characters": {
+    "min": 3,
+    "median": 337,
+    "p90": 799,
+    "max": 1965,
+    "mean": 406.0
+   }
+  },
+  {
+   "name": "Joint Ip Ownership",
+   "annotations": 115,
+   "contracts": 46,
+   "by_split": {
+    "train": {
+     "annotations": 92,
+     "contracts": 35
+    },
+    "validation": {
+     "annotations": 9,
+     "contracts": 4
+    },
+    "test": {
+     "annotations": 14,
+     "contracts": 7
+    },
+    "excluded": {
+     "annotations": 0,
+     "contracts": 0
+    }
+   },
+   "share_of_contracts": 0.0902,
+   "characters": {
+    "min": 26,
+    "median": 299,
+    "p90": 600,
+    "max": 1298,
+    "mean": 339.2
+   }
+  },
+  {
+   "name": "License Grant",
+   "annotations": 777,
+   "contracts": 255,
+   "by_split": {
+    "train": {
+     "annotations": 530,
+     "contracts": 160
+    },
+    "validation": {
+     "annotations": 107,
+     "contracts": 44
+    },
+    "test": {
+     "annotations": 135,
+     "contracts": 50
+    },
+    "excluded": {
+     "annotations": 5,
+     "contracts": 1
+    }
+   },
+   "share_of_contracts": 0.5,
+   "characters": {
+    "min": 9,
+    "median": 356,
+    "p90": 758,
+    "max": 2457,
+    "mean": 432.1
+   }
+  },
+  {
+   "name": "Non-Transferable License",
+   "annotations": 298,
+   "contracts": 138,
+   "by_split": {
+    "train": {
+     "annotations": 202,
+     "contracts": 90
+    },
+    "validation": {
+     "annotations": 53,
+     "contracts": 26
+    },
+    "test": {
+     "annotations": 43,
+     "contracts": 22
+    },
+    "excluded": {
+     "annotations": 0,
+     "contracts": 0
+    }
+   },
+   "share_of_contracts": 0.2706,
+   "characters": {
+    "min": 9,
+    "median": 351,
+    "p90": 737,
+    "max": 2246,
+    "mean": 421.4
+   }
+  },
+  {
+   "name": "Affiliate License-Licensor",
+   "annotations": 69,
+   "contracts": 23,
+   "by_split": {
+    "train": {
+     "annotations": 47,
+     "contracts": 16
+    },
+    "validation": {
+     "annotations": 2,
+     "contracts": 1
+    },
+    "test": {
+     "annotations": 20,
+     "contracts": 6
+    },
+    "excluded": {
+     "annotations": 0,
+     "contracts": 0
+    }
+   },
+   "share_of_contracts": 0.0451,
+   "characters": {
+    "min": 147,
+    "median": 491,
+    "p90": 1088,
+    "max": 2457,
+    "mean": 616.6
+   }
+  },
+  {
+   "name": "Affiliate License-Licensee",
+   "annotations": 115,
+   "contracts": 59,
+   "by_split": {
+    "train": {
+     "annotations": 74,
+     "contracts": 39
+    },
+    "validation": {
+     "annotations": 14,
+     "contracts": 8
+    },
+    "test": {
+     "annotations": 27,
+     "contracts": 12
+    },
+    "excluded": {
+     "annotations": 0,
+     "contracts": 0
+    }
+   },
+   "share_of_contracts": 0.1157,
+   "characters": {
+    "min": 29,
+    "median": 484,
+    "p90": 947,
+    "max": 2457,
+    "mean": 555.0
+   }
+  },
+  {
+   "name": "Unlimited/All-You-Can-Eat-License",
+   "annotations": 32,
+   "contracts": 17,
+   "by_split": {
+    "train": {
+     "annotations": 25,
+     "contracts": 13
+    },
+    "validation": {
+     "annotations": 1,
+     "contracts": 1
+    },
+    "test": {
+     "annotations": 6,
+     "contracts": 3
+    },
+    "excluded": {
+     "annotations": 0,
+     "contracts": 0
+    }
+   },
+   "share_of_contracts": 0.0333,
+   "characters": {
+    "min": 20,
+    "median": 342,
+    "p90": 656,
+    "max": 1238,
+    "mean": 378.4
+   }
+  },
+  {
+   "name": "Irrevocable Or Perpetual License",
+   "annotations": 165,
+   "contracts": 70,
+   "by_split": {
+    "train": {
+     "annotations": 107,
+     "contracts": 41
+    },
+    "validation": {
+     "annotations": 32,
+     "contracts": 15
+    },
+    "test": {
+     "annotations": 23,
+     "contracts": 13
+    },
+    "excluded": {
+     "annotations": 3,
+     "contracts": 1
+    }
+   },
+   "share_of_contracts": 0.1373,
+   "characters": {
+    "min": 75,
+    "median": 489,
+    "p90": 1019,
+    "max": 2457,
+    "mean": 565.8
+   }
+  },
+  {
+   "name": "Source Code Escrow",
+   "annotations": 66,
+   "contracts": 13,
+   "by_split": {
+    "train": {
+     "annotations": 40,
+     "contracts": 10
+    },
+    "validation": {
+     "annotations": 21,
+     "contracts": 2
+    },
+    "test": {
+     "annotations": 5,
+     "contracts": 1
+    },
+    "excluded": {
+     "annotations": 0,
+     "contracts": 0
+    }
+   },
+   "share_of_contracts": 0.0255,
+   "characters": {
+    "min": 4,
+    "median": 252,
+    "p90": 832,
+    "max": 3884,
+    "mean": 477.4
+   }
+  },
+  {
+   "name": "Post-Termination Services",
+   "annotations": 450,
+   "contracts": 182,
+   "by_split": {
+    "train": {
+     "annotations": 312,
+     "contracts": 125
+    },
+    "validation": {
+     "annotations": 56,
+     "contracts": 28
+    },
+    "test": {
+     "annotations": 82,
+     "contracts": 29
+    },
+    "excluded": {
+     "annotations": 0,
+     "contracts": 0
+    }
+   },
+   "share_of_contracts": 0.3569,
+   "characters": {
+    "min": 12,
+    "median": 368,
+    "p90": 864,
+    "max": 1778,
+    "mean": 449.1
+   }
+  },
+  {
+   "name": "Audit Rights",
+   "annotations": 643,
+   "contracts": 214,
+   "by_split": {
+    "train": {
+     "annotations": 440,
+     "contracts": 144
+    },
+    "validation": {
+     "annotations": 97,
+     "contracts": 31
+    },
+    "test": {
+     "annotations": 105,
+     "contracts": 38
+    },
+    "excluded": {
+     "annotations": 1,
+     "contracts": 1
+    }
+   },
+   "share_of_contracts": 0.4196,
+   "characters": {
+    "min": 8,
+    "median": 253,
+    "p90": 552,
+    "max": 1884,
+    "mean": 310.0
+   }
+  },
+  {
+   "name": "Uncapped Liability",
+   "annotations": 167,
+   "contracts": 111,
+   "by_split": {
+    "train": {
+     "annotations": 121,
+     "contracts": 79
+    },
+    "validation": {
+     "annotations": 29,
+     "contracts": 18
+    },
+    "test": {
+     "annotations": 16,
+     "contracts": 13
+    },
+    "excluded": {
+     "annotations": 1,
+     "contracts": 1
+    }
+   },
+   "share_of_contracts": 0.2176,
+   "characters": {
+    "min": 33,
+    "median": 423,
+    "p90": 756,
+    "max": 1624,
+    "mean": 452.4
+   }
+  },
+  {
+   "name": "Cap On Liability",
+   "annotations": 672,
+   "contracts": 275,
+   "by_split": {
+    "train": {
+     "annotations": 424,
+     "contracts": 176
+    },
+    "validation": {
+     "annotations": 129,
+     "contracts": 54
+    },
+    "test": {
+     "annotations": 118,
+     "contracts": 44
+    },
+    "excluded": {
+     "annotations": 1,
+     "contracts": 1
+    }
+   },
+   "share_of_contracts": 0.5392,
+   "characters": {
+    "min": 33,
+    "median": 306,
+    "p90": 703,
+    "max": 1887,
+    "mean": 376.8
+   }
+  },
+  {
+   "name": "Liquidated Damages",
+   "annotations": 121,
+   "contracts": 61,
+   "by_split": {
+    "train": {
+     "annotations": 63,
+     "contracts": 36
+    },
+    "validation": {
+     "annotations": 35,
+     "contracts": 11
+    },
+    "test": {
+     "annotations": 23,
+     "contracts": 14
+    },
+    "excluded": {
+     "annotations": 0,
+     "contracts": 0
+    }
+   },
+   "share_of_contracts": 0.1196,
+   "characters": {
+    "min": 70,
+    "median": 289,
+    "p90": 633,
+    "max": 1474,
+    "mean": 364.5
+   }
+  },
+  {
+   "name": "Warranty Duration",
+   "annotations": 176,
+   "contracts": 75,
+   "by_split": {
+    "train": {
+     "annotations": 117,
+     "contracts": 50
+    },
+    "validation": {
+     "annotations": 40,
+     "contracts": 15
+    },
+    "test": {
+     "annotations": 19,
+     "contracts": 10
+    },
+    "excluded": {
+     "annotations": 0,
+     "contracts": 0
+    }
+   },
+   "share_of_contracts": 0.1471,
+   "characters": {
+    "min": 8,
+    "median": 261,
+    "p90": 561,
+    "max": 2265,
+    "mean": 310.9
+   }
+  },
+  {
+   "name": "Insurance",
+   "annotations": 560,
+   "contracts": 166,
+   "by_split": {
+    "train": {
+     "annotations": 336,
+     "contracts": 106
+    },
+    "validation": {
+     "annotations": 107,
+     "contracts": 28
+    },
+    "test": {
+     "annotations": 117,
+     "contracts": 32
+    },
+    "excluded": {
+     "annotations": 0,
+     "contracts": 0
+    }
+   },
+   "share_of_contracts": 0.3255,
+   "characters": {
+    "min": 9,
+    "median": 244,
+    "p90": 610,
+    "max": 2380,
+    "mean": 318.8
+   }
+  },
+  {
+   "name": "Covenant Not To Sue",
+   "annotations": 173,
+   "contracts": 100,
+   "by_split": {
+    "train": {
+     "annotations": 109,
+     "contracts": 63
+    },
+    "validation": {
+     "annotations": 20,
+     "contracts": 13
+    },
+    "test": {
+     "annotations": 44,
+     "contracts": 24
+    },
+    "excluded": {
+     "annotations": 0,
+     "contracts": 0
+    }
+   },
+   "share_of_contracts": 0.1961,
+   "characters": {
+    "min": 44,
+    "median": 335,
+    "p90": 730,
+    "max": 2263,
+    "mean": 396.6
+   }
+  },
+  {
+   "name": "Third Party Beneficiary",
+   "annotations": 39,
+   "contracts": 32,
+   "by_split": {
+    "train": {
+     "annotations": 24,
+     "contracts": 23
+    },
+    "validation": {
+     "annotations": 4,
+     "contracts": 3
+    },
+    "test": {
+     "annotations": 11,
+     "contracts": 6
+    },
+    "excluded": {
+     "annotations": 0,
+     "contracts": 0
+    }
+   },
+   "share_of_contracts": 0.0627,
+   "characters": {
+    "min": 64,
+    "median": 205,
+    "p90": 368,
+    "max": 765,
+    "mean": 234.0
+   }
+  }
+ ]
+}

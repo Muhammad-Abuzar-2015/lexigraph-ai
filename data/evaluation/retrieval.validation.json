@@ -1,0 +1,59 @@
+{
+ "library_passages": 6428,
+ "library_split": "train",
+ "queries": 761,
+ "query_split": "validation",
+ "k": 5,
+ "relevance": "A result is relevant when it carries the same CUAD category as the query passage.",
+ "results": [
+  {
+   "method": "Keyword (BM25)",
+   "precision_at_5": 0.5863,
+   "mrr_at_5": 0.7315,
+   "ndcg_at_5": 0.5965,
+   "ms_per_query": 0.7
+  },
+  {
+   "method": "Vector (TF-IDF)",
+   "precision_at_5": 0.5629,
+   "mrr_at_5": 0.6885,
+   "ndcg_at_5": 0.5702,
+   "ms_per_query": 1.3
+  },
+  {
+   "method": "Vector (LSA)",
+   "precision_at_5": 0.6016,
+   "mrr_at_5": 0.715,
+   "ndcg_at_5": 0.6088,
+   "ms_per_query": 18.6
+  },
+  {
+   "method": "Hybrid (BM25 + TF-IDF)",
+   "precision_at_5": 0.5926,
+   "mrr_at_5": 0.7179,
+   "ndcg_at_5": 0.5984,
+   "ms_per_query": 2.2
+  },
+  {
+   "method": "Hybrid (BM25 + LSA)",
+   "precision_at_5": 0.5987,
+   "mrr_at_5": 0.7328,
+   "ndcg_at_5": 0.609,
+   "ms_per_query": 19.4
+  },
+  {
+   "method": "Hybrid (BM25 + LSA), fused with reranker",
+   "precision_at_5": 0.6775,
+   "mrr_at_5": 0.7747,
+   "ndcg_at_5": 0.6838,
+   "ms_per_query": 36.3
+  },
+  {
+   "method": "Hybrid (BM25 + LSA), then reranked",
+   "precision_at_5": 0.6957,
+   "mrr_at_5": 0.7668,
+   "ndcg_at_5": 0.6961,
+   "ms_per_query": 42.0
+  }
+ ]
+}

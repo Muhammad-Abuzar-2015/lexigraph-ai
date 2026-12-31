@@ -1,0 +1,1 @@
+import{yn as e}from"./index-Bx1ocC_1.js";function t(t){return e(t)&&`ownerSVGElement`in t}export{t};
