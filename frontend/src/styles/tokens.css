@@ -1,0 +1,48 @@
+/* LexiGraph tokens. One source for colour, type, space, edges and motion. */
+:root {
+  color-scheme: light;
+  --sans: "Instrument Sans Variable", ui-sans-serif, system-ui, "Segoe UI", sans-serif;
+  --display: "Instrument Serif", Georgia, serif;          /* page titles and the landing page only */
+  --contract: "Newsreader Variable", Georgia, serif;      /* the contract's own words, everywhere they appear */
+  --mono: "IBM Plex Mono", ui-monospace, Consolas, monospace; /* machine output: timings, ids, JSON */
+
+  --paper: #F7F6F2; --paper-2: #EFEDE7; --card: #FFFFFF;
+  --ink: #191A1C; --ink-2: #595A56; --ink-3: #6D6E69;      /* brief's #777873 is 4.1:1 on paper; text uses the nearest steps that pass 4.5:1 */
+  --stone: #777873; --line: #E5E2DA; --line-2: #CBC7BB;
+  --rail: #1B1D1B; --rail-2: #2A2D2A; --rail-ink: #F0EFEA; --rail-ink-2: #A5A69F; --rail-line: #343732;
+  --forest: #2F4639; --forest-ink: #F0EFEA; --forest-ink-2: #B9C6BD; --forest-line: #4A6354;
+
+  --green: #587763; --amber: #A77B43; --red: #A65B58; --burgundy: #7E3436;
+  --critical: var(--burgundy); --high: var(--red); --medium: var(--amber); --low: var(--green); --informational: #8A8B85;
+  --critical-t: #7E3436; --high-t: #8C4643; --medium-t: #7C5928; --low-t: #44604F; --informational-t: #595A56;
+  --critical-w: #F1E2E0; --high-w: #F6E9E6; --medium-w: #F5ECDC; --low-w: #E7EEE8; --informational-w: #EFEDE7;
+  --mark: #F0DDB8;
+  --focus: #2F4639; --primary: #191A1C; --primary-ink: #F7F6F2; --primary-h: #35373A;
+
+  --t-1: .75rem; --t-2: .8125rem; --t-3: .9375rem; --t-4: 1.0625rem; --t-5: 1.375rem; --t-6: 2rem; --t-7: 2.75rem;
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 24px; --s-6: 32px; --s-7: 48px; --s-8: 72px; --s-9: 120px;
+  --r-1: 3px; --r-2: 6px; --r-3: 10px;
+  --lift-1: 0 1px 2px rgb(25 26 28 / .06);
+  --lift-2: 0 1px 2px rgb(25 26 28 / .06), 0 12px 32px -12px rgb(25 26 28 / .18);
+  --lift-3: 0 2px 4px rgb(25 26 28 / .06), 0 32px 64px -24px rgb(25 26 28 / .32);
+
+  --out: cubic-bezier(.22, 1, .36, 1); --inout: cubic-bezier(.65, 0, .35, 1);
+  --d-micro: 140ms; --d-hover: 170ms; --d-press: 110ms; --d-panel: 260ms; --d-page: 320ms; --d-graph: 420ms;
+}
+[data-theme="dark"] {
+  color-scheme: dark; --critical: var(--burgundy); --high: var(--red); --medium: var(--amber); --low: var(--green);
+  --paper: #151615; --paper-2: #1B1D1B; --card: #222522;
+  --ink: #F0EFEA; --ink-2: #B4B5AE; --ink-3: #A5A69F; --stone: #8C8D86; --line: #343732; --line-2: #4A4E47;
+  --rail: #1B1D1B; --rail-2: #2A2D2A;
+  --forest: #243A2E; --forest-line: #3C5547;
+  --green: #7FA38A; --amber: #C9A46C; --red: #C98582; --burgundy: #D9716E; --informational: #8C8D86;
+  --critical-t: #EE9A97; --high-t: #DDA09D; --medium-t: #D8B682; --low-t: #9DBDA7; --informational-t: #B4B5AE;
+  --critical-w: #45292A; --high-w: #3A2B2A; --medium-w: #383024; --low-w: #27332B; --informational-w: #2B2E2B;
+  --mark: #F0DDB8;
+  --focus: #9DBDA7; --primary: #F0EFEA; --primary-ink: #151615; --primary-h: #FFFFFF;
+  --lift-1: none; --lift-2: 0 12px 32px -12px rgb(0 0 0 / .6); --lift-3: 0 32px 64px -24px rgb(0 0 0 / .7);
+  --primary-ink: #151615;
+}
+/* series colours for charts only; order is fixed (checked for colour-blind separation in both themes) */
+:root { --s1: #1F7A50; --s2: #7B4A92; --s3: #B5762A; }
+[data-theme="dark"] { --s1: #3E9A70; --s2: #A177BC; --s3: #B98339; }

@@ -15,15 +15,43 @@ __pycache__/
 # Database file
 contract_review.db
 
-# Large dataset files
+# CUAD: large files are downloaded, small results are kept
 cuad_data/
+data/raw/
+data/processed/
+models/cuad-roberta/*
+!models/cuad-roberta/*.json
+models/cuad-roberta/tokenizer.json
 
 # User uploads and generated reports
 uploads/
-reports/
+reports/*
+!reports/*.py
 
 # IDE/System Files
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
+
+# runtime data
+data/*
+!data/README.md
+!data/metadata/
+!data/evaluation/
+!data/splits/
+*.sqlite
+*.db-wal
+*.db-shm
+tests/fixtures/pdfs/
+.pytest_cache/
+.ruff_cache/
+.env.*
+!.env.example
+
+# frontend build tools (dist/ is shipped on purpose)
+node_modules/
+
+# local run output
+run_log.txt
+docker_log.txt

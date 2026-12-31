@@ -1,0 +1,5 @@
+# Optional: fine-tune or run the RoBERTa clause model (python -m cuad train-transformer). The app works without it.
+torch>=2.4
+tokenizers>=0.20,<1
+safetensors>=0.4
+msgpack>=1.0

@@ -1,0 +1,6 @@
+line-length = 160
+target-version = "py311"
+[lint]
+select = ["E", "F", "W", "B", "UP", "I"]
+ignore = ["E501", "E702", "E701", "B008", "UP037", "UP006", "UP007", "UP045", "I001", "B904", "UP035", "UP017"]
+exclude = ["setup_cuad.py"]

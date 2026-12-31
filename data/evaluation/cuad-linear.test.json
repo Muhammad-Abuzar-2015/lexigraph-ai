@@ -1,0 +1,3253 @@
+{
+ "model": "cuad-linear",
+ "split": "test",
+ "created_at": "2026-12-31T06:51:37+00:00",
+ "contracts": 102,
+ "annotations": 2643,
+ "seconds": 5.6,
+ "seconds_per_contract": 0.055,
+ "hardware": "x86_64 CPU, no GPU",
+ "thresholds_from": "validation",
+ "training": {
+  "training_segments": 98607,
+  "features": 138564,
+  "C": 12.0
+ },
+ "matching": "Word-set Jaccard overlap of at least 0.5, as in the CUAD authors' evaluate.py",
+ "aupr": 0.6336,
+ "precision_at_80_recall": 0.1882,
+ "precision_at_90_recall": 0.0,
+ "spans": {
+  "micro": {
+   "precision": 0.6868,
+   "recall": 0.5857,
+   "f1": 0.6322,
+   "tp": 1548,
+   "fp": 706,
+   "fn": 1095
+  },
+  "macro": {
+   "precision": 0.6439,
+   "recall": 0.5091,
+   "f1": 0.538
+  }
+ },
+ "exact_spans": {
+  "micro": {
+   "precision": 0.3825,
+   "recall": 0.3356,
+   "f1": 0.3575
+  },
+  "macro": {
+   "precision": 0.3572,
+   "recall": 0.2945,
+   "f1": 0.3078
+  }
+ },
+ "presence": {
+  "micro": {
+   "precision": 0.8879,
+   "recall": 0.7765,
+   "f1": 0.8285,
+   "tp": 966,
+   "fp": 122,
+   "fn": 278,
+   "tn": 2816
+  },
+  "macro": {
+   "precision": 0.8094,
+   "recall": 0.678,
+   "f1": 0.7046
+  }
+ },
+ "calibration": {
+  "bins": [
+   {
+    "from": 0.0,
+    "to": 0.1,
+    "predictions": 1426,
+    "mean_confidence": 0.07,
+    "correct": 0.1865
+   },
+   {
+    "from": 0.1,
+    "to": 0.2,
+    "predictions": 877,
+    "mean_confidence": 0.1396,
+    "correct": 0.268
+   },
+   {
+    "from": 0.2,
+    "to": 0.3,
+    "predictions": 418,
+    "mean_confidence": 0.2479,
+    "correct": 0.4498
+   },
+   {
+    "from": 0.3,
+    "to": 0.4,
+    "predictions": 272,
+    "mean_confidence": 0.3473,
+    "correct": 0.5478
+   },
+   {
+    "from": 0.4,
+    "to": 0.5,
+    "predictions": 224,
+    "mean_confidence": 0.4483,
+    "correct": 0.6071
+   },
+   {
+    "from": 0.5,
+    "to": 0.6,
+    "predictions": 183,
+    "mean_confidence": 0.5471,
+    "correct": 0.7322
+   },
+   {
+    "from": 0.6,
+    "to": 0.7,
+    "predictions": 180,
+    "mean_confidence": 0.6527,
+    "correct": 0.7444
+   },
+   {
+    "from": 0.7,
+    "to": 0.8,
+    "predictions": 199,
+    "mean_confidence": 0.7496,
+    "correct": 0.799
+   },
+   {
+    "from": 0.8,
+    "to": 0.9,
+    "predictions": 237,
+    "mean_confidence": 0.858,
+    "correct": 0.8945
+   },
+   {
+    "from": 0.9,
+    "to": 1.0,
+    "predictions": 590,
+    "mean_confidence": 0.9621,
+    "correct": 0.9424
+   }
+  ],
+  "expected_calibration_error": 0.1159
+ },
+ "curve": [
+  {
+   "threshold": 0.99,
+   "precision": 0.9532,
+   "recall": 0.0617
+  },
+  {
+   "threshold": 0.98,
+   "precision": 0.9633,
+   "recall": 0.0893
+  },
+  {
+   "threshold": 0.97,
+   "precision": 0.9643,
+   "recall": 0.1124
+  },
+  {
+   "threshold": 0.96,
+   "precision": 0.9646,
+   "recall": 0.1339
+  },
+  {
+   "threshold": 0.95,
+   "precision": 0.9612,
+   "recall": 0.1498
+  },
+  {
+   "threshold": 0.94,
+   "precision": 0.9545,
+   "recall": 0.1669
+  },
+  {
+   "threshold": 0.93,
+   "precision": 0.9521,
+   "recall": 0.1805
+  },
+  {
+   "threshold": 0.92,
+   "precision": 0.9538,
+   "recall": 0.1952
+  },
+  {
+   "threshold": 0.91,
+   "precision": 0.9517,
+   "recall": 0.2089
+  },
+  {
+   "threshold": 0.9,
+   "precision": 0.9452,
+   "recall": 0.2221
+  },
+  {
+   "threshold": 0.89,
+   "precision": 0.9443,
+   "recall": 0.2372
+  },
+  {
+   "threshold": 0.88,
+   "precision": 0.9404,
+   "recall": 0.2448
+  },
+  {
+   "threshold": 0.87,
+   "precision": 0.9404,
+   "recall": 0.2565
+  },
+  {
+   "threshold": 0.86,
+   "precision": 0.9398,
+   "recall": 0.2656
+  },
+  {
+   "threshold": 0.85,
+   "precision": 0.9377,
+   "recall": 0.2732
+  },
+  {
+   "threshold": 0.84,
+   "precision": 0.9367,
+   "recall": 0.28
+  },
+  {
+   "threshold": 0.83,
+   "precision": 0.9344,
+   "recall": 0.2857
+  },
+  {
+   "threshold": 0.82,
+   "precision": 0.9342,
+   "recall": 0.2902
+  },
+  {
+   "threshold": 0.81,
+   "precision": 0.9317,
+   "recall": 0.2944
+  },
+  {
+   "threshold": 0.8,
+   "precision": 0.9307,
+   "recall": 0.2997
+  },
+  {
+   "threshold": 0.79,
+   "precision": 0.9287,
+   "recall": 0.3057
+  },
+  {
+   "threshold": 0.78,
+   "precision": 0.9246,
+   "recall": 0.311
+  },
+  {
+   "threshold": 0.77,
+   "precision": 0.9242,
+   "recall": 0.3182
+  },
+  {
+   "threshold": 0.76,
+   "precision": 0.9199,
+   "recall": 0.3216
+  },
+  {
+   "threshold": 0.75,
+   "precision": 0.9212,
+   "recall": 0.3273
+  },
+  {
+   "threshold": 0.74,
+   "precision": 0.9194,
+   "recall": 0.3367
+  },
+  {
+   "threshold": 0.73,
+   "precision": 0.918,
+   "recall": 0.339
+  },
+  {
+   "threshold": 0.72,
+   "precision": 0.9139,
+   "recall": 0.3454
+  },
+  {
+   "threshold": 0.71,
+   "precision": 0.913,
+   "recall": 0.3534
+  },
+  {
+   "threshold": 0.7,
+   "precision": 0.9052,
+   "recall": 0.3575
+  },
+  {
+   "threshold": 0.69,
+   "precision": 0.9017,
+   "recall": 0.3644
+  },
+  {
+   "threshold": 0.68,
+   "precision": 0.901,
+   "recall": 0.3685
+  },
+  {
+   "threshold": 0.67,
+   "precision": 0.8972,
+   "recall": 0.3731
+  },
+  {
+   "threshold": 0.66,
+   "precision": 0.8945,
+   "recall": 0.3787
+  },
+  {
+   "threshold": 0.65,
+   "precision": 0.8896,
+   "recall": 0.381
+  },
+  {
+   "threshold": 0.64,
+   "precision": 0.8881,
+   "recall": 0.3844
+  },
+  {
+   "threshold": 0.63,
+   "precision": 0.8844,
+   "recall": 0.3908
+  },
+  {
+   "threshold": 0.62,
+   "precision": 0.882,
+   "recall": 0.3931
+  },
+  {
+   "threshold": 0.61,
+   "precision": 0.8814,
+   "recall": 0.3965
+  },
+  {
+   "threshold": 0.6,
+   "precision": 0.8796,
+   "recall": 0.4007
+  },
+  {
+   "threshold": 0.59,
+   "precision": 0.878,
+   "recall": 0.403
+  },
+  {
+   "threshold": 0.58,
+   "precision": 0.8753,
+   "recall": 0.4064
+  },
+  {
+   "threshold": 0.57,
+   "precision": 0.8721,
+   "recall": 0.4128
+  },
+  {
+   "threshold": 0.56,
+   "precision": 0.8716,
+   "recall": 0.4162
+  },
+  {
+   "threshold": 0.55,
+   "precision": 0.8708,
+   "recall": 0.4207
+  },
+  {
+   "threshold": 0.54,
+   "precision": 0.8694,
+   "recall": 0.4257
+  },
+  {
+   "threshold": 0.53,
+   "precision": 0.8673,
+   "recall": 0.4302
+  },
+  {
+   "threshold": 0.52,
+   "precision": 0.8623,
+   "recall": 0.4359
+  },
+  {
+   "threshold": 0.51,
+   "precision": 0.8601,
+   "recall": 0.4397
+  },
+  {
+   "threshold": 0.5,
+   "precision": 0.8577,
+   "recall": 0.4423
+  },
+  {
+   "threshold": 0.49,
+   "precision": 0.8551,
+   "recall": 0.4442
+  },
+  {
+   "threshold": 0.48,
+   "precision": 0.8533,
+   "recall": 0.4491
+  },
+  {
+   "threshold": 0.47,
+   "precision": 0.8479,
+   "recall": 0.4537
+  },
+  {
+   "threshold": 0.46,
+   "precision": 0.8439,
+   "recall": 0.4582
+  },
+  {
+   "threshold": 0.45,
+   "precision": 0.8405,
+   "recall": 0.4627
+  },
+  {
+   "threshold": 0.44,
+   "precision": 0.8355,
+   "recall": 0.4726
+  },
+  {
+   "threshold": 0.43,
+   "precision": 0.8343,
+   "recall": 0.4782
+  },
+  {
+   "threshold": 0.42,
+   "precision": 0.8279,
+   "recall": 0.4805
+  },
+  {
+   "threshold": 0.41,
+   "precision": 0.8239,
+   "recall": 0.4832
+  },
+  {
+   "threshold": 0.4,
+   "precision": 0.8199,
+   "recall": 0.4858
+  },
+  {
+   "threshold": 0.39,
+   "precision": 0.8193,
+   "recall": 0.4907
+  },
+  {
+   "threshold": 0.38,
+   "precision": 0.8154,
+   "recall": 0.4979
+  },
+  {
+   "threshold": 0.37,
+   "precision": 0.8119,
+   "recall": 0.5028
+  },
+  {
+   "threshold": 0.36,
+   "precision": 0.8099,
+   "recall": 0.5078
+  },
+  {
+   "threshold": 0.35,
+   "precision": 0.8051,
+   "recall": 0.5112
+  },
+  {
+   "threshold": 0.34,
+   "precision": 0.8025,
+   "recall": 0.5149
+  },
+  {
+   "threshold": 0.33,
+   "precision": 0.7963,
+   "recall": 0.5191
+  },
+  {
+   "threshold": 0.32,
+   "precision": 0.7901,
+   "recall": 0.5214
+  },
+  {
+   "threshold": 0.31,
+   "precision": 0.7827,
+   "recall": 0.5248
+  },
+  {
+   "threshold": 0.3,
+   "precision": 0.7752,
+   "recall": 0.5286
+  },
+  {
+   "threshold": 0.29,
+   "precision": 0.7673,
+   "recall": 0.5339
+  },
+  {
+   "threshold": 0.28,
+   "precision": 0.7604,
+   "recall": 0.538
+  },
+  {
+   "threshold": 0.27,
+   "precision": 0.7554,
+   "recall": 0.5422
+  },
+  {
+   "threshold": 0.26,
+   "precision": 0.7455,
+   "recall": 0.5452
+  },
+  {
+   "threshold": 0.25,
+   "precision": 0.7376,
+   "recall": 0.5498
+  },
+  {
+   "threshold": 0.24,
+   "precision": 0.7307,
+   "recall": 0.5554
+  },
+  {
+   "threshold": 0.23,
+   "precision": 0.7258,
+   "recall": 0.5607
+  },
+  {
+   "threshold": 0.22,
+   "precision": 0.7188,
+   "recall": 0.5638
+  },
+  {
+   "threshold": 0.21,
+   "precision": 0.7132,
+   "recall": 0.574
+  },
+  {
+   "threshold": 0.2,
+   "precision": 0.7057,
+   "recall": 0.5762
+  },
+  {
+   "threshold": 0.19,
+   "precision": 0.6984,
+   "recall": 0.5808
+  },
+  {
+   "threshold": 0.18,
+   "precision": 0.69,
+   "recall": 0.5846
+  },
+  {
+   "threshold": 0.17,
+   "precision": 0.6762,
+   "recall": 0.588
+  },
+  {
+   "threshold": 0.16,
+   "precision": 0.6648,
+   "recall": 0.5959
+  },
+  {
+   "threshold": 0.15,
+   "precision": 0.6521,
+   "recall": 0.6027
+  },
+  {
+   "threshold": 0.14,
+   "precision": 0.6386,
+   "recall": 0.6084
+  },
+  {
+   "threshold": 0.13,
+   "precision": 0.6227,
+   "recall": 0.6156
+  },
+  {
+   "threshold": 0.12,
+   "precision": 0.6078,
+   "recall": 0.6239
+  },
+  {
+   "threshold": 0.11,
+   "precision": 0.5884,
+   "recall": 0.6311
+  },
+  {
+   "threshold": 0.1,
+   "precision": 0.5692,
+   "recall": 0.6383
+  },
+  {
+   "threshold": 0.09,
+   "precision": 0.5479,
+   "recall": 0.6451
+  },
+  {
+   "threshold": 0.08,
+   "precision": 0.5215,
+   "recall": 0.6565
+  },
+  {
+   "threshold": 0.07,
+   "precision": 0.4985,
+   "recall": 0.6697
+  },
+  {
+   "threshold": 0.06,
+   "precision": 0.467,
+   "recall": 0.6837
+  },
+  {
+   "threshold": 0.05,
+   "precision": 0.4305,
+   "recall": 0.6969
+  },
+  {
+   "threshold": 0.04,
+   "precision": 0.3905,
+   "recall": 0.7155
+  },
+  {
+   "threshold": 0.03,
+   "precision": 0.3396,
+   "recall": 0.737
+  },
+  {
+   "threshold": 0.02,
+   "precision": 0.2737,
+   "recall": 0.765
+  },
+  {
+   "threshold": 0.01,
+   "precision": 0.1882,
+   "recall": 0.8161
+  },
+  {
+   "threshold": 0.001,
+   "precision": 0.0851,
+   "recall": 0.8687
+  },
+  {
+   "threshold": 0.0,
+   "precision": 0.0851,
+   "recall": 0.8687
+  }
+ ],
+ "per_category": [
+  {
+   "category": "Document Name",
+   "threshold": 0.299,
+   "annotations": 102,
+   "predictions": 117,
+   "tp": 86,
+   "fp": 11,
+   "fn": 16,
+   "precision": 0.8866,
+   "recall": 0.8431,
+   "f1": 0.8643,
+   "aupr": 0.8761,
+   "exact": {
+    "precision": 0.2308,
+    "recall": 0.2647,
+    "f1": 0.2466
+   },
+   "presence": {
+    "tp": 92,
+    "fp": 0,
+    "fn": 10,
+    "tn": 0,
+    "precision": 1.0,
+    "recall": 0.902,
+    "f1": 0.9485
+   }
+  },
+  {
+   "category": "Parties",
+   "threshold": 0.403,
+   "annotations": 543,
+   "predictions": 446,
+   "tp": 354,
+   "fp": 67,
+   "fn": 189,
+   "precision": 0.8409,
+   "recall": 0.6519,
+   "f1": 0.7344,
+   "aupr": 0.7254,
+   "exact": {
+    "precision": 0.4753,
+    "recall": 0.3904,
+    "f1": 0.4287
+   },
+   "presence": {
+    "tp": 95,
+    "fp": 0,
+    "fn": 7,
+    "tn": 0,
+    "precision": 1.0,
+    "recall": 0.9314,
+    "f1": 0.9645
+   }
+  },
+  {
+   "category": "Agreement Date",
+   "threshold": 0.335,
+   "annotations": 93,
+   "predictions": 85,
+   "tp": 69,
+   "fp": 12,
+   "fn": 24,
+   "precision": 0.8519,
+   "recall": 0.7419,
+   "f1": 0.7931,
+   "aupr": 0.7769,
+   "exact": {
+    "precision": 0.5882,
+    "recall": 0.5376,
+    "f1": 0.5618
+   },
+   "presence": {
+    "tp": 69,
+    "fp": 2,
+    "fn": 24,
+    "tn": 7,
+    "precision": 0.9718,
+    "recall": 0.7419,
+    "f1": 0.8415
+   }
+  },
+  {
+   "category": "Effective Date",
+   "threshold": 0.297,
+   "annotations": 84,
+   "predictions": 60,
+   "tp": 36,
+   "fp": 23,
+   "fn": 48,
+   "precision": 0.6102,
+   "recall": 0.4286,
+   "f1": 0.5035,
+   "aupr": 0.4959,
+   "exact": {
+    "precision": 0.3833,
+    "recall": 0.2738,
+    "f1": 0.3194
+   },
+   "presence": {
+    "tp": 46,
+    "fp": 8,
+    "fn": 24,
+    "tn": 24,
+    "precision": 0.8519,
+    "recall": 0.6571,
+    "f1": 0.7419
+   }
+  },
+  {
+   "category": "Expiration Date",
+   "threshold": 0.125,
+   "annotations": 83,
+   "predictions": 79,
+   "tp": 61,
+   "fp": 18,
+   "fn": 22,
+   "precision": 0.7722,
+   "recall": 0.7349,
+   "f1": 0.7531,
+   "aupr": 0.819,
+   "exact": {
+    "precision": 0.4051,
+    "recall": 0.3855,
+    "f1": 0.3951
+   },
+   "presence": {
+    "tp": 62,
+    "fp": 1,
+    "fn": 16,
+    "tn": 23,
+    "precision": 0.9841,
+    "recall": 0.7949,
+    "f1": 0.8794
+   }
+  },
+  {
+   "category": "Renewal Term",
+   "threshold": 0.262,
+   "annotations": 31,
+   "predictions": 27,
+   "tp": 21,
+   "fp": 6,
+   "fn": 10,
+   "precision": 0.7778,
+   "recall": 0.6774,
+   "f1": 0.7241,
+   "aupr": 0.8208,
+   "exact": {
+    "precision": 0.5926,
+    "recall": 0.5161,
+    "f1": 0.5517
+   },
+   "presence": {
+    "tp": 22,
+    "fp": 2,
+    "fn": 4,
+    "tn": 74,
+    "precision": 0.9167,
+    "recall": 0.8462,
+    "f1": 0.88
+   }
+  },
+  {
+   "category": "Notice Period To Terminate Renewal",
+   "threshold": 0.345,
+   "annotations": 18,
+   "predictions": 11,
+   "tp": 10,
+   "fp": 1,
+   "fn": 8,
+   "precision": 0.9091,
+   "recall": 0.5556,
+   "f1": 0.6897,
+   "aupr": 0.7789,
+   "exact": {
+    "precision": 0.6364,
+    "recall": 0.3889,
+    "f1": 0.4828
+   },
+   "presence": {
+    "tp": 10,
+    "fp": 1,
+    "fn": 6,
+    "tn": 85,
+    "precision": 0.9091,
+    "recall": 0.625,
+    "f1": 0.7407
+   }
+  },
+  {
+   "category": "Governing Law",
+   "threshold": 0.183,
+   "annotations": 90,
+   "predictions": 96,
+   "tp": 83,
+   "fp": 12,
+   "fn": 7,
+   "precision": 0.8737,
+   "recall": 0.9222,
+   "f1": 0.8973,
+   "aupr": 0.9085,
+   "exact": {
+    "precision": 0.5417,
+    "recall": 0.5778,
+    "f1": 0.5591
+   },
+   "presence": {
+    "tp": 80,
+    "fp": 0,
+    "fn": 3,
+    "tn": 19,
+    "precision": 1.0,
+    "recall": 0.9639,
+    "f1": 0.9816
+   }
+  },
+  {
+   "category": "Most Favored Nation",
+   "threshold": 0.014,
+   "annotations": 3,
+   "predictions": 1,
+   "tp": 1,
+   "fp": 0,
+   "fn": 2,
+   "precision": 1.0,
+   "recall": 0.3333,
+   "f1": 0.5,
+   "aupr": 0.6111,
+   "exact": {
+    "precision": 1.0,
+    "recall": 0.3333,
+    "f1": 0.5
+   },
+   "presence": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 2,
+    "tn": 99,
+    "precision": 1.0,
+    "recall": 0.3333,
+    "f1": 0.5
+   }
+  },
+  {
+   "category": "Non-Compete",
+   "threshold": 0.099,
+   "annotations": 59,
+   "predictions": 52,
+   "tp": 33,
+   "fp": 20,
+   "fn": 26,
+   "precision": 0.6226,
+   "recall": 0.5593,
+   "f1": 0.5893,
+   "aupr": 0.6386,
+   "exact": {
+    "precision": 0.2115,
+    "recall": 0.1864,
+    "f1": 0.1982
+   },
+   "presence": {
+    "tp": 19,
+    "fp": 4,
+    "fn": 4,
+    "tn": 75,
+    "precision": 0.8261,
+    "recall": 0.8261,
+    "f1": 0.8261
+   }
+  },
+  {
+   "category": "Exclusivity",
+   "threshold": 0.253,
+   "annotations": 78,
+   "predictions": 50,
+   "tp": 27,
+   "fp": 22,
+   "fn": 51,
+   "precision": 0.551,
+   "recall": 0.3462,
+   "f1": 0.4252,
+   "aupr": 0.4663,
+   "exact": {
+    "precision": 0.26,
+    "recall": 0.1667,
+    "f1": 0.2031
+   },
+   "presence": {
+    "tp": 21,
+    "fp": 1,
+    "fn": 12,
+    "tn": 68,
+    "precision": 0.9545,
+    "recall": 0.6364,
+    "f1": 0.7636
+   }
+  },
+  {
+   "category": "No-Solicit Of Customers",
+   "threshold": 0.01,
+   "annotations": 15,
+   "predictions": 23,
+   "tp": 8,
+   "fp": 13,
+   "fn": 7,
+   "precision": 0.381,
+   "recall": 0.5333,
+   "f1": 0.4444,
+   "aupr": 0.5634,
+   "exact": {
+    "precision": 0.2174,
+    "recall": 0.3333,
+    "f1": 0.2632
+   },
+   "presence": {
+    "tp": 4,
+    "fp": 6,
+    "fn": 3,
+    "tn": 89,
+    "precision": 0.4,
+    "recall": 0.5714,
+    "f1": 0.4706
+   }
+  },
+  {
+   "category": "Competitive Restriction Exception",
+   "threshold": 0.046,
+   "annotations": 27,
+   "predictions": 6,
+   "tp": 2,
+   "fp": 4,
+   "fn": 25,
+   "precision": 0.3333,
+   "recall": 0.0741,
+   "f1": 0.1212,
+   "aupr": 0.169,
+   "exact": {
+    "precision": 0.3333,
+    "recall": 0.0741,
+    "f1": 0.1212
+   },
+   "presence": {
+    "tp": 4,
+    "fp": 1,
+    "fn": 12,
+    "tn": 85,
+    "precision": 0.8,
+    "recall": 0.25,
+    "f1": 0.381
+   }
+  },
+  {
+   "category": "No-Solicit Of Employees",
+   "threshold": 0.047,
+   "annotations": 18,
+   "predictions": 21,
+   "tp": 14,
+   "fp": 4,
+   "fn": 4,
+   "precision": 0.7778,
+   "recall": 0.7778,
+   "f1": 0.7778,
+   "aupr": 0.7795,
+   "exact": {
+    "precision": 0.4762,
+    "recall": 0.5556,
+    "f1": 0.5128
+   },
+   "presence": {
+    "tp": 9,
+    "fp": 1,
+    "fn": 1,
+    "tn": 91,
+    "precision": 0.9,
+    "recall": 0.9,
+    "f1": 0.9
+   }
+  },
+  {
+   "category": "Non-Disparagement",
+   "threshold": 0.068,
+   "annotations": 12,
+   "predictions": 1,
+   "tp": 1,
+   "fp": 0,
+   "fn": 11,
+   "precision": 1.0,
+   "recall": 0.0833,
+   "f1": 0.1538,
+   "aupr": 0.1645,
+   "exact": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "presence": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 6,
+    "tn": 95,
+    "precision": 1.0,
+    "recall": 0.1429,
+    "f1": 0.25
+   }
+  },
+  {
+   "category": "Termination For Convenience",
+   "threshold": 0.427,
+   "annotations": 41,
+   "predictions": 24,
+   "tp": 18,
+   "fp": 4,
+   "fn": 23,
+   "precision": 0.8182,
+   "recall": 0.439,
+   "f1": 0.5714,
+   "aupr": 0.6233,
+   "exact": {
+    "precision": 0.3333,
+    "recall": 0.1951,
+    "f1": 0.2462
+   },
+   "presence": {
+    "tp": 18,
+    "fp": 3,
+    "fn": 11,
+    "tn": 70,
+    "precision": 0.8571,
+    "recall": 0.6207,
+    "f1": 0.72
+   }
+  },
+  {
+   "category": "Rofr/Rofo/Rofn",
+   "threshold": 0.077,
+   "annotations": 68,
+   "predictions": 83,
+   "tp": 33,
+   "fp": 49,
+   "fn": 35,
+   "precision": 0.4024,
+   "recall": 0.4853,
+   "f1": 0.44,
+   "aupr": 0.4159,
+   "exact": {
+    "precision": 0.2289,
+    "recall": 0.2794,
+    "f1": 0.2517
+   },
+   "presence": {
+    "tp": 13,
+    "fp": 5,
+    "fn": 4,
+    "tn": 80,
+    "precision": 0.7222,
+    "recall": 0.7647,
+    "f1": 0.7429
+   }
+  },
+  {
+   "category": "Change Of Control",
+   "threshold": 0.078,
+   "annotations": 62,
+   "predictions": 48,
+   "tp": 17,
+   "fp": 31,
+   "fn": 45,
+   "precision": 0.3542,
+   "recall": 0.2742,
+   "f1": 0.3091,
+   "aupr": 0.2769,
+   "exact": {
+    "precision": 0.1667,
+    "recall": 0.129,
+    "f1": 0.1455
+   },
+   "presence": {
+    "tp": 17,
+    "fp": 7,
+    "fn": 9,
+    "tn": 69,
+    "precision": 0.7083,
+    "recall": 0.6538,
+    "f1": 0.68
+   }
+  },
+  {
+   "category": "Anti-Assignment",
+   "threshold": 0.223,
+   "annotations": 137,
+   "predictions": 118,
+   "tp": 96,
+   "fp": 22,
+   "fn": 41,
+   "precision": 0.8136,
+   "recall": 0.7007,
+   "f1": 0.7529,
+   "aupr": 0.7909,
+   "exact": {
+    "precision": 0.5593,
+    "recall": 0.4818,
+    "f1": 0.5176
+   },
+   "presence": {
+    "tp": 67,
+    "fp": 0,
+    "fn": 5,
+    "tn": 30,
+    "precision": 1.0,
+    "recall": 0.9306,
+    "f1": 0.964
+   }
+  },
+  {
+   "category": "Revenue/Profit Sharing",
+   "threshold": 0.678,
+   "annotations": 87,
+   "predictions": 25,
+   "tp": 22,
+   "fp": 8,
+   "fn": 65,
+   "precision": 0.7333,
+   "recall": 0.2529,
+   "f1": 0.3761,
+   "aupr": 0.482,
+   "exact": {
+    "precision": 0.32,
+    "recall": 0.092,
+    "f1": 0.1429
+   },
+   "presence": {
+    "tp": 12,
+    "fp": 0,
+    "fn": 23,
+    "tn": 67,
+    "precision": 1.0,
+    "recall": 0.3429,
+    "f1": 0.5106
+   }
+  },
+  {
+   "category": "Price Restrictions",
+   "threshold": 0.013,
+   "annotations": 0,
+   "predictions": 1,
+   "tp": 0,
+   "fp": 1,
+   "fn": 0,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "aupr": 0.0,
+   "exact": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "presence": {
+    "tp": 0,
+    "fp": 1,
+    "fn": 0,
+    "tn": 101,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   }
+  },
+  {
+   "category": "Minimum Commitment",
+   "threshold": 0.127,
+   "annotations": 88,
+   "predictions": 64,
+   "tp": 35,
+   "fp": 29,
+   "fn": 53,
+   "precision": 0.5469,
+   "recall": 0.3977,
+   "f1": 0.4605,
+   "aupr": 0.4039,
+   "exact": {
+    "precision": 0.25,
+    "recall": 0.1818,
+    "f1": 0.2105
+   },
+   "presence": {
+    "tp": 21,
+    "fp": 2,
+    "fn": 11,
+    "tn": 68,
+    "precision": 0.913,
+    "recall": 0.6562,
+    "f1": 0.7636
+   }
+  },
+  {
+   "category": "Volume Restriction",
+   "threshold": 0.024,
+   "annotations": 35,
+   "predictions": 47,
+   "tp": 16,
+   "fp": 29,
+   "fn": 19,
+   "precision": 0.3556,
+   "recall": 0.4571,
+   "f1": 0.4,
+   "aupr": 0.398,
+   "exact": {
+    "precision": 0.1277,
+    "recall": 0.1714,
+    "f1": 0.1463
+   },
+   "presence": {
+    "tp": 12,
+    "fp": 14,
+    "fn": 5,
+    "tn": 71,
+    "precision": 0.4615,
+    "recall": 0.7059,
+    "f1": 0.5581
+   }
+  },
+  {
+   "category": "Ip Ownership Assignment",
+   "threshold": 0.135,
+   "annotations": 61,
+   "predictions": 36,
+   "tp": 21,
+   "fp": 13,
+   "fn": 40,
+   "precision": 0.6176,
+   "recall": 0.3443,
+   "f1": 0.4421,
+   "aupr": 0.4233,
+   "exact": {
+    "precision": 0.3333,
+    "recall": 0.1967,
+    "f1": 0.2474
+   },
+   "presence": {
+    "tp": 14,
+    "fp": 4,
+    "fn": 9,
+    "tn": 75,
+    "precision": 0.7778,
+    "recall": 0.6087,
+    "f1": 0.6829
+   }
+  },
+  {
+   "category": "Joint Ip Ownership",
+   "threshold": 0.125,
+   "annotations": 14,
+   "predictions": 10,
+   "tp": 7,
+   "fp": 2,
+   "fn": 7,
+   "precision": 0.7778,
+   "recall": 0.5,
+   "f1": 0.6087,
+   "aupr": 0.6168,
+   "exact": {
+    "precision": 0.7,
+    "recall": 0.5,
+    "f1": 0.5833
+   },
+   "presence": {
+    "tp": 6,
+    "fp": 1,
+    "fn": 1,
+    "tn": 94,
+    "precision": 0.8571,
+    "recall": 0.8571,
+    "f1": 0.8571
+   }
+  },
+  {
+   "category": "License Grant",
+   "threshold": 0.415,
+   "annotations": 135,
+   "predictions": 100,
+   "tp": 80,
+   "fp": 17,
+   "fn": 55,
+   "precision": 0.8247,
+   "recall": 0.5926,
+   "f1": 0.6897,
+   "aupr": 0.6973,
+   "exact": {
+    "precision": 0.33,
+    "recall": 0.2444,
+    "f1": 0.2809
+   },
+   "presence": {
+    "tp": 43,
+    "fp": 0,
+    "fn": 7,
+    "tn": 52,
+    "precision": 1.0,
+    "recall": 0.86,
+    "f1": 0.9247
+   }
+  },
+  {
+   "category": "Non-Transferable License",
+   "threshold": 0.11,
+   "annotations": 43,
+   "predictions": 52,
+   "tp": 21,
+   "fp": 31,
+   "fn": 22,
+   "precision": 0.4038,
+   "recall": 0.4884,
+   "f1": 0.4421,
+   "aupr": 0.4664,
+   "exact": {
+    "precision": 0.1731,
+    "recall": 0.2093,
+    "f1": 0.1895
+   },
+   "presence": {
+    "tp": 19,
+    "fp": 14,
+    "fn": 3,
+    "tn": 66,
+    "precision": 0.5758,
+    "recall": 0.8636,
+    "f1": 0.6909
+   }
+  },
+  {
+   "category": "Affiliate License-Licensor",
+   "threshold": 0.125,
+   "annotations": 20,
+   "predictions": 9,
+   "tp": 8,
+   "fp": 2,
+   "fn": 12,
+   "precision": 0.8,
+   "recall": 0.4,
+   "f1": 0.5333,
+   "aupr": 0.5902,
+   "exact": {
+    "precision": 0.3333,
+    "recall": 0.15,
+    "f1": 0.2069
+   },
+   "presence": {
+    "tp": 3,
+    "fp": 1,
+    "fn": 3,
+    "tn": 95,
+    "precision": 0.75,
+    "recall": 0.5,
+    "f1": 0.6
+   }
+  },
+  {
+   "category": "Affiliate License-Licensee",
+   "threshold": 0.057,
+   "annotations": 27,
+   "predictions": 29,
+   "tp": 11,
+   "fp": 16,
+   "fn": 16,
+   "precision": 0.4074,
+   "recall": 0.4074,
+   "f1": 0.4074,
+   "aupr": 0.4724,
+   "exact": {
+    "precision": 0.2069,
+    "recall": 0.2222,
+    "f1": 0.2143
+   },
+   "presence": {
+    "tp": 7,
+    "fp": 6,
+    "fn": 5,
+    "tn": 84,
+    "precision": 0.5385,
+    "recall": 0.5833,
+    "f1": 0.56
+   }
+  },
+  {
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "threshold": 0.035,
+   "annotations": 6,
+   "predictions": 0,
+   "tp": 0,
+   "fp": 0,
+   "fn": 6,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "aupr": 0.0445,
+   "exact": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "presence": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 3,
+    "tn": 99,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   }
+  },
+  {
+   "category": "Irrevocable Or Perpetual License",
+   "threshold": 0.091,
+   "annotations": 23,
+   "predictions": 22,
+   "tp": 14,
+   "fp": 7,
+   "fn": 9,
+   "precision": 0.6667,
+   "recall": 0.6087,
+   "f1": 0.6364,
+   "aupr": 0.7361,
+   "exact": {
+    "precision": 0.2727,
+    "recall": 0.2609,
+    "f1": 0.2667
+   },
+   "presence": {
+    "tp": 8,
+    "fp": 2,
+    "fn": 5,
+    "tn": 87,
+    "precision": 0.8,
+    "recall": 0.6154,
+    "f1": 0.6957
+   }
+  },
+  {
+   "category": "Source Code Escrow",
+   "threshold": 0.013,
+   "annotations": 5,
+   "predictions": 12,
+   "tp": 4,
+   "fp": 7,
+   "fn": 1,
+   "precision": 0.3636,
+   "recall": 0.8,
+   "f1": 0.5,
+   "aupr": 0.7194,
+   "exact": {
+    "precision": 0.1667,
+    "recall": 0.4,
+    "f1": 0.2353
+   },
+   "presence": {
+    "tp": 1,
+    "fp": 2,
+    "fn": 0,
+    "tn": 99,
+    "precision": 0.3333,
+    "recall": 1.0,
+    "f1": 0.5
+   }
+  },
+  {
+   "category": "Post-Termination Services",
+   "threshold": 0.114,
+   "annotations": 82,
+   "predictions": 84,
+   "tp": 31,
+   "fp": 54,
+   "fn": 51,
+   "precision": 0.3647,
+   "recall": 0.378,
+   "f1": 0.3713,
+   "aupr": 0.3255,
+   "exact": {
+    "precision": 0.2262,
+    "recall": 0.2317,
+    "f1": 0.2289
+   },
+   "presence": {
+    "tp": 22,
+    "fp": 16,
+    "fn": 7,
+    "tn": 57,
+    "precision": 0.5789,
+    "recall": 0.7586,
+    "f1": 0.6567
+   }
+  },
+  {
+   "category": "Audit Rights",
+   "threshold": 0.067,
+   "annotations": 105,
+   "predictions": 142,
+   "tp": 74,
+   "fp": 68,
+   "fn": 31,
+   "precision": 0.5211,
+   "recall": 0.7048,
+   "f1": 0.5992,
+   "aupr": 0.6264,
+   "exact": {
+    "precision": 0.3662,
+    "recall": 0.4952,
+    "f1": 0.4211
+   },
+   "presence": {
+    "tp": 34,
+    "fp": 8,
+    "fn": 4,
+    "tn": 56,
+    "precision": 0.8095,
+    "recall": 0.8947,
+    "f1": 0.85
+   }
+  },
+  {
+   "category": "Uncapped Liability",
+   "threshold": 0.327,
+   "annotations": 16,
+   "predictions": 17,
+   "tp": 9,
+   "fp": 8,
+   "fn": 7,
+   "precision": 0.5294,
+   "recall": 0.5625,
+   "f1": 0.5455,
+   "aupr": 0.6348,
+   "exact": {
+    "precision": 0.3529,
+    "recall": 0.375,
+    "f1": 0.3636
+   },
+   "presence": {
+    "tp": 11,
+    "fp": 2,
+    "fn": 2,
+    "tn": 87,
+    "precision": 0.8462,
+    "recall": 0.8462,
+    "f1": 0.8462
+   }
+  },
+  {
+   "category": "Cap On Liability",
+   "threshold": 0.202,
+   "annotations": 118,
+   "predictions": 89,
+   "tp": 79,
+   "fp": 10,
+   "fn": 39,
+   "precision": 0.8876,
+   "recall": 0.6695,
+   "f1": 0.7633,
+   "aupr": 0.7817,
+   "exact": {
+    "precision": 0.618,
+    "recall": 0.4661,
+    "f1": 0.5314
+   },
+   "presence": {
+    "tp": 39,
+    "fp": 0,
+    "fn": 5,
+    "tn": 58,
+    "precision": 1.0,
+    "recall": 0.8864,
+    "f1": 0.9398
+   }
+  },
+  {
+   "category": "Liquidated Damages",
+   "threshold": 0.026,
+   "annotations": 23,
+   "predictions": 30,
+   "tp": 12,
+   "fp": 18,
+   "fn": 11,
+   "precision": 0.4,
+   "recall": 0.5217,
+   "f1": 0.4528,
+   "aupr": 0.3903,
+   "exact": {
+    "precision": 0.2333,
+    "recall": 0.3043,
+    "f1": 0.2642
+   },
+   "presence": {
+    "tp": 7,
+    "fp": 3,
+    "fn": 7,
+    "tn": 85,
+    "precision": 0.7,
+    "recall": 0.5,
+    "f1": 0.5833
+   }
+  },
+  {
+   "category": "Warranty Duration",
+   "threshold": 0.074,
+   "annotations": 19,
+   "predictions": 15,
+   "tp": 9,
+   "fp": 6,
+   "fn": 10,
+   "precision": 0.6,
+   "recall": 0.4737,
+   "f1": 0.5294,
+   "aupr": 0.4876,
+   "exact": {
+    "precision": 0.3333,
+    "recall": 0.2632,
+    "f1": 0.2941
+   },
+   "presence": {
+    "tp": 6,
+    "fp": 3,
+    "fn": 4,
+    "tn": 89,
+    "precision": 0.6667,
+    "recall": 0.6,
+    "f1": 0.6316
+   }
+  },
+  {
+   "category": "Insurance",
+   "threshold": 0.072,
+   "annotations": 117,
+   "predictions": 145,
+   "tp": 94,
+   "fp": 50,
+   "fn": 23,
+   "precision": 0.6528,
+   "recall": 0.8034,
+   "f1": 0.7203,
+   "aupr": 0.717,
+   "exact": {
+    "precision": 0.3793,
+    "recall": 0.4701,
+    "f1": 0.4198
+   },
+   "presence": {
+    "tp": 29,
+    "fp": 1,
+    "fn": 3,
+    "tn": 69,
+    "precision": 0.9667,
+    "recall": 0.9062,
+    "f1": 0.9355
+   }
+  },
+  {
+   "category": "Covenant Not To Sue",
+   "threshold": 0.049,
+   "annotations": 44,
+   "predictions": 40,
+   "tp": 29,
+   "fp": 11,
+   "fn": 15,
+   "precision": 0.725,
+   "recall": 0.6591,
+   "f1": 0.6905,
+   "aupr": 0.7611,
+   "exact": {
+    "precision": 0.425,
+    "recall": 0.3864,
+    "f1": 0.4048
+   },
+   "presence": {
+    "tp": 21,
+    "fp": 0,
+    "fn": 3,
+    "tn": 78,
+    "precision": 1.0,
+    "recall": 0.875,
+    "f1": 0.9333
+   }
+  },
+  {
+   "category": "Third Party Beneficiary",
+   "threshold": 0.311,
+   "annotations": 11,
+   "predictions": 2,
+   "tp": 2,
+   "fp": 0,
+   "fn": 9,
+   "precision": 1.0,
+   "recall": 0.1818,
+   "f1": 0.3077,
+   "aupr": 0.3198,
+   "exact": {
+    "precision": 0.5,
+    "recall": 0.0909,
+    "f1": 0.1538
+   },
+   "presence": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 5,
+    "tn": 96,
+    "precision": 1.0,
+    "recall": 0.1667,
+    "f1": 0.2857
+   }
+  }
+ ],
+ "errors": [
+  {
+   "category": "Document Name",
+   "missed": [
+    {
+     "contract": "LohaCompanyltd_20191209_F-1_EX-10.16_11917878_EX-10.16_Supply Agreement",
+     "text": "SUPPLY CONTRACT",
+     "best_score": 0.229
+    },
+    {
+     "contract": "ThriventVariableInsuranceAccountB_20190701_N-6_EX-99.D(IV)_11720968_EX-99.D(IV)_Endorsement Agreement",
+     "text": "ENDORSEMENT",
+     "best_score": 0.218
+    },
+    {
+     "contract": "GRANTIERRAENERGYINC_05_07_2012-EX-10.6-TRANSPORTATION CONTRACT",
+     "text": "TRANSPORTATION CONTRACT  GENERAL CONDITIONS",
+     "best_score": 0.164
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "TUNIUCORP_03_06_2014-EX-10-COOPERATION AGREEMENT",
+     "text": "This Cooperation Agreement",
+     "score": 0.398,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "GRANTIERRAENERGYINC_05_07_2012-EX-10.6-TRANSPORTATION CONTRACT",
+     "text": "TRANSPORTATION CONTRACT",
+     "score": 0.471,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "USASYNTHETICFUELCORP_10_21_2010-EX-10.10-STRATEGIC ALLIANCE AGREEMENT",
+     "text": "Execution Copy    STRATEGIC ALLIANCE AGREEMENT    This STRATEGIC ALLIANCE AGREEMENT",
+     "score": 0.818,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Parties",
+   "missed": [
+    {
+     "contract": "LohaCompanyltd_20191209_F-1_EX-10.16_11917878_EX-10.16_Supply Agreement",
+     "text": "The buyer/End-User: Shenzhen LOHAS Supply Chain Management Co., Ltd.",
+     "best_score": 0.349
+    },
+    {
+     "contract": "LohaCompanyltd_20191209_F-1_EX-10.16_11917878_EX-10.16_Supply Agreement",
+     "text": "The seller:",
+     "best_score": 0.0
+    },
+    {
+     "contract": "CENTRACKINTERNATIONALINC_10_29_1999-EX-10.3-WEB SITE HOSTING AGREEMENT",
+     "text": "i-on",
+     "best_score": 0.0
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "PBM AKX Holdings, LLC",
+     "score": 0.577,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "Astellas Pharma Inc.",
+     "score": 0.507,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "AkaRx, Inc.",
+     "score": 0.442,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Agreement Date",
+   "missed": [
+    {
+     "contract": "ThriventVariableInsuranceAccountB_20190701_N-6_EX-99.D(IV)_11720968_EX-99.D(IV)_Endorsement Agreement",
+     "text": "July 1, 2019",
+     "best_score": 0.151
+    },
+    {
+     "contract": "CHERRYHILLMORTGAGEINVESTMENTCORP_09_26_2013-EX-10.1-Strategic Alliance Agreement",
+     "text": ", 2013",
+     "best_score": 0.0
+    },
+    {
+     "contract": "Columbia Laboratories, (Bermuda) Ltd. - AMEND NO. 2 TO MANUFACTURING AND SUPPLY AGREEMENT",
+     "text": "2018",
+     "best_score": 0.0
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "August 10, 2007",
+     "score": 0.705,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "April 3, 2007",
+     "score": 0.367,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "KENTUCKYUTILITIESCO_03_25_2003-EX-10.65-TRANSPORTATION AGREEMENT",
+     "text": "November 1, 2002",
+     "score": 0.453,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Effective Date",
+   "missed": [
+    {
+     "contract": "CENTRACKINTERNATIONALINC_10_29_1999-EX-10.3-WEB SITE HOSTING AGREEMENT",
+     "text": "The term of this Agreement for the Hosted Site shall commence upon April 1, 1999 and shall continue for a period of six (6) months, unless earlier terminated in accordance with provisions hereof.",
+     "best_score": 0.073
+    },
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "\"Effective Date\" shall have the meaning set forth in the preamble to this Agreement.",
+     "best_score": 0.064
+    },
+    {
+     "contract": "ThriventVariableInsuranceAccountB_20190701_N-6_EX-99.D(IV)_11720968_EX-99.D(IV)_Endorsement Agreement",
+     "text": "July 1, 2019",
+     "best_score": 0.287
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "CENTRACKINTERNATIONALINC_10_29_1999-EX-10.3-WEB SITE HOSTING AGREEMENT",
+     "text": "6th day of April, 1999",
+     "score": 0.355,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "October 15, 2009",
+     "score": 0.763,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "CYBERIANOUTPOSTINC_07_09_1998-EX-10.13-PROMOTION AGREEMENT",
+     "text": "January 26, 1998",
+     "score": 0.422,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Expiration Date",
+   "missed": [
+    {
+     "contract": "LohaCompanyltd_20191209_F-1_EX-10.16_11917878_EX-10.16_Supply Agreement",
+     "text": "The Contract is valid for 5 years, beginning from and ended on .",
+     "best_score": 0.12
+    },
+    {
+     "contract": "GRANTIERRAENERGYINC_05_07_2012-EX-10.6-TRANSPORTATION CONTRACT",
+     "text": "TERM OF EXECUTION From January 30, 2012 until July 29, 2012",
+     "best_score": 0.01
+    },
+    {
+     "contract": "HEMISPHERX - Sales, Marketing, Distribution, and Supply Agreement",
+     "text": "This Agreement between HEMISPHERX and SCIEN shall be in effect beginning the last date of execution set forth on the signature page to the Agreement (the \"Effective Date\") to which this Quality Agreement is Exhibit 2 and remain in effect until HEMISPHERX and S",
+     "best_score": 0.091
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "1.10 \"Calendar Year\" shall mean each successive period of twelve (12) months commencing on January 1 and ending on December 31, except that the first Calendar Year of the Term shall commence on the Effective Date and end on December 31 of the year in which the",
+     "score": 0.178,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "1.60 \"Tail Period\" shall mean the period commencing on the day after the last day of the Term and ending on the earlier of (i) [***] and (ii) [***], unless terminated early pursuant to Section 2.3.1(a) of the Agreement.",
+     "score": 0.29,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "Thereafter  the term of this Agreement shall automatically renew for consecutive periods of two (2) years each.",
+     "score": 0.161,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Renewal Term",
+   "missed": [
+    {
+     "contract": "CENTRACKINTERNATIONALINC_10_29_1999-EX-10.3-WEB SITE HOSTING AGREEMENT",
+     "text": "Agreement, which notice must be given not less than fifteen (15) days before the end of the respective initial or renewal term.",
+     "best_score": 0.026
+    },
+    {
+     "contract": "HEMISPHERX - Sales, Marketing, Distribution, and Supply Agreement",
+     "text": "The Term will be 3 years from Effective Date with an automatic 2 year term extensions unless otherwise advised by one of the Parties.",
+     "best_score": 0.027
+    },
+    {
+     "contract": "MphaseTechnologiesInc_20030911_10-K_EX-10.15_1560667_EX-10.15_Co-Branding Agreement",
+     "text": "mPhase shall have the right to          annually renew this agreement for a period of one year upon each annual          expiration with the written consent of Lucent, which written consent          shall not be unreasonably withheld.",
+     "best_score": 0.217
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "Notwithstanding the foregoing, this  Agreement can be terminated by EKR at the end of the Initial Term by delivery of written notice to PPI at least one hundred eighty (180)  days prior to the end of the Initial Term or any renewal term.",
+     "score": 0.583,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "AIRSPANNETWORKSINC_04_11_2000-EX-10.5-Distributor Agreement",
+     "text": "After the Initial Term, the term of the Agreement may be extended by a further period of five (5) years by mutual written agreement by the parties in the form of an amendment to this Agreement.",
+     "score": 0.324,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "AIRSPANNETWORKSINC_04_11_2000-EX-10.5-Distributor Agreement",
+     "text": "If Distributor wishes to extend the term of the Agreement beyond the Initial Term, it  must notify Airspan in writing at least six (6) months prior to then end of the Initial Term.",
+     "score": 0.322,
+     "category_annotated_elsewhere": false
+    }
+   ]
+  },
+  {
+   "category": "Notice Period To Terminate Renewal",
+   "missed": [
+    {
+     "contract": "CENTRACKINTERNATIONALINC_10_29_1999-EX-10.3-WEB SITE HOSTING AGREEMENT",
+     "text": "Agreement, which notice must be given not less than fifteen (15) days before the end of the respective initial or renewal term.",
+     "best_score": 0.238
+    },
+    {
+     "contract": "STWRESOURCESHOLDINGCORP_08_06_2014-EX-10.1-COOPERATION AGREEMENT",
+     "text": "Subject to the other provisions contained herein, this AGREEMENT shall be for a term of thirty (30) years from the Effective Date, which shall automatically renew from year-to-year thereafter unless terminated by a Party upon sixty (60) days' written notice af",
+     "best_score": 0.311
+    },
+    {
+     "contract": "HEMISPHERX - Sales, Marketing, Distribution, and Supply Agreement",
+     "text": "The Term will be 3 years from Effective Date with an automatic 2 year term extensions unless otherwise advised by one of the Parties.",
+     "best_score": 0.004
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "USASYNTHETICFUELCORP_10_21_2010-EX-10.10-STRATEGIC ALLIANCE AGREEMENT",
+     "text": "This Agreement shall be for an initial term of five (5) years, and unless earlier terminated in accordance with this Agreement, shall automatically renew for an additional term of five (5) years thereafter.",
+     "score": 0.389,
+     "category_annotated_elsewhere": false
+    }
+   ]
+  },
+  {
+   "category": "Governing Law",
+   "missed": [
+    {
+     "contract": "LohaCompanyltd_20191209_F-1_EX-10.16_11917878_EX-10.16_Supply Agreement",
+     "text": "It will be governed by the law of the People's Republic of China ,otherwise it is governed by United Nations Convention on Contract for the International Sale of Goods.",
+     "best_score": 0.075
+    },
+    {
+     "contract": "AIRSPANNETWORKSINC_04_11_2000-EX-10.5-Distributor Agreement",
+     "text": "South Dakota",
+     "best_score": 0.013
+    },
+    {
+     "contract": "GRANTIERRAENERGYINC_05_07_2012-EX-10.6-TRANSPORTATION CONTRACT",
+     "text": "This Manual is governed in all its parts by the applicable regulations of the Republic of Colombia.",
+     "best_score": 0.006
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "This Bill of Sale shall be governed by, and construed in accordance with, the laws of the State of New York, without regard to  the conflicts of law principles thereof.",
+     "score": 0.999,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "This Note shall be governed by and construed in accordance with the laws of the State of New York, excluding any  conflict-of-laws rule or principle that may refer the governance, construction or interpretation of this Note to the laws of another State.",
+     "score": 0.994,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "HEMISPHERX - Sales, Marketing, Distribution, and Supply Agreement",
+     "text": "If to HEMISPHERX:   Thomas K. Equels, President and CEO One Penn Center 1617 JFK Boulevard Suite 500 Philadelphia, PA 19103 United States   If to SCIEN: Abdelrhman Mofeed Zhreldin Business Development Manager Scientific Products Pharmaceutical Co. Ltd Tahlia S",
+     "score": 0.202,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Most Favored Nation",
+   "missed": [
+    {
+     "contract": "USASYNTHETICFUELCORP_10_21_2010-EX-10.10-STRATEGIC ALLIANCE AGREEMENT",
+     "text": "If at any time on or prior to the earlier of (i) December 31, 2007, or (ii) the date on which Global Energy completes an initial public offering (\"IPO\") of its common stock, Global Energy sells additional common shares or other financial instruments convertibl",
+     "best_score": 0.01
+    },
+    {
+     "contract": "IntegrityMediaInc_20010329_10-K405_EX-10.17_2373875_EX-10.17_Co-Branding Agreement",
+     "text": "If for any reason, Integrity and TL are subject to lower \"free                   goods\" limits by any third party license, the foregoing shall                   be adjusted to comply with any such license(s).",
+     "best_score": 0.0
+    }
+   ],
+   "false_alarms": []
+  },
+  {
+   "category": "Non-Compete",
+   "missed": [
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "EKR shall not, during [**], market, distribute or sell a Competing Product in the Territory unless during such time an A/B  rated generic product of the Product(s) is launched in such country of the Territory or in the event this Agreement is terminated or EKR",
+     "best_score": 0.044
+    },
+    {
+     "contract": "HERTZGLOBALHOLDINGS,INC_07_07_2016-EX-10.4-INTELLECTUAL PROPERTY AGREEMENT",
+     "text": "During the Interim Period, neither HERC nor any of its affiliates or subsidiaries shall, directly or indirectly, engage in the business of renting or leasing cars, crossovers or light trucks (including sport utility vehicles and light commercial vehicles) in [",
+     "best_score": 0.071
+    },
+    {
+     "contract": "TUNIUCORP_03_06_2014-EX-10-COOPERATION AGREEMENT",
+     "text": "Party A irrevocably undertakes that, without Party B's consent, Party A shall not conduct any other business or make any commercial arrangement, including without limitation being engaged in or otherwise participating in any commercial activities and businesse",
+     "best_score": 0.068
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "(a) [***], neither Dova nor is Affiliates shall, directly or indirectly, [***].",
+     "score": 0.141,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "\"Competing Product\"",
+     "score": 0.36,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "For the avoidance of doubt, the definition of  \"Competing Product\" does not include Depobupivacaine or any improvement thereto;",
+     "score": 0.163,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Exclusivity",
+   "missed": [
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "During the Term, subject to the terms and conditions of this Agreement, Dova hereby grants to Valeant the right, on a co-exclusive basis (solely with Dova and its Affiliates), to Detail and promote the Product in the Specialty in the Territory in the Field, an",
+     "best_score": 0.138
+    },
+    {
+     "contract": "TUNIUCORP_03_06_2014-EX-10-COOPERATION AGREEMENT",
+     "text": "Party A irrevocably undertakes that Party A will take Party B as its exclusive and sole partner to provide the business consultancy and technical services as well as technical consultancy to Party A and its subsidiaries",
+     "best_score": 0.022
+    },
+    {
+     "contract": "TUNIUCORP_03_06_2014-EX-10-COOPERATION AGREEMENT",
+     "text": "Party A shall not establish any same or similar cooperative relationship with any third party in respect of such businesses nor shall it make any same or similar arrangement, unless with the prior written consent of Party B.",
+     "best_score": 0.029
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "Except with respect to the exclusive rights granted to Valeant to conduct the Valeant Activities for the Product in the Specialty in the Territory in the Field pursuant to Section 2.1 and, and if agreed upon, outside the Specialty in the Territory in the Field",
+     "score": 0.658,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "[***], Valeant hereby grants to Dova a fully paid-up, royalty free, non-transferable, non- exclusive license (with a limited right to sub-license to its Affiliates) to any Valeant Property that appears on, embodied on or contained in the Product materials or P",
+     "score": 0.465,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "10.1.9 it has the exclusive right to promote the Product in the Territory to the Target Professionals in the Specialty and the rights granted by it to Valeant hereunder do not conflict with any rights granted by Dova to any Third Party;",
+     "score": 0.594,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "No-Solicit Of Customers",
+   "missed": [
+    {
+     "contract": "RitterPharmaceuticalsInc_20200313_S-4A_EX-10.54_12055220_EX-10.54_Development Agreement",
+     "text": "However, Qualigen shall not engage any distributors (whether exclusive or non-exclusive) other than Sekisui for the Qualigen Retained Customers",
+     "best_score": 0.0
+    },
+    {
+     "contract": "RitterPharmaceuticalsInc_20200313_S-4A_EX-10.54_12055220_EX-10.54_Development Agreement",
+     "text": "Sekisui shall not, and shall cause its subdistributors not to, market, rent or sell any Products to the Qualigen Retained Customers. 3. Supply;",
+     "best_score": 0.003
+    },
+    {
+     "contract": "BOLIVARMININGCORP_05_23_2003-EX-2.1-VISP WEB SITE BUILDING AND HOSTING AGREEMENT",
+     "text": "KCI pledges that it will not circumvent the relationships among venders, providers and clients developed by Provider either directly or indirectly, during the contract period and for a period of up to 2 (two) years following termination of this contract",
+     "best_score": 0.01
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "WASTE2ENERGYHOLDINGS,INC_06_03_2010-EX-10.2-STRATEGIC ALLIANCE AGREEMENT",
+     "text": "8. NON-SOLICITATION     Each Party agrees that during the Term of this Agreement and for a period of six (6) months thereafter it shall not, without the prior written  consent of the other Party, either on its own account or through its employees or agents or ",
+     "score": 0.075,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "RitterPharmaceuticalsInc_20200313_S-4A_EX-10.54_12055220_EX-10.54_Development Agreement",
+     "text": "Accordingly, Qualigen hereby agrees that during the Exclusivity Period, Qualigen shall not, directly or indirectly, through its affiliates, agents, stockholders, officers, directors or otherwise solicit, initiate, participate in discussions or negotiations or ",
+     "score": 0.021,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "Quaker Chemical Corporation - NON COMPETITION AND NON SOLICITATION AGREEMENT",
+     "text": "(c) Gulf Oil and Gulf India each agree during the Non-Compete Period not to acquire, directly or indirectly, control of any businesses involved in, or otherwise competing with, the business of the Combined Business from any entity on Schedule 1 hereto.",
+     "score": 0.012,
+     "category_annotated_elsewhere": false
+    }
+   ]
+  },
+  {
+   "category": "Competitive Restriction Exception",
+   "missed": [
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "Notwithstanding the foregoing, this Section 2.3.1(a) shall not apply to any products marketed, promoted, detailed, offered for sale, or sold by any business (or any portion thereof), other Person, or group of Persons, [***].",
+     "best_score": 0.022
+    },
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "Notwithstanding anything to the contrary, in no event shall the restrictions set forth in this Section 2.3.2 apply to [***].",
+     "best_score": 0.005
+    },
+    {
+     "contract": "CYBERIANOUTPOSTINC_07_09_1998-EX-10.13-PROMOTION AGREEMENT",
+     "text": "During the Term, CNET will not enter into more than      two other agreements under which CNET receives consideration from a      Competing Computer Products Retailer for displaying permanent links to or      other fixed promotions for such Competing Computer ",
+     "best_score": 0.036
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "HarpoonTherapeuticsInc_20200312_10-K_EX-10.18_12051356_EX-10.18_Development Agreement",
+     "text": "Notwithstanding the foregoing:",
+     "score": 0.091,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "Quaker Chemical Corporation - NON COMPETITION AND NON SOLICITATION AGREEMENT",
+     "text": "(b) Each Seller agrees that for a period commencing on the Effective Date and ending two years after the Closing Date (the \"Non- Compete Period\"), it shall not, other than solely through its direct or indirect ownership of Buyer's capital stock or any other in",
+     "score": 0.081,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "SigaTechnologiesInc_20190603_8-K_EX-10.1_11695818_EX-10.1_Promotion Agreement",
+     "text": "Except as otherwise set forth in Section 2.3 with respect to Competing Products, nothing in this Agreement shall limit or restrict the right of MMT or its Affiliates to develop, make regulatory filings, obtain regulatory approvals with respect to, or to Commer",
+     "score": 0.049,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "No-Solicit Of Employees",
+   "missed": [
+    {
+     "contract": "Quaker Chemical Corporation - NON COMPETITION AND NON SOLICITATION AGREEMENT",
+     "text": "Notwithstanding the above, Sellers shall not be restricted from (1) soliciting for employment or hiring former employees of Buyer or the Company (including their respective subsidiaries) whose employment was terminated by Buyer or the Company (including their ",
+     "best_score": 0.019
+    },
+    {
+     "contract": "Quaker Chemical Corporation - NON COMPETITION AND NON SOLICITATION AGREEMENT",
+     "text": "employees of the Combined Business; provided, however, that this clause (2) shall not permit any Seller to hire any such employees during the Non-Solicit Period.",
+     "best_score": 0.008
+    },
+    {
+     "contract": "PHLVARIABLEINSURANCECOCT_08_17_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT",
+     "text": "During the term hereof and for a period of two years following termination, ICC, any of  their Affiliates, or any of their respective officers, directors, employees, agents, or representatives will:\n\n\n\n8.07.1.1 knowingly and intentionally interfere in any way ",
+     "best_score": 0.014
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "TRICITYBANKSHARESCORP_05_15_1998-EX-10-OUTSOURCING AGREEMENT",
+     "text": "Neither party shall solicit the employees of the other party during the Term of this Agreement, for any reason.",
+     "score": 0.069,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "GOOSEHEADINSURANCE,INC_04_02_2018-EX-10.6-Franchise Agreement",
+     "text": "You further covenant and agree that, for a continuous period of two (2) years after (1) the expiration of this Agreement, (2) the non-renewal of this Agreement, (3) the termination of this Agreement, and/or (4) a transfer as contemplated in Section 16 above: 1",
+     "score": 0.188,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "GOOSEHEADINSURANCE,INC_04_02_2018-EX-10.6-Franchise Agreement",
+     "text": "(iii) Either directly or indirectly for him/herself or on behalf of, or in conjunction with any person, persons, partnership, corporation, or entity, own, maintain, operate, engage in, be employed by or accept any compensation or remuneration from, or have any",
+     "score": 0.216,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Non-Disparagement",
+   "missed": [
+    {
+     "contract": "BerkshireHillsBancorpInc_20120809_10-Q_EX-10.16_7708169_EX-10.16_Endorsement Agreement",
+     "text": "Berkshire may terminate this Agreement immediately by giving Auriemma notice if",
+     "best_score": 0.0
+    },
+    {
+     "contract": "BerkshireHillsBancorpInc_20120809_10-Q_EX-10.16_7708169_EX-10.16_Endorsement Agreement",
+     "text": "(iii) Auriemma publicly disparages Berkshire and/ or its products.",
+     "best_score": 0.0
+    },
+    {
+     "contract": "GpaqAcquisitionHoldingsInc_20200123_S-4A_EX-10.8_11951679_EX-10.8_Service Agreement",
+     "text": "Each of the HOF Entities or Constellation may terminate this Agreement at any time without liability if association with another Party could, in such Party's reasonable opinion, materially damage its reputation or image or in the event a Party breaches Section",
+     "best_score": 0.006
+    }
+   ],
+   "false_alarms": []
+  },
+  {
+   "category": "Termination For Convenience",
+   "missed": [
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "Either Party shall have the right to terminate this Agreement before the end of the Term for its convenience upon [***] written notice to the other Party (and any such termination shall become effective at the end of such [***]); [***].",
+     "best_score": 0.22
+    },
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "At any time between the Agreement Date and July 1, 2015, EKR shall have the right, exercisable upon sixty (60) days prior written  notice to PPI, to terminate the Lease Term and sell the Transferred Equipment back to PPI, subject to payment by PPI to EKR withi",
+     "best_score": 0.303
+    },
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "At any time after July 1, 2015, PPI shall have the right, exercisable upon sixty (60) days prior written notice to EKR, to terminate the Lease Term and repurchase the Transferred Equipment from EKR, subject to payment by PPI to EKR within five (5) days of such",
+     "best_score": 0.315
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "WEBHELPCOMINC_03_22_2000-EX-10.8-HOSTING AGREEMENT",
+     "text": "In addition, either party may terminate this Agreement by giving to the other party written notice",
+     "score": 0.524,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "AIRSPANNETWORKSINC_04_11_2000-EX-10.5-Distributor Agreement",
+     "text": "13.2  Either party may terminate this Agreement at any time during the term of this Agreement if  either party fails materially to comply with any covenant, term, or provision of this Agreement, by written notice given to the other party not less than thirty (",
+     "score": 0.724,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "RitterPharmaceuticalsInc_20200313_S-4A_EX-10.54_12055220_EX-10.54_Development Agreement",
+     "text": "Sekisui may terminate this Agreement upon prior written notice (i) in the event of any failure of Qualigen to meet a milestone set forth in the Development Plan (as it may be amended by the Parties from time to time), or (ii) at any other time upon ninety (90)",
+     "score": 0.589,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Rofr/Rofo/Rofn",
+   "missed": [
+    {
+     "contract": "N2KINC_10_16_1997-EX-10.16-SPONSORSHIP AGREEMENT",
+     "text": "Notwithstanding the foregoing, Excite may make available                  opportunities on the Excite Site to purchase Music Products                  from parties other than Sponsor if such Music Products are not                  available from Sponsor so lon",
+     "best_score": 0.007
+    },
+    {
+     "contract": "N2KINC_10_16_1997-EX-10.16-SPONSORSHIP AGREEMENT",
+     "text": "Excite will not propose, solicit or negotiate offers from                   entities other than Sponsor for any retail music store                   sponsorships of the Excite Site, if at all, until [****] prior                   to the expiration of the term ",
+     "best_score": 0.0
+    },
+    {
+     "contract": "N2KINC_10_16_1997-EX-10.16-SPONSORSHIP AGREEMENT",
+     "text": "Commencing not later than [****] prior to the expiration                   of the term of the Agreement, Excite will negotiate with                   Sponsor in good faith with respect to the terms and conditions                   under which this Agreement wo",
+     "best_score": 0.034
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "The indemnifying Party shall have the option to assume the defense  thereof by election in writing within thirty (30) days of receipt of such notice.",
+     "score": 0.12,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "(a) During the Term, in the event EKR has the right to terminate this Agreement under Section 16.1(a) - (i) hereof (the \"Step-in  Right Trigger Event\"), and EKR does not exercise its right to terminate this Agreement under such Section, EKR shall  have the opt",
+     "score": 0.33,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "The Step-in Right Notice shall specify the date which EKR intends to exercise the rights  associated with the Step-in Right.",
+     "score": 0.162,
+     "category_annotated_elsewhere": false
+    }
+   ]
+  },
+  {
+   "category": "Change Of Control",
+   "missed": [
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "Offsets and/or repayment of the Advanced Royalty Payment shall commence on [**] and shall continue, unless sooner  paid, through [**] (the \"Royalty Offset Period\") and such offsets will be taken by EKR (and such repayment will be made  by PPI) as follows:",
+     "best_score": 0.0
+    },
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "(iii) upon any Change of Control (as defined in Section 20.4) of PPI, by repayment to EKR in full of the balance of the  Advanced Royalty Payment not previously used for offsets, which payment shall be made to EKR by PPI within ten  (10) days after the closing",
+     "best_score": 0.046
+    },
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "Either Party shall be entitled forthwith to terminate this Agreement by notice to the other if:",
+     "best_score": 0.013
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "Except as provided in this Section 13.2, this Agreement may not be assigned or otherwise transferred, nor may any rights or obligations hereunder be assigned or transferred, by either Party, without the written consent of the other Party (such consent not to b",
+     "score": 0.099,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "In the event either Party desires to make such an assignment or other transfer of this Agreement or any rights or obligations hereunder, such Party shall deliver a written notice to the other Party requesting the other Party's written consent in accordance wit",
+     "score": 0.181,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "Subject to Section 20.2, neither Party shall, nor shall it purport to, assign, license, transfer or change any of its rights or  obligations under this Agreement without the prior written consent of the other, such consent not to be unreasonably withheld  cond",
+     "score": 0.287,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Anti-Assignment",
+   "missed": [
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "Except to Affiliates of Valeant, Valeant shall not subcontract the Valeant Activities with any Third Party (including any contract sales force).",
+     "best_score": 0.014
+    },
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "In the event either Party desires to make such an assignment or other transfer of this Agreement or any rights or obligations hereunder, such Party shall deliver a written notice to the other Party requesting the other Party's written consent in accordance wit",
+     "best_score": 0.076
+    },
+    {
+     "contract": "ThriventVariableInsuranceAccountB_20190701_N-6_EX-99.D(IV)_11720968_EX-99.D(IV)_Endorsement Agreement",
+     "text": "Society membership rights and privileges cannot be transferred or assigned.",
+     "best_score": 0.019
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "Notwithstanding the foregoing, (a) either Party may, without the other Party's consent, assign this Agreement and its rights and obligations hereunder in whole or in part to an Affiliate; and (b) Dova may assign this Agreement to a successor in interest in con",
+     "score": 0.727,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "TUNIUCORP_03_06_2014-EX-10-COOPERATION AGREEMENT",
+     "text": "6.1.1 Party B shall have the right to terminate this Agreement in advance without the prior written consent from Party A, bysending a written notice to Party A but Party A may not terminate or rescind this Agreement;",
+     "score": 0.352,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "FreezeTagInc_20180411_8-K_EX-10.1_11139603_EX-10.1_Sponsorship Agreement",
+     "text": "However, Company may only assign its responsibilities under this Agreement with Association's prior written approval as provided in Section 18. 23. Entire Agreement.",
+     "score": 0.245,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Revenue/Profit Sharing",
+   "missed": [
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "Commencing with the Calendar Quarter commencing on October 1, 2018, as consideration for the Valeant Activities performed by Valeant, Dova shall pay Valeant a promotion fee based on annual Net Sales during the Term, calculated as follows:\n\n(a) For any portion ",
+     "best_score": 0.901
+    },
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "If the aggregate actual number of Details for the Product made by the Sales Representatives for a Calendar Quarter is less than the Quarterly Minimum Details for such Calendar Quarter, then in calculating the promotion fee due under Section 6.1.1, the Applicab",
+     "best_score": 0.039
+    },
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "If the Quarterly Average Sales Force Size is less than [***] Sales Representatives for an applicable Calendar Quarter, then in calculating the promotion fee due under Section 6.1.1, the Applicable Percentage for such Calendar Quarter shall be reduced to a new ",
+     "best_score": 0.093
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "(a) For any portion of Net Sales up to and equal [***] in a Calendar Year, an amount equal to [***] of such portion of Net Sales;",
+     "score": 0.901,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "(b) For any portion of Net Sales in excess of [***] and up to and equal [***] in a Calendar Year, an amount equal to [***] of such portion of Net Sales; and",
+     "score": 0.799,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "HarpoonTherapeuticsInc_20200312_10-K_EX-10.18_12051356_EX-10.18_Development Agreement",
+     "text": "Net Sales in the Territory of each Licensed Product in a [***] Royalty Rate",
+     "score": 0.707,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Price Restrictions",
+   "missed": [],
+   "false_alarms": [
+    {
+     "contract": "WestPharmaceuticalServicesInc_20200116_8-K_EX-10.1_11947529_EX-10.1_Supply Agreement",
+     "text": "In no event shall the Product price's increase or decrease exceed $[*****] for every $[*****] change in the Average Brent crude oil price brackets.",
+     "score": 0.014,
+     "category_annotated_elsewhere": false
+    }
+   ]
+  },
+  {
+   "category": "Minimum Commitment",
+   "missed": [
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "Without limiting the generality of the foregoing, [***]) and continuing throughout the remainder of the Term, Valeant shall maintain at least one hundred (100) Sales Representatives with responsibility to Detail the Product in the Specialty in the Territory.",
+     "best_score": 0.009
+    },
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "If the aggregate actual number of Details for the Product made by the Sales Representatives for a Calendar Quarter is less than the Quarterly Minimum Details for such Calendar Quarter, then in calculating the promotion fee due under Section 6.1.1, the Applicab",
+     "best_score": 0.058
+    },
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "If the Quarterly Average Sales Force Size is less than [***] Sales Representatives for an applicable Calendar Quarter, then in calculating the promotion fee due under Section 6.1.1, the Applicable Percentage for such Calendar Quarter shall be reduced to a new ",
+     "best_score": 0.024
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "N2KINC_10_16_1997-EX-10.16-SPONSORSHIP AGREEMENT",
+     "text": "If Excite fails to \"make good\" the shortfall within                   [****] following the first year end, Sponsor may terminate the                   Agreement in accordance with Section 11 (b).",
+     "score": 0.748,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "GRANTIERRAENERGYINC_05_07_2012-EX-10.6-TRANSPORTATION CONTRACT",
+     "text": "Minimum risk.",
+     "score": 0.956,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "AMBASSADOREYEWEARGROUPINC_11_17_1997-EX-10.28-ENDORSEMENT AGREEMENT",
+     "text": "(b) Minimum Royalties.",
+     "score": 0.918,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Volume Restriction",
+   "missed": [
+    {
+     "contract": "FreezeTagInc_20180411_8-K_EX-10.1_11139603_EX-10.1_Sponsorship Agreement",
+     "text": "The Association will also share/retweet up to three (3) social media posts on Facebook, Twitter and Instagram-one before National Get Fit Don't Sit Day, one on May 2 and one after the campaign.",
+     "best_score": 0.005
+    },
+    {
+     "contract": "GRANTIERRAENERGYINC_05_07_2012-EX-10.6-TRANSPORTATION CONTRACT",
+     "text": "Contracted Capacity: means the Capacity of the Pipeline committed through Transportation Contracts.",
+     "best_score": 0.0
+    },
+    {
+     "contract": "WOMENSGOLFUNLIMITEDINC_03_29_2000-EX-10.13-ENDORSEMENT AGREEMENT",
+     "text": "The Professional agrees to serve as a professional golf instructor during up to ten (10) golf clinics hosted by the Company per calendar year at locations within the United States to be determined by the Company.",
+     "best_score": 0.007
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "CENTRACKINTERNATIONALINC_10_29_1999-EX-10.3-WEB SITE HOSTING AGREEMENT",
+     "text": "5. up to 150 MB of mirrored computer storage on the Hosting Computer;",
+     "score": 0.073,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "CENTRACKINTERNATIONALINC_10_29_1999-EX-10.3-WEB SITE HOSTING AGREEMENT",
+     "text": "13. up to 1 hour per month of Web site administration services at no              additional charge, limited to:",
+     "score": 0.454,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "(b) For any portion of Net Sales in excess of [***] and up to and equal [***] in a Calendar Year, an amount equal to [***] of such portion of Net Sales; and",
+     "score": 0.032,
+     "category_annotated_elsewhere": false
+    }
+   ]
+  },
+  {
+   "category": "Ip Ownership Assignment",
+   "missed": [
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "On the Effective Date, PPI has transferred the Domain Names to EKR for use in connection with the exercise of  the Distribution Rights.",
+     "best_score": 0.0
+    },
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "Upon any termination or expiration of this Agreement, EKR shall promptly transfer the Domain Names back to PPI.",
+     "best_score": 0.003
+    },
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "Upon termination of this Agreement for any reason except by EKR pursuant to Section 16.1(a), EKR shall promptly transfer the Transferred NDA and related regulatory documentation to PPI in accordance with Section 17.1(e).",
+     "best_score": 0.005
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "Subject to the terms of Section 8.1.1, Dova shall have and retain sole and exclusive right, title and interest in and to all inventions, developments, discoveries, writings, trade secrets, Know-How, methods, practices, procedures, designs, improvements and oth",
+     "score": 0.283,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "CYBERIANOUTPOSTINC_07_09_1998-EX-10.13-PROMOTION AGREEMENT",
+     "text": "CNET acknowledges and agrees that, as between the           Company and CNET, the Company is the sole owner of all rights in and           to the Company Marks.",
+     "score": 0.197,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "HarpoonTherapeuticsInc_20200312_10-K_EX-10.18_12051356_EX-10.18_Development Agreement",
+     "text": "Subject to Section 3.8.2(c) and Section 7.1.2, as between the Parties, each Party, or their respective Affiliates, shall own and retain all right, title, and interest in and to any and all: (a) Information and inventions that are conceived, discovered, develop",
+     "score": 0.26,
+     "category_annotated_elsewhere": false
+    }
+   ]
+  },
+  {
+   "category": "Joint Ip Ownership",
+   "missed": [
+    {
+     "contract": "HarpoonTherapeuticsInc_20200312_10-K_EX-10.18_12051356_EX-10.18_Development Agreement",
+     "text": "For clarity, if AbbVie does not exercise its License Option, Harpoon retains all rights under Harpoon's interests in the Joint Patents and the Joint Know-How, if any, to Exploit the Licensed Compounds and Licensed Products in its sole discretion without duty t",
+     "best_score": 0.06
+    },
+    {
+     "contract": "HarpoonTherapeuticsInc_20200312_10-K_EX-10.18_12051356_EX-10.18_Development Agreement",
+     "text": "Each Party shall promptly disclose to the other Party in writing, and shall cause its Affiliates, licensees and sublicensees to so disclose, the development, making, conception or reduction to practice of any Joint Know-How or Joint Patents.",
+     "best_score": 0.082
+    },
+    {
+     "contract": "HarpoonTherapeuticsInc_20200312_10-K_EX-10.18_12051356_EX-10.18_Development Agreement",
+     "text": "Subject to the licenses and rights of reference granted under Sections 5.1 and 5.2 and, in the case of Harpoon, its exclusivity obligations hereunder, each Party shall have the right to Exploit the Joint Intellectual Property Rights without a duty of seeking c",
+     "best_score": 0.038
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "HarpoonTherapeuticsInc_20200312_10-K_EX-10.18_12051356_EX-10.18_Development Agreement",
+     "text": "Where a Harpoon Patent or Joint Patent [***].",
+     "score": 0.167,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "GSITECHNOLOGYINC_11_16_2009-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT between SONY ELECTRONICS INC. and GSI TECHNOLOGY, INC.",
+     "text": "No Transferred Patent is jointly owned by SONY and any other  Person, nor is it owned or jointly owned by any SONY Affiliate.",
+     "score": 0.768,
+     "category_annotated_elsewhere": false
+    }
+   ]
+  },
+  {
+   "category": "License Grant",
+   "missed": [
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "Valeant shall have the non-exclusive right to use the Dova Trademarks and Copyrights solely on Product Materials in order to perform the Valeant Activities and solely in accordance with the terms and conditions of this Agreement.",
+     "best_score": 0.331
+    },
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "Such grant by PPI shall include the right of EKR to market the Product in the Territory during the Term as an EKR  product using in addition to the Trademarks, EKR's own trademarks, trade dress, trade names and other proprietary designations in  combination wi",
+     "best_score": 0.161
+    },
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "PPI Improvements shall be owned by PPI and be licensed to EKR hereunder.",
+     "best_score": 0.0
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "HarpoonTherapeuticsInc_20200312_10-K_EX-10.18_12051356_EX-10.18_Development Agreement",
+     "text": "5.1 Grants to AbbVie.",
+     "score": 0.789,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "HarpoonTherapeuticsInc_20200312_10-K_EX-10.18_12051356_EX-10.18_Development Agreement",
+     "text": "33 5.2 Grants to Harpoon.",
+     "score": 0.764,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "HarpoonTherapeuticsInc_20200312_10-K_EX-10.18_12051356_EX-10.18_Development Agreement",
+     "text": "5.1 Grants to AbbVie.",
+     "score": 0.702,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Non-Transferable License",
+   "missed": [
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "EKR may appoint sub-distributors under this Agreement provided that EKR:\n\n  (a) informs PPI of the identity of any Third Party sub-distributor (other than Affiliate companies) prior to the execution of any  sub-distribution agreement;",
+     "best_score": 0.0
+    },
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "(b) obtain a confidential nondisclosure agreement with the prospective Sub-Distributor in a form acceptable to PPI, which  acceptance shall not be unreasonably withheld or delayed and containing terms at least as stringent as those terms  included in Article 1",
+     "best_score": 0.0
+    },
+    {
+     "contract": "FreezeTagInc_20180411_8-K_EX-10.1_11139603_EX-10.1_Sponsorship Agreement",
+     "text": "Company may not permit any third party to use the Association Marks without the express prior written approval of the Association, which may be withheld for any reason.",
+     "best_score": 0.011
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "PPI hereby grants EKR the exclusive right and license (with the right to sublicense) to use, market, promote, sell, distribute and warehouse the Products (the \"Distribution Rights\") in the Field in the Territory during the Term, as  well as to make or have mad",
+     "score": 0.477,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "PPI hereby grants to EKR a royalty free and exclusive license (with the right to sublicense) to use the  Trademarks in the Territory solely in connection with the exercise of the Distribution Rights in the Territory during the Term (and thereafter  as set fort",
+     "score": 0.693,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "CYBERIANOUTPOSTINC_07_09_1998-EX-10.13-PROMOTION AGREEMENT",
+     "text": "6.1  The Company hereby grants to CNET a non-exclusive, royalty-free           license, effective throughout the Term, to use, display and publish           any of the Company trademarks, tradenames, service marks and logos           that may be delivered by t",
+     "score": 0.183,
+     "category_annotated_elsewhere": false
+    }
+   ]
+  },
+  {
+   "category": "Affiliate License-Licensor",
+   "missed": [
+    {
+     "contract": "ArconicRolledProductsCorp_20191217_10-12B_EX-2.7_11923804_EX-2.7_Trademark License Agreement",
+     "text": "Licensor on behalf of itself and its Affliates hereby grants to Licensee the limited licenses to use and have used the Licensed Mark: (i) for the Licensed Products as set forth on Schedule 2; and (ii) as set forth on Schedule 1, concerning agreements entered i",
+     "best_score": 0.035
+    },
+    {
+     "contract": "HarpoonTherapeuticsInc_20200312_10-K_EX-10.18_12051356_EX-10.18_Development Agreement",
+     "text": "\"AbbVie Know-How\" means all Information that is (a) Controlled by AbbVie or any of its Affiliates during the Term, (b) developed or acquired by AbbVie or any of its Affiliates during the Term as a result of performance under this Agreement, (c) not generally k",
+     "best_score": 0.01
+    },
+    {
+     "contract": "HarpoonTherapeuticsInc_20200312_10-K_EX-10.18_12051356_EX-10.18_Development Agreement",
+     "text": "\"AbbVie Patents\" means all of the Patents that (a) are Controlled by AbbVie or any of its Affiliates during the Term, (b) claim inventions made or conceived by or on behalf of AbbVie or any of its Affiliates during the Term as a result of performance under thi",
+     "best_score": 0.013
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "SigaTechnologiesInc_20190603_8-K_EX-10.1_11695818_EX-10.1_Promotion Agreement",
+     "text": "\"SIGA Know-How\" means all Know-How that (a) is necessary or useful for the Development, Manufacture or Commercialization of the Product in the Field in the Territory and (b) (i) is Controlled by SIGA or its Affiliates as of the Effective Date or (ii) is or bec",
+     "score": 0.211,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "SigaTechnologiesInc_20190603_8-K_EX-10.1_11695818_EX-10.1_Promotion Agreement",
+     "text": "Subject to the terms and conditions of this Agreement, SIGA hereby grants to MMT an exclusive right and license, with the right to grant sublicenses as permitted under Section 2.1(b), under the SIGA Intellectual Property solely to Promote the Product in the Fi",
+     "score": 0.186,
+     "category_annotated_elsewhere": false
+    }
+   ]
+  },
+  {
+   "category": "Affiliate License-Licensee",
+   "missed": [
+    {
+     "contract": "ArconicRolledProductsCorp_20191217_10-12B_EX-2.7_11923804_EX-2.7_Trademark License Agreement",
+     "text": "For the avoidance of doubt, Licensor also grants to Licensee and its subsidiaries and affiliates a non-exclusive, worldwide royalty-free license for continued use of the Licensed Mark for the production and sale of inventory containing the Licensed Mark applie",
+     "best_score": 0.023
+    },
+    {
+     "contract": "ArconicRolledProductsCorp_20191217_10-12B_EX-2.7_11923804_EX-2.7_Trademark License Agreement",
+     "text": "For avoidance of doubt, to the extent that any of the licenses granted by the terms of this Agreement include any right to sublicense, such right to sublicense shall extend to Licensee's subsidiaries and joint venturers.",
+     "best_score": 0.041
+    },
+    {
+     "contract": "HarpoonTherapeuticsInc_20200312_10-K_EX-10.18_12051356_EX-10.18_Development Agreement",
+     "text": "AbbVie shall have the right, in its sole discretion, to appoint its Affiliates, and AbbVie and its Affiliates shall have the right, in their sole discretion, to appoint any other Persons, in the Territory or in any country or other jurisdiction of the Territor",
+     "best_score": 0.047
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "PPI hereby grants EKR the exclusive right and license (with the right to sublicense) to use, market, promote, sell, distribute and warehouse the Products (the \"Distribution Rights\") in the Field in the Territory during the Term, as  well as to make or have mad",
+     "score": 0.064,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "PPI hereby grants to EKR a royalty free and exclusive license (with the right to sublicense) to use the  Trademarks in the Territory solely in connection with the exercise of the Distribution Rights in the Territory during the Term (and thereafter  as set fort",
+     "score": 0.068,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "HarpoonTherapeuticsInc_20200312_10-K_EX-10.18_12051356_EX-10.18_Development Agreement",
+     "text": "5.1.1 Effective upon the date that AbbVie commences performing Initial Development Activities pursuant to Section 3.1.2, Harpoon (on behalf of itself and its Affiliates) shall grant and hereby grants AbbVie a co- exclusive (with Harpoon), royalty-free license,",
+     "score": 0.082,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "missed": [
+    {
+     "contract": "BABCOCK_WILCOXENTERPRISES,INC_08_04_2015-EX-10.17-INTELLECTUAL PROPERTY AGREEMENT between THE BABCOCK _ WILCOX COMPANY and BABCOCK _ WILCOX ENTERPRISES, INC.",
+     "text": "RemainCo shall have, and SpinCo hereby grants to RemainCo, an unlimited, non-exclusive, perpetual, irrevocable, royalty free, worldwide right and license to use the content contained in the Steam Book, including the current edition and any past edition and any",
+     "best_score": 0.008
+    },
+    {
+     "contract": "BizzingoInc_20120322_8-K_EX-10.17_7504499_EX-10.17_Endorsement Agreement",
+     "text": "Subject to the terms and conditions set forth herein, Theismann hereby grants to Bizzingo and its affiliates the unlimited  right and privilege during the Term (as defined herein) and within the Territory to use the Property (as defined herein) in connection w",
+     "best_score": 0.016
+    },
+    {
+     "contract": "XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement",
+     "text": "CEIS hereby grants XFN and its      Affiliates an exclusive license (free of all third-party liens, claims and      encumbrances) to, and to permit others to, during the Term in the      Territory:",
+     "best_score": 0.0
+    }
+   ],
+   "false_alarms": []
+  },
+  {
+   "category": "Irrevocable Or Perpetual License",
+   "missed": [
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "PPI Improvements shall be owned by PPI and be licensed to EKR hereunder. EKR Improvements shall be owned by EKR  and upon termination of this Agreement by PPI pursuant to Section, shall be deemed be licensed to PPI on a worldwide, non-exclusive,  irrevocable b",
+     "best_score": 0.015
+    },
+    {
+     "contract": "BABCOCK_WILCOXENTERPRISES,INC_08_04_2015-EX-10.17-INTELLECTUAL PROPERTY AGREEMENT between THE BABCOCK _ WILCOX COMPANY and BABCOCK _ WILCOX ENTERPRISES, INC.",
+     "text": "licensed by SpinCo or any other member of the SpinCo Group if and to the extent the licensing of same to RemainCo would constitute a breach of an agreement with any Third Party executed prior to the Effective Date or result in any expense to SpinCo or any memb",
+     "best_score": 0.0
+    },
+    {
+     "contract": "AgapeAtpCorp_20191202_10-KA_EX-10.1_11911128_EX-10.1_Supply Agreement",
+     "text": "The Manufacturer grants exclusive rights to the Customer for the term of ten (10) years from the date of the signing of this agreement and for an indefinite period upon the customer fulfilling the minimum annual purchase requirement as listed in Schedule B. of",
+     "best_score": 0.0
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "HarpoonTherapeuticsInc_20200312_10-K_EX-10.18_12051356_EX-10.18_Development Agreement",
+     "text": "Upon the Effective Date, Harpoon hereby grants to AbbVie the exclusive right, but not the obligation, to obtain the licenses set forth in Section 5.1.3 (the \"License Option\").",
+     "score": 0.106,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "HarpoonTherapeuticsInc_20200312_10-K_EX-10.18_12051356_EX-10.18_Development Agreement",
+     "text": "5.1.2 Upon the [***], Harpoon (on behalf of itself and its Affiliates) hereby grants to AbbVie a co-exclusive (with Harpoon), royalty-free (subject to [***] [***]) license, with the right to grant sublicenses in accordance with Section 5.3, under the Harpoon P",
+     "score": 0.143,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "HarpoonTherapeuticsInc_20200312_10-K_EX-10.18_12051356_EX-10.18_Development Agreement",
+     "text": "Upon the Effective Date, AbbVie hereby grants to Harpoon a non-exclusive, royalty-free license, without the right to grant sublicenses (other than to permitted subcontractors of Harpoon in accordance with Section 3.7), under the AbbVie Patents, AbbVie Know-How",
+     "score": 0.126,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Source Code Escrow",
+   "missed": [
+    {
+     "contract": "TRICITYBANKSHARESCORP_05_15_1998-EX-10-OUTSOURCING AGREEMENT",
+     "text": "M&I hereby grants to Customer a non-exclusive, non-transferable license, through the end of the Term, to use the source code (including the right to make modifications thereto) on the terms and conditions set forth in this Article 23, upon payment of the then ",
+     "best_score": 0.018
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "It is agreed that:",
+     "score": 0.019,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "CURAEGISTECHNOLOGIES,INC_05_26_2010-EX-1-CORPORATE SPONSORSHIP AGREEMENT",
+     "text": "(iv) seeks, consents to or acquiesces in the appointment of any trustee, receiver or liquidator of it or any part of its property; or (v) has  commenced against it an involuntary case under the Bankruptcy Code or a proceeding under any receivership, compositio",
+     "score": 0.02,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "TRICITYBANKSHARESCORP_05_15_1998-EX-10-OUTSOURCING AGREEMENT",
+     "text": "23.1 Escrow.",
+     "score": 0.034,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Post-Termination Services",
+   "missed": [
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "assigned to EKR all of PPI's right, title and interest under that certain Commercial Outsourcing Services Agreement between PPI (f/k/a  SkyePharma, Inc.) and Integrated Commercialization Solutions, Inc. (\"ICS\")  dated April 3, 2007 (the \"ICS Agreement\"), and E",
+     "best_score": 0.0
+    },
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "EKR shall maintain and shall procure the maintenance of accurate and up to date records and books of account  showing the quantity, description and value of the Products supplied in each country of the Territory during the previous six (6) Calendar  Years.",
+     "best_score": 0.005
+    },
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "Such insurance shall be with a reputable insurance company and where  reasonably possible (taking into account the availability of such insurance) shall be maintained for not less than [**] ([**]) years following  the expiry or termination of this Agreement.",
+     "best_score": 0.009
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "Upon the expiration or effective date of termination of this Agreement, (i) all rights and obligations of both Parties hereunder shall immediately terminate, subject to any survival as set forth in Sections 12.5 and 12.6, (ii) Valeant, at Dova's direction, sha",
+     "score": 0.233,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "Upon any termination or expiration of this Agreement, EKR shall promptly transfer the Domain Names back to PPI.",
+     "score": 0.262,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "(k) Subject to Sections 3.20(d) and (e) and Section 6.3(d) and PPI's right to repurchase the Transferred Equipment thereunder, upon the  expiration or earlier termination of the Lease Term, EKR shall remove the Transferred Equipment from PPI's premises (unless",
+     "score": 0.143,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Audit Rights",
+   "missed": [
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "In connection with the promotion, marketing and sale of the Product, EKR shall, without limitation:",
+     "best_score": 0.0
+    },
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "and books referred to in Section 7.2.",
+     "best_score": 0.664
+    },
+    {
+     "contract": "N2KINC_10_16_1997-EX-10.16-SPONSORSHIP AGREEMENT",
+     "text": "The fees charged by such Certified Public Accountant in                   connection with the inspection will be paid by Excite unless                   the payments made to Excite are determined to have been less                   than ninety percent (90%) of",
+     "best_score": 0.047
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "Such records shall be kept for the longer of (i) [***] after the end of the Calendar Year to which they relate and (ii) such period of time as required by Applicable Laws.",
+     "score": 0.11,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "Valeant shall have the right, but not the obligation, to conduct such additional training itself, provided that the Valeant trainers have been trained by Dova, and provided further that Dova shall have the right to attend such training upon reasonable notice b",
+     "score": 0.307,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "Dova shall reasonably cooperate in any such inspection or audit conducted by Valeant.",
+     "score": 0.528,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Uncapped Liability",
+   "missed": [
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "Any and all liability of PPI to EKR howsoever arising in respect of this Agreement, the Transition Services and Inventory Agreement or the Supply Agreement and their performance, in contract tort or otherwise, shall be limited (except for death or  personal in",
+     "best_score": 0.124
+    },
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "however that such limitation shall not apply to the extent that EKR or any EKR Indemnified Party is required to pay in excess of such  amount to a third party in respect of a final judgment or order obtained by the third party or as a result of PPI's breach of",
+     "best_score": 0.016
+    },
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "Any and all liability of EKR to PPI howsoever arising in respect of this Agreement, the Transition Services and Inventory Agreement or the Supply Agreement and their performance in contract tort or otherwise shall be limited (except for death or  personal inju",
+     "best_score": 0.077
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "NOTWITHSTANDING ANY OTHER PROVISION CONTAINED HEREIN (OTHER THAN AS SET FORTH IN THE SECOND SENTENCE OF THIS SECTION 11.4), IN NO EVENT SHALL DOVA (OR ITS AFFILIATES) OR VALEANT (OR ITS AFFILIATES) BE LIABLE TO THE OTHER OR ANY OF THE OTHER PARTY'S AFFILIATES ",
+     "score": 0.709,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "Notwithstanding anything contained in this Agreement or the Transition Services and Inventory Agreement or the  Supply Agreement in no circumstance shall either Party be liable to the other in contract, tort (including negligence or breach of statutory  duty) ",
+     "score": 0.384,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "USASYNTHETICFUELCORP_10_21_2010-EX-10.10-STRATEGIC ALLIANCE AGREEMENT",
+     "text": "Neither Party shalI be liable to the other Party in connection with this Agreement or the subject matter hereof for any indirect, incidental, special or consequential damages, including but not limited to loss of revenue, cost of capital or loss of profit or b",
+     "score": 0.329,
+     "category_annotated_elsewhere": false
+    }
+   ]
+  },
+  {
+   "category": "Cap On Liability",
+   "missed": [
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "Notwithstanding the above, the sole remedy of Dova for breach of this Section 4.1.2 shall be (i) the adjustment to the promotion fee as set forth in Section 6.1.2 and (ii) the termination right set out in Section 12.2.2.",
+     "best_score": 0.078
+    },
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "however that such limitation shall not apply to the extent that EKR or any EKR Indemnified Party is required to pay in excess of such  amount to a third party in respect of a final judgment or order obtained by the third party or as a result of PPI's breach of",
+     "best_score": 0.015
+    },
+    {
+     "contract": "TUNIUCORP_03_06_2014-EX-10-COOPERATION AGREEMENT",
+     "text": "The demand for liquidated damages and specific performance in respect of any breach during the Term of Cooperation are all remedies that the non-breaching Party shall have under this Agreement.",
+     "best_score": 0.008
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "THE FOREGOING SENTENCE SHALL NOT LIMIT (1) THE OBLIGATIONS OF EITHER PARTY TO INDEMNIFY THE OTHER PARTY FROM AND AGAINST THIRD PARTY CLAIMS UNDER SECTION 11.1 OR 11.2, AS APPLICABLE, OR (2) DAMAGES AVAILABLE FOR A PARTY'S BREACH OF THE CONFIDENTIALITY AND NON-",
+     "score": 0.427,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "MSCIINC_02_28_2008-EX-10.10-",
+     "text": "(d) In addition to the foregoing, each Party agrees that it shall, in all circumstances, use commercially reasonable efforts to mitigate and otherwise minimize its damages, whether direct or indirect, due to, resulting from or arising in connection with any fa",
+     "score": 0.227,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "WEBHELPCOMINC_03_22_2000-EX-10.8-HOSTING AGREEMENT",
+     "text": "THE FOREGOING STATES eGAIN'S ENTIRE LIABILITY FOR INFRINGEMENT CLAIMS.",
+     "score": 0.225,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Liquidated Damages",
+   "missed": [
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "Solely in the event that Dova has terminated this Agreement pursuant to Section 12.3.1 and notwithstanding anything else herein, in consideration of the promotion services performed by Valeant during the Term, with respect to the Tail Period, Dova shall make p",
+     "best_score": 0.0
+    },
+    {
+     "contract": "GRANTIERRAENERGYINC_05_07_2012-EX-10.6-TRANSPORTATION CONTRACT",
+     "text": "In case of failing to fulfill the obligations of the SENDER as a result of any actions or illegal omissions or deviations from the Contract, the  SENDER agrees to pay ECOPETROL as a penalty, an amount equivalent to ten percent (10%) of the final value of the C",
+     "best_score": 0.003
+    },
+    {
+     "contract": "GRANTIERRAENERGYINC_05_07_2012-EX-10.6-TRANSPORTATION CONTRACT",
+     "text": "The Transporter shall only accept extemporary nominations as long as the Pipeline  has available Capacity. If the nomination is accepted, the Third Party or Sender shall Pay to the Transporter as a penalty, two (2%) of the  applicable rate to the volumes in ba",
+     "best_score": 0.009
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "Columbia Laboratories, (Bermuda) Ltd. - AMEND NO. 2 TO MANUFACTURING AND SUPPLY AGREEMENT",
+     "text": "In the event of any underpayment by Juniper, Juniper shall pay to Fleet an amount equal to the amount of any such underpayment within [***] of receipt by Juniper of such written notice.",
+     "score": 0.055,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "Columbia Laboratories, (Bermuda) Ltd. - AMEND NO. 2 TO MANUFACTURING AND SUPPLY AGREEMENT",
+     "text": "In the event of any overpayment by Juniper, Fleet shall pay to Juniper an amount equal to the amount of any overpayment within [***] of receipt by Juniper of such written notice.",
+     "score": 0.083,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "GridironBionutrientsInc_20171206_8-K_EX-10.1_10972555_EX-10.1_Endorsement Agreement",
+     "text": "D. Product Commitment.",
+     "score": 0.03,
+     "category_annotated_elsewhere": false
+    }
+   ]
+  },
+  {
+   "category": "Warranty Duration",
+   "missed": [
+    {
+     "contract": "LohaCompanyltd_20191209_F-1_EX-10.16_11917878_EX-10.16_Supply Agreement",
+     "text": "Within 7 days after the arrival of the goods at destination, should the quality, specification, or quantity be found not in conformity with the stipulations of the Contract except those claims for which the insurance company or the owners of the vessel are lia",
+     "best_score": 0.007
+    },
+    {
+     "contract": "GRANTIERRAENERGYINC_05_07_2012-EX-10.6-TRANSPORTATION CONTRACT",
+     "text": "For claims regarding the quantity or quality of Hydrocarbons, these shall be presented in writing at the latest within fifteen (15) calendar days  after the date of delivery or withdrawal of the Hydrocarbon or the date in which the report for the Volumetric Co",
+     "best_score": 0.007
+    },
+    {
+     "contract": "HEMISPHERX - Sales, Marketing, Distribution, and Supply Agreement",
+     "text": "The following products are eligible for return and reimbursement:   · Outdated Product: Product within two (2) months prior or six (6) months past expiration date and noted on product;   AND   · Product in its original container and bearing its original label.",
+     "best_score": 0.004
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "Period",
+     "score": 0.096,
+     "category_annotated_elsewhere": false
+    },
+    {
+     "contract": "AIRSPANNETWORKSINC_04_11_2000-EX-10.5-Distributor Agreement",
+     "text": "14.2 Subject to Sections 14.3 and 14.4, Airspan warrants that the Equipment sold to Distributor under this Agreement shall, under normal use and service, be free from defects in materials and faulty workmanship, and that the Software licensed to Distributor un",
+     "score": 0.184,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "AIRSPANNETWORKSINC_04_11_2000-EX-10.5-Distributor Agreement",
+     "text": "Upon delivery of such Equipment or Software, Airspan shall assume the risk of loss or damage until that time that the Equipment or Software being repaired or replaced is returned and delivered to Distributor.",
+     "score": 0.082,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Insurance",
+   "missed": [
+    {
+     "contract": "LohaCompanyltd_20191209_F-1_EX-10.16_11917878_EX-10.16_Supply Agreement",
+     "text": "To be covered by the Seller for 110% invoice value against All Risks and War Risk.",
+     "best_score": 0.009
+    },
+    {
+     "contract": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+     "text": "During the Lease Term, PPI shall:",
+     "best_score": 0.003
+    },
+    {
+     "contract": "HERTZGLOBALHOLDINGS,INC_07_07_2016-EX-10.4-INTELLECTUAL PROPERTY AGREEMENT",
+     "text": "Such policy shall provide, in addition to other protection, protection against any and all claims, demands, and causes of action arising out of any act, omission, negligence or otherwise giving rise to a third party claim.",
+     "best_score": 0.005
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "Each Party shall provide reasonable written proof of the existence of such insurance to the other Party upon request.",
+     "score": 0.494,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "Dova does not and will not maintain or procure any worker's compensation, healthcare, or other insurance for or on behalf of any Field Force Personnel, all of which shall be Valeant's sole responsibility.",
+     "score": 0.099,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "HarpoonTherapeuticsInc_20200312_10-K_EX-10.18_12051356_EX-10.18_Development Agreement",
+     "text": "The types of insurance, and minimum limits shall be:",
+     "score": 0.716,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Covenant Not To Sue",
+   "missed": [
+    {
+     "contract": "AIRSPANNETWORKSINC_04_11_2000-EX-10.5-Distributor Agreement",
+     "text": "Distributor recognizes the validity of Airspan's copyright in any written material to which Airspan shall have made a claim to copyright protection, and Distributor specifically recognizes Airspan's exclusive right to copyright protection and/or registration o",
+     "best_score": 0.045
+    },
+    {
+     "contract": "AIRSPANNETWORKSINC_04_11_2000-EX-10.5-Distributor Agreement",
+     "text": "Distributor admits Airspan's exclusive ownership of the name \"Airspan Networks Incorporated\", \"Airspan Communications Ltd.\", \"ANI\", \"ACL\", and any abbreviations or derivations thereof and all of Airspan's Trademarks (whether registered or not).",
+     "best_score": 0.012
+    },
+    {
+     "contract": "BABCOCK_WILCOXENTERPRISES,INC_08_04_2015-EX-10.17-INTELLECTUAL PROPERTY AGREEMENT between THE BABCOCK _ WILCOX COMPANY and BABCOCK _ WILCOX ENTERPRISES, INC.",
+     "text": "RemainCo agrees not to, and shall not permit any member of the RemainCo Group to, oppose, petition to cancel, or otherwise challenge or object to the use of or any current application and/or subsequent application for registration by SpinCo or any member of th",
+     "best_score": 0.044
+    }
+   ],
+   "false_alarms": [
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "During the Term, Valeant will not knowingly register and/or use any marks (including in connection with any domain names) that are confusingly similar to the Dova Trademarks and Copyrights.",
+     "score": 0.05,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+     "text": "Valeant shall give notice to Dova of any infringement of, or challenge to, the validity or enforceability of the Dova Trademarks and Copyrights promptly after learning of such infringement or challenge.",
+     "score": 0.243,
+     "category_annotated_elsewhere": true
+    },
+    {
+     "contract": "GpaqAcquisitionHoldingsInc_20200123_S-4A_EX-10.8_11951679_EX-10.8_Service Agreement",
+     "text": "(E) a licensor Party's right, title, interest, and ownership in and to the licensor Party's Marks; and/or (F) the validity or enforceability of the any of the foregoing.",
+     "score": 0.267,
+     "category_annotated_elsewhere": true
+    }
+   ]
+  },
+  {
+   "category": "Third Party Beneficiary",
+   "missed": [
+    {
+     "contract": "STWRESOURCESHOLDINGCORP_08_06_2014-EX-10.1-COOPERATION AGREEMENT",
+     "text": "Nothing in this AGREEMENT shall be construed to confer any right, privilege or benefit on, or to otherwise create any vested right or third-party beneficiary relationship with any person or entity not a party to the AGREEMENT, unless otherwise provided in this",
+     "best_score": 0.013
+    },
+    {
+     "contract": "SUCAMPOPHARMACEUTICALS,INC_11_04_2015-EX-10.2-STRATEGIC ALLIANCE AGREEMENT",
+     "text": "It is expressly agreed by the Parties that the Lenders shall be third party beneficiaries of Section 4.09, Section 6.03, Section 8.02(b), Section 8.04, Section 8.05 and this Section 8.13",
+     "best_score": 0.021
+    },
+    {
+     "contract": "Reinsurance Group of America, Incorporated - A_R REMARKETING  AGREEMENT",
+     "text": "This Agreement and the terms and provisions hereof are for the sole benefit of only those  persons, except that (A) the representations, warranties, indemnities and agreements of the Issuers contained in this Agreement shall also be  deemed to be for the benef",
+     "best_score": 0.0
+    }
+   ],
+   "false_alarms": []
+  }
+ ]
+}

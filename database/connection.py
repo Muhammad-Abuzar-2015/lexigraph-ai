@@ -1,21 +1,38 @@
-"""SQLAlchemy database connection and session management."""
+"""SQLAlchemy engine/session management (SQLite, WAL mode)."""
+from __future__ import annotations
 
-from sqlalchemy import create_engine
+from sqlalchemy import create_engine, event
 from sqlalchemy.orm import sessionmaker
-from config import DATABASE_URL
+
+from core.settings import get_settings
 from database.models import Base
 
-engine = create_engine(DATABASE_URL, echo=False, connect_args={"check_same_thread": False})
-SessionLocal = sessionmaker(bind=engine, autocommit=False, autoflush=False)
+_settings = get_settings()
+engine = create_engine(
+    f"sqlite:///{_settings.db_path}",
+    echo=False,
+    connect_args={"check_same_thread": False, "timeout": 30},
+)
 
 
-def init_db():
-    """Create all database tables."""
+@event.listens_for(engine, "connect")
+def _pragmas(dbapi_conn, _):  # pragma: no cover - trivial
+    cur = dbapi_conn.cursor()
+    cur.execute("PRAGMA journal_mode=WAL")
+    cur.execute("PRAGMA foreign_keys=ON")
+    cur.execute("PRAGMA synchronous=NORMAL")
+    cur.close()
+
+
+SessionLocal = sessionmaker(bind=engine, autocommit=False, autoflush=False, expire_on_commit=False)
+
+
+def init_db() -> None:
+    """Create any missing tables. Existing tables and rows are left untouched."""
     Base.metadata.create_all(engine)
 
 
 def get_db():
-    """Dependency for FastAPI — yields a DB session."""
     db = SessionLocal()
     try:
         yield db
